@@ -12,9 +12,12 @@ export const SITE = 'http://localhost:4173/'
  * Opens the built site (vite preview, with the local Worker for the sources without CORS)
  * in a fresh browser profile: nothing cached, like a first visit.
  */
-export async function launchApp(): Promise<{ app: { close(): Promise<void> }; page: Page; browser: Browser }> {
+export async function launchApp(opts: { phone?: boolean } = {}): Promise<{ app: { close(): Promise<void> }; page: Page; browser: Browser }> {
   const browser = await chromium.launch()
-  const context = await browser.newContext({ viewport: { width: 1440, height: 900 } })
+  // `phone`: an iPhone-sized touch screen (phase 14).
+  const context = await browser.newContext(
+    opts.phone ? { viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true } : { viewport: { width: 1440, height: 900 } }
+  )
   const page = await context.newPage()
   await page.goto(SITE)
   await page.waitForLoadState('domcontentloaded')

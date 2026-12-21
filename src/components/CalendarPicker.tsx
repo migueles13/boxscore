@@ -67,7 +67,7 @@ export function CalendarPicker({
         className={cx('flex h-[46px] items-center gap-2 border px-3 transition-colors', open ? 'border-volt bg-volt text-volt-ink' : 'border-line-strong text-fg hover:bg-panel-2')}
       >
         <CalendarIcon />
-        <span className="t-cond text-[13px]">{t('dates.calendar')}</span>
+        <span className="t-cond text-[13px] max-md:sr-only">{t('dates.calendar')}</span>
       </button>
       <AnimatePresence>
         {open && (
@@ -78,7 +78,7 @@ export function CalendarPicker({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -4 }}
             transition={{ duration: 0.18, ease: EASE }}
-            className="hud absolute left-0 top-[54px] z-40 w-[340px] p-4 shadow-[0_24px_60px_-20px_rgb(0_0_0/0.8)]"
+            className="hud absolute left-0 top-[54px] z-40 w-[340px] p-4 max-md:fixed max-md:inset-x-3 max-md:top-28 max-md:w-auto shadow-[0_24px_60px_-20px_rgb(0_0_0/0.8)]"
             style={{ ['--edge' as string]: 'var(--line-strong)', background: 'var(--panel-2)' }}
           >
             <div className="mb-3 flex items-center justify-between">

@@ -10,7 +10,8 @@
     "leagues": "Leagues",
     "comingSoon": "Soon",
     "notFollowed": "Not followed (Settings › Leagues)",
-    "minors": "Minors"
+    "minors": "Minors",
+    "menu": "Leagues menu"
   },
   "phase": {
     "preseason": "Pre-season",
@@ -377,7 +378,7 @@
     "downloading": "Downloading the translation model · {progress}%",
     "translating": "Translating {count} stories",
     "engineDeepl": "Spanish, Japanese and Korean stories translated with DeepL.",
-    "engineOffline": "Spanish stories translated on this computer. Add a DeepL key in Settings for Japanese and Korean news.",
+    "engineOffline": "Spanish stories translated automatically; Japanese and Korean stories are left out for now.",
     "translatedFrom": "Translated from {lang}",
     "showOriginal": "Show original",
     "showTranslation": "Show translation",

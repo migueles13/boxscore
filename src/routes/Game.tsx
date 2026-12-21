@@ -28,11 +28,11 @@ function TeamBlock({ side, align, dim, accent }: { side: GameTeam; align: 'left'
       initial={{ opacity: 0, x: align === 'left' ? -20 : 20 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.5, ease: EASE }}
-      className={cx('relative flex min-w-0 items-center gap-5', align === 'right' && 'flex-row-reverse text-right')}
+      className={cx('relative flex min-w-0 items-center gap-5 max-md:flex-col max-md:gap-2 max-md:text-center', align === 'right' && 'flex-row-reverse text-right max-md:flex-col max-md:text-center')}
     >
       <div className="relative">
         <div className="absolute inset-0 scale-150 opacity-30 blur-2xl" style={{ background: colour }} />
-        <TeamLogo team={side.team} size={88} className="relative" />
+        <TeamLogo team={side.team} size={88} className="relative max-md:h-12! max-md:w-12!" />
       </div>
       <div className="min-w-0">
         <div className="label text-[9.5px]">{side.team.locationName ?? ''}</div>
@@ -40,6 +40,7 @@ function TeamBlock({ side, align, dim, accent }: { side: GameTeam; align: 'left'
             't-cond block truncate leading-none hover:underline decoration-2 underline-offset-[6px]',
             // Long club names (Swallows, Golden Eagles) step down instead of being cut.
             side.team.shortName.length > 10 ? 'text-[clamp(22px,2.2vw,34px)]' : side.team.shortName.length > 7 ? 'text-[clamp(24px,2.5vw,38px)]' : 'text-[clamp(28px,3vw,46px)]',
+            'max-md:text-[16px]',
             dim ? 'text-fg-3' : 'text-fg'
           )}
           title={side.team.name}>
@@ -65,7 +66,7 @@ function Scoreboard({ d }: { d: GameDetail }) {
   return (
     <Pane size="lg" className={cx('relative overflow-hidden', live && 'hud-live')}>
       <div className="pointer-events-none absolute inset-0 opacity-[0.18]" style={{ background: `linear-gradient(90deg, ${awayColour}, transparent 38%, transparent 62%, ${homeColour})` }} />
-      <div className="relative flex items-center justify-between border-b border-line px-8 py-2.5">
+      <div className="relative flex items-center justify-between border-b border-line px-8 py-2.5 max-md:flex-wrap max-md:gap-x-3 max-md:gap-y-1 max-md:px-3">
         <span className="t-mono text-[10px] tracking-[0.14em]" style={{ color: accent }}>
           {league?.name.toUpperCase()}
         </span>
@@ -75,9 +76,9 @@ function Scoreboard({ d }: { d: GameDetail }) {
           {isUnderway(g) ? ` · ${formatTime(g.startTime)}` : ''}
         </span>
       </div>
-      <div className="relative grid grid-cols-[1fr_auto_minmax(150px,auto)_auto_1fr] items-center gap-6 px-8 py-8">
+      <div className="relative grid grid-cols-[1fr_auto_minmax(150px,auto)_auto_1fr] items-center gap-6 px-8 py-8 max-md:grid-cols-[minmax(0,1fr)_auto_auto_auto_minmax(0,1fr)] max-md:gap-2 max-md:px-3 max-md:py-5">
         <TeamBlock side={g.away} align="left" dim={awayDim} accent={accent} />
-        <div className={cx('w-28 text-right t-mono text-[88px] font-bold leading-none', awayDim ? 'text-fg-3' : 'text-fg')}>{isUnderway(g) ? g.away.score : ''}</div>
+        <div className={cx('w-28 text-right t-mono text-[88px] font-bold leading-none max-md:w-auto max-md:text-[40px]', awayDim ? 'text-fg-3' : 'text-fg')}>{isUnderway(g) ? g.away.score : ''}</div>
         <div className="flex flex-col items-center gap-2 text-center">
           {live && (
             <span className="flex items-center gap-1.5 bg-live px-2 py-0.5 t-mono text-[10.5px] font-bold tracking-[0.14em] text-white">
@@ -85,18 +86,18 @@ function Scoreboard({ d }: { d: GameDetail }) {
               {t('game.live').toUpperCase()}
             </span>
           )}
-          <span className="t-cond text-[22px] text-fg" title={localTimeTooltip(g)}>
+          <span className="t-cond text-[22px] text-fg max-md:text-[15px]" title={localTimeTooltip(g)}>
             {live ? inningLabel(g.inning) || g.statusDetail : statusLabel(g)}
             {offset && !isUnderway(g) && <sup className="ml-0.5 text-[11px] text-acc">{offset}</sup>}
           </span>
           {!isUnderway(g) && <span className="label text-[9.5px]">{t('game.lisbonTime')}</span>}
           {g.seriesGameNumber && g.gameType === 'postseason' && <span className="label text-gold">{t('game.gameN', { n: g.seriesGameNumber })}</span>}
         </div>
-        <div className={cx('w-28 t-mono text-[88px] font-bold leading-none', homeDim ? 'text-fg-3' : 'text-fg')}>{isUnderway(g) ? g.home.score : ''}</div>
+        <div className={cx('w-28 t-mono text-[88px] font-bold leading-none max-md:w-auto max-md:text-[40px]', homeDim ? 'text-fg-3' : 'text-fg')}>{isUnderway(g) ? g.home.score : ''}</div>
         <TeamBlock side={g.home} align="right" dim={homeDim} accent={accent} />
       </div>
       {g.venue && (
-        <div className="relative border-t border-line px-8 py-2 text-center label text-[9.5px]">
+        <div className="relative border-t border-line px-8 py-2 text-center label text-[9.5px] max-md:px-3">
           {g.venue.name}
           {g.venue.city ? ` · ${g.venue.city}` : ''}
         </div>
@@ -109,10 +110,10 @@ function Scoreboard({ d }: { d: GameDetail }) {
 function LiveStrip({ live }: { live: LiveState | null }) {
   if (!live) return null
   return (
-    <div className="matrix hud flex flex-wrap items-center gap-8 px-8 py-5" style={{ ['--edge' as string]: 'rgb(255 255 255 / 0.1)' }}>
+    <div className="matrix hud flex flex-wrap items-center gap-8 px-8 py-5 max-md:gap-5 max-md:px-4" style={{ ['--edge' as string]: 'rgb(255 255 255 / 0.1)' }}>
       <Field bases={live.bases} outs={live.outs} />
       <CountLights balls={live.balls} strikes={live.strikes} outs={live.outs} />
-      <div className="flex min-w-[280px] flex-1 flex-col gap-3">
+      <div className="flex min-w-[280px] flex-1 flex-col gap-3 max-md:min-w-0">
         {live.pitcher && (
           <div className="flex items-baseline gap-3">
             <span className="w-20 t-mono text-[9.5px] tracking-[0.14em] text-[#7b818c]">{t('game.pitching').toUpperCase()}</span>

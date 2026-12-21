@@ -176,3 +176,11 @@
     drop-shadow(0 0 9px rgb(255 255 255 / 0.28));
 }
 }
+
+/* Horizontal scrollers on phones (tab bars, wide tables) without a visible bar. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

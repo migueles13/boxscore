@@ -74,10 +74,10 @@ function Palette() {
   const heading = (i: number, h: Hit) => (section(h.kind) === i ? <div className="label px-4 pb-1 pt-3 text-[9px]">{t(`search.${h.kind}s`)}</div> : null)
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-start justify-center pt-[12vh]" role="dialog" aria-modal="true" aria-label={t('search.button')} onKeyDown={(e) => e.key === 'Escape' && setSearchOpen(false)}>
+    <div className="fixed inset-0 z-[60] flex items-start justify-center pt-[12vh] max-md:pt-14" role="dialog" aria-modal="true" aria-label={t('search.button')} onKeyDown={(e) => e.key === 'Escape' && setSearchOpen(false)}>
       <motion.div className="absolute inset-0 bg-black/55 backdrop-blur-[2px]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setSearchOpen(false)} />
       <motion.div
-        className="hud relative w-[640px] max-w-[calc(100vw-80px)] overflow-hidden bg-panel shadow-2xl"
+        className="hud relative w-[640px] max-w-[calc(100vw-80px)] max-md:max-w-[calc(100vw-24px)] overflow-hidden bg-panel shadow-2xl"
         initial={{ opacity: 0, y: -12, scale: 0.98 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         exit={{ opacity: 0, y: -8, scale: 0.98 }}
@@ -206,15 +206,15 @@ export function SearchButton() {
     <button
       type="button"
       onClick={() => setSearchOpen(true)}
-      className="no-drag flex shrink-0 items-center gap-2.5 border-l border-line px-4 text-fg-2 transition-colors hover:bg-panel-2 hover:text-fg"
+      className="no-drag flex shrink-0 items-center gap-2.5 border-l border-line px-4 text-fg-2 transition-colors hover:bg-panel-2 hover:text-fg max-md:px-3.5"
       aria-label={`${t('search.button')} (${t('search.shortcut')})`}
     >
       <svg viewBox="0 0 20 20" className="h-[15px] w-[15px]" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
         <circle cx="8.5" cy="8.5" r="6" />
         <path d="m13 13 5 5" />
       </svg>
-      <span className="t-cond text-[13px]">{t('search.button')}</span>
-      <kbd className="label border border-line px-1.5 py-[1px] text-[9px]">{t('search.shortcut')}</kbd>
+      <span className="t-cond text-[13px] max-md:hidden">{t('search.button')}</span>
+      <kbd className="label border border-line px-1.5 py-[1px] text-[9px] max-md:hidden">{t('search.shortcut')}</kbd>
     </button>
   )
 }

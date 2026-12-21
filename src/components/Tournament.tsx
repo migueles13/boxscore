@@ -158,7 +158,7 @@ function GameChip({ g, n, asOf }: { g: Game; n: number; asOf: Date }) {
   return (
     <Link
       to={`/game/${g.id}`}
-      className={cx('flex min-w-[92px] flex-col gap-1 border px-3 py-2 transition-colors hover:bg-panel-3', live ? 'border-live' : 'border-line')}
+      className={cx('flex min-w-[92px] flex-col gap-1 border px-3 py-2 max-md:min-w-[calc(50%-4px)] max-md:flex-1 transition-colors hover:bg-panel-3', live ? 'border-live' : 'border-line')}
       title={`${g.away.team.name} @ ${g.home.team.name}`}
     >
       <span className="flex items-center justify-between gap-2">
@@ -180,7 +180,7 @@ function GameChip({ g, n, asOf }: { g: Game; n: number; asOf: Date }) {
 function NextGame({ game, now, label }: { game: Game; now: Date; label?: string }) {
   const live = game.status === 'live'
   return (
-    <div className="flex flex-wrap items-center justify-between gap-6 border-t border-line px-7 py-5">
+    <div className="flex flex-wrap items-center justify-between gap-6 border-t border-line px-7 py-5 max-md:gap-4 max-md:px-4">
       <div className="min-w-0">
         <div className="label text-[9.5px]" style={{ color: 'var(--t-text)' }}>
           {live ? t('tournament.liveNow') : t('tournament.nextGame')}
@@ -214,10 +214,10 @@ function FinalHero({ e, compact, now }: { e: TournamentEvent; compact?: boolean;
   const league = getLeague(e.league)
   const side = (st: typeof top, align: 'left' | 'right') =>
     st && (
-      <Link to={`/team/${e.league}/${st.team.id}?season=${e.season}`} className={cx('flex min-w-0 items-center gap-4 hover:opacity-90', align === 'right' && 'flex-row-reverse text-right')}>
-        <TeamLogo team={st.team} size={compact ? 52 : 76} />
+      <Link to={`/team/${e.league}/${st.team.id}?season=${e.season}`} className={cx('flex min-w-0 items-center gap-4 hover:opacity-90 max-md:flex-col max-md:gap-2 max-md:text-center', align === 'right' && 'flex-row-reverse text-right max-md:flex-col max-md:text-center')}>
+        <TeamLogo team={st.team} size={compact ? 52 : 76} className="max-md:h-11! max-md:w-11!" />
         <div className="min-w-0">
-          <div className={cx('t-cond truncate leading-none', compact ? 'text-[24px]' : 'text-[clamp(26px,2.6vw,40px)]', e.stage === 'champion' && !st.isWinner ? 'text-fg-3' : 'text-fg')}>{st.team.shortName}</div>
+          <div className={cx('t-cond truncate leading-none', compact ? 'text-[24px]' : 'text-[clamp(26px,2.6vw,40px)]', 'max-md:text-[16px]', e.stage === 'champion' && !st.isWinner ? 'text-fg-3' : 'text-fg')}>{st.team.shortName}</div>
           <div className="mt-2">
             <Pips wins={st.wins} need={need} align={align} />
           </div>
@@ -228,7 +228,7 @@ function FinalHero({ e, compact, now }: { e: TournamentEvent; compact?: boolean;
     <section className={cx(THEME_CLASS[e.theme], 'hud hud-lg tour-backdrop relative overflow-hidden')} aria-label={e.name}>
       <div aria-hidden className="tour-stripe absolute inset-x-0 top-0 h-[3px]" />
       {e.stage === 'champion' && !compact && <Confetti id={e.id} />}
-      <div className="relative flex items-center justify-between border-b border-line px-7 py-3">
+      <div className="relative flex items-center justify-between border-b border-line px-7 py-3 max-md:flex-wrap max-md:gap-2 max-md:px-4">
         <div className="flex items-center gap-3">
           <span className="t-display text-[clamp(20px,2vw,28px)] leading-none text-fg">{e.name}</span>
           <span className="t-mono text-[12px] text-fg-3">{e.season}</span>
@@ -242,10 +242,10 @@ function FinalHero({ e, compact, now }: { e: TournamentEvent; compact?: boolean;
           </Link>
         </div>
       </div>
-      <div className={cx('relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-6 px-7', compact ? 'py-6' : 'py-9')}>
+      <div className={cx('relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-6 px-7 max-md:gap-2 max-md:px-3', compact ? 'py-6' : 'py-9 max-md:py-6')}>
         {side(top, 'left')}
         <div className="flex flex-col items-center gap-2 text-center">
-          <div className={cx('t-mono font-bold leading-none text-fg', compact ? 'text-[40px]' : 'text-[58px]')}>
+          <div className={cx('t-mono font-bold leading-none text-fg max-md:text-[36px]', compact ? 'text-[40px]' : 'text-[58px]')}>
             {top?.wins ?? 0}
             <span className="mx-2 text-fg-3">–</span>
             {bottom?.wins ?? 0}
@@ -264,7 +264,7 @@ function FinalHero({ e, compact, now }: { e: TournamentEvent; compact?: boolean;
       )}
       {e.nextGame && <NextGame game={e.nextGame} now={now} label={e.nextGame.seriesGameNumber ? t('tournament.game', { n: e.nextGame.seriesGameNumber }) : undefined} />}
       {!compact && played.length > 0 && (
-        <div className="relative flex flex-wrap gap-2 border-t border-line px-7 py-4">
+        <div className="relative flex flex-wrap gap-2 border-t border-line px-7 py-4 max-md:px-4">
           {played.map((g, i) => (
             <GameChip key={g.id} g={g} n={g.seriesGameNumber ?? i + 1} asOf={now} />
           ))}
@@ -279,7 +279,7 @@ function WbcHero({ e, now }: { e: TournamentEvent; now: Date }) {
     <section className={cx(THEME_CLASS.wbc, 'hud hud-lg tour-backdrop relative overflow-hidden')} aria-label={e.name}>
       <div aria-hidden className="tour-stripe absolute inset-x-0 top-0 h-[3px]" />
       {e.stage === 'champion' && <Confetti id={e.id} />}
-      <div className="relative flex items-center justify-between border-b border-line px-7 py-3">
+      <div className="relative flex items-center justify-between border-b border-line px-7 py-3 max-md:flex-wrap max-md:gap-2 max-md:px-4">
         <div className="flex items-center gap-3">
           <span className="t-display text-[clamp(20px,2vw,28px)] leading-none text-fg">{e.name}</span>
           <span className="t-mono text-[12px] text-fg-3">{e.season}</span>
@@ -301,7 +301,7 @@ function WbcHero({ e, now }: { e: TournamentEvent; now: Date }) {
         <>
           {e.nextGame && <NextGame game={e.nextGame} now={now} label={e.nextGame.description?.split(/[,:]/)[0]} />}
           {e.games.length > 0 && (
-            <div className="relative grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-3 border-t border-line px-7 py-5">
+            <div className="relative grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-3 border-t border-line px-7 py-5 max-md:px-4">
               {e.games.map((g) => (
                 <ScoreTile key={g.id} game={g} />
               ))}

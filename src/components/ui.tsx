@@ -61,7 +61,7 @@ export function PageHeader({
   index?: string
 }) {
   return (
-    <header className="mb-7 flex items-end justify-between gap-8">
+    <header className="mb-7 flex items-end justify-between gap-8 max-md:flex-col max-md:items-stretch max-md:gap-4">
       <div className="min-w-0">
         {(kicker || index) && (
           <div className="label mb-3 flex items-center gap-3">
@@ -78,7 +78,7 @@ export function PageHeader({
           initial={{ opacity: 0, x: -14 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5, ease: EASE }}
-          className="t-display text-[clamp(44px,5.4vw,76px)] text-fg"
+          className="t-display text-[clamp(44px,5.4vw,76px)] text-fg max-md:text-[38px] max-md:break-words"
         >
           {title}
         </motion.h1>
@@ -92,7 +92,7 @@ export function PageHeader({
 /** Section divider: numbered mono label, hairline rule, optional right side. */
 export function SectionTitle({ children, n, right, className }: { children: ReactNode; n?: string; right?: ReactNode; className?: string }) {
   return (
-    <div className={cx('mb-3.5 mt-10 flex items-center gap-4 first:mt-0', className)}>
+    <div className={cx('mb-3.5 mt-10 flex items-center gap-4 first:mt-0 max-md:flex-wrap max-md:gap-x-3 max-md:gap-y-1', className)}>
       {n && <span className="t-mono text-[11px] text-acc">{n}</span>}
       <h2 className="t-cond text-[17px] text-fg">{children}</h2>
       <span className="h-px flex-1 bg-line" />
@@ -211,7 +211,7 @@ export function Tabs<T extends string>({
   accent?: string
 }) {
   return (
-    <div role="tablist" className="mb-6 flex gap-7 border-b border-line">
+    <div role="tablist" className="no-scrollbar mb-6 flex gap-7 border-b border-line max-md:-mx-4 max-md:gap-5 max-md:overflow-x-auto max-md:px-4">
       {tabs.map((tab) => {
         const on = value === tab.id
         return (
@@ -221,7 +221,7 @@ export function Tabs<T extends string>({
             type="button"
             aria-selected={on}
             onClick={() => onChange(tab.id)}
-            className={cx('relative flex items-center gap-2 pb-3 pt-1 t-cond text-[15px] transition-colors', on ? 'text-fg' : 'text-fg-3 hover:text-fg-2')}
+            className={cx('relative flex shrink-0 items-center gap-2 whitespace-nowrap pb-3 pt-1 t-cond text-[15px] transition-colors', on ? 'text-fg' : 'text-fg-3 hover:text-fg-2')}
           >
             {tab.label}
             {tab.badge}

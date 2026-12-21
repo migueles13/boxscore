@@ -291,16 +291,16 @@ function ChampionBanner({ team, season, accent }: { team: SeriesTeam['team']; se
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, ease: EASE }}
-      className="hud hud-lg relative mb-8 flex items-center gap-6 overflow-hidden px-8 py-6"
+      className="hud hud-lg relative mb-8 flex items-center gap-6 overflow-hidden px-8 py-6 max-md:gap-3 max-md:px-4 max-md:py-4"
       style={{ ['--edge' as string]: 'color-mix(in srgb, var(--gold) 55%, transparent)' }}
     >
       <div className="pointer-events-none absolute inset-0 opacity-25" style={{ background: `linear-gradient(100deg, ${colour}, transparent 55%)` }} />
-      <TeamLogo team={team} size={76} className="relative" />
-      <div className="relative">
+      <TeamLogo team={team} size={76} className="relative max-md:h-12! max-md:w-12!" />
+      <div className="relative min-w-0">
         <div className="label text-gold">{t('playoffs.champion', { season: String(season), league: label?.shortName ?? '' })}</div>
-        <div className="t-display mt-1 text-[40px] text-fg">{team.name}</div>
+        <div className="t-display mt-1 text-[40px] text-fg max-md:text-[22px] max-md:leading-tight">{team.name}</div>
       </div>
-      <svg viewBox="0 0 40 40" className="relative ml-auto h-14 w-14 text-gold" aria-hidden>
+      <svg viewBox="0 0 40 40" className="relative ml-auto h-14 w-14 shrink-0 text-gold max-md:hidden" aria-hidden>
         <path d="M10 6h20v8a10 10 0 0 1-20 0zM10 9H5a5 5 0 0 0 5 7M30 9h5a5 5 0 0 1-5 7M16 24h8l1 6h-10zM12 33h16v3H12z" fill="none" stroke="currentColor" strokeWidth="1.5" />
       </svg>
     </motion.div>

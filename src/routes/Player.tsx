@@ -312,17 +312,17 @@ function PlayerView({ player }: { player: PlayerPage }) {
 
   return (
     <div>
-      <div className="grid grid-cols-[300px_minmax(0,1fr)] gap-10 max-[1180px]:gap-7">
+      <div className="grid grid-cols-[300px_minmax(0,1fr)] gap-10 max-[1180px]:gap-7 max-md:grid-cols-1 max-md:justify-items-center">
         <BaseballCard player={player} colour={colour} mainTeam={main} />
-        <div className="min-w-0 pt-2">
-          <div className="label flex items-center gap-2 text-[10px]">
+        <div className="min-w-0 pt-2 max-md:w-full">
+          <div className="label flex flex-wrap items-center gap-2 text-[10px]">
             {league && <span style={{ color: league.accent }}>{league.shortName}</span>}
             <span>{player.positionName ?? player.position}</span>
             {player.number && <span>#{player.number}</span>}
             <span className={player.active ? 'text-win' : 'text-fg-3'}>{player.active ? t('player.active') : t('player.retired')}</span>
           </div>
           {player.hallOfFame && <HallOfFame year={player.hallOfFame} />}
-          <h1 className="t-display mt-2 text-[64px] leading-[0.9] text-fg max-[1300px]:text-[50px]">{player.name}</h1>
+          <h1 className="t-display mt-2 text-[64px] leading-[0.9] text-fg max-[1300px]:text-[50px] max-md:text-[36px]">{player.name}</h1>
           {player.nickname && <div className="mt-1 t-cond text-[15px] text-fg-2">{t('player.nickname', { nick: player.nickname })}</div>}
           {!player.currentTeam && teams.length > 0 && <CareerTeams teams={teams} />}
           {player.currentTeam && (
@@ -341,7 +341,7 @@ function PlayerView({ player }: { player: PlayerPage }) {
           {mlb && (
             <div className="mt-6 flex flex-wrap gap-3" aria-label={t('player.careerLine')}>
               {SUMMARY[summaryGroup].map((k) => (
-                <div key={k} className="hud hud-sm min-w-[112px] px-4 py-2.5">
+                <div key={k} className="hud hud-sm min-w-[112px] px-4 py-2.5 max-md:min-w-0 max-md:flex-[1_1_40%] max-md:px-3">
                   <div className="label text-[9px]">
                     {statDefs(summaryGroup).find((d) => d.key === k)?.label} · {mlb.label}
                   </div>
@@ -351,7 +351,7 @@ function PlayerView({ player }: { player: PlayerPage }) {
             </div>
           )}
 
-          <dl className="mt-6 grid grid-cols-4 gap-x-6 gap-y-3 max-[1300px]:grid-cols-3">
+          <dl className="mt-6 grid grid-cols-4 gap-x-6 gap-y-3 max-[1300px]:grid-cols-3 max-md:grid-cols-2">
             {player.birthDate && (
               <div className="col-span-2 min-w-0">
                 <dt className="label text-[9px]">{t('player.born')}</dt>
@@ -447,11 +447,11 @@ export function PlayerRoute() {
   }
   if (!q.data) {
     return (
-      <div className="grid grid-cols-[300px_1fr] gap-10">
+      <div className="grid grid-cols-[300px_1fr] gap-10 max-md:grid-cols-1">
         <Skeleton className="h-[420px]" />
         <div className="space-y-4 pt-4">
           <Skeleton className="h-6 w-48" />
-          <Skeleton className="h-16 w-[520px]" />
+          <Skeleton className="h-16 w-[520px] max-w-full" />
           <Skeleton className="h-24" />
         </div>
       </div>

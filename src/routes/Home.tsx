@@ -40,10 +40,10 @@ function FeaturedGame({ game }: { game: Game }) {
     const s = game[k]
     const dim = game.status === 'final' && !s.isWinner
     return (
-      <div className={cx('flex min-w-0 items-center gap-4', k === 'home' && 'flex-row-reverse text-right')}>
-        <TeamLogo team={s.team} size={64} />
+      <div className={cx('flex min-w-0 items-center gap-4 max-md:flex-col max-md:gap-2 max-md:text-center', k === 'home' && 'flex-row-reverse text-right max-md:flex-col max-md:text-center')}>
+        <TeamLogo team={s.team} size={64} className="max-md:h-10! max-md:w-10!" />
         <div className="min-w-0">
-          <div className={cx('t-cond truncate text-[clamp(22px,2.3vw,36px)] leading-none', dim ? 'text-fg-3' : 'text-fg')}>{s.team.shortName}</div>
+          <div className={cx('t-cond truncate text-[clamp(22px,2.3vw,36px)] leading-none max-md:text-[16px]', dim ? 'text-fg-3' : 'text-fg')}>{s.team.shortName}</div>
           {s.record && <div className="t-mono text-[11px] text-fg-3">{`${s.record.wins}-${s.record.losses}`}</div>}
         </div>
       </div>
@@ -52,7 +52,7 @@ function FeaturedGame({ game }: { game: Game }) {
   return (
     <Link to={`/game/${game.id}`} className={cx('hud hud-lg hud-hover group relative block overflow-hidden', live && 'hud-live')}>
       <div className="pointer-events-none absolute inset-0 opacity-25 transition-opacity group-hover:opacity-35" style={{ background: `linear-gradient(105deg, ${away} 0%, transparent 45%, transparent 55%, ${home} 100%)` }} />
-      <div className="relative flex items-center justify-between border-b border-line px-6 py-2.5">
+      <div className="relative flex items-center justify-between border-b border-line px-6 py-2.5 max-md:px-4">
         <span className="label text-acc">{t('home.featured')}</span>
         <span className="flex items-center gap-3">
           <GameTypeTag game={game} />
@@ -61,17 +61,17 @@ function FeaturedGame({ game }: { game: Game }) {
           </span>
         </span>
       </div>
-      <div className="relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-6 px-7 py-9">
+      <div className="relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-6 px-7 py-9 max-md:gap-2 max-md:px-3 max-md:py-5">
         {side('away')}
         <div className="flex flex-col items-center gap-1.5">
           {isUnderway(game) ? (
-            <div className="t-mono text-[54px] font-bold leading-none text-fg">
+            <div className="t-mono text-[54px] font-bold leading-none text-fg max-md:text-[34px]">
               {game.away.score}
               <span className="mx-2 text-fg-3">:</span>
               {game.home.score}
             </div>
           ) : (
-            <div className="t-mono text-[44px] font-bold leading-none text-fg">{statusLabel(game)}</div>
+            <div className="t-mono text-[44px] font-bold leading-none text-fg max-md:text-[28px]">{statusLabel(game)}</div>
           )}
           <span className={cx('t-mono text-[11px] tracking-[0.12em]', live ? 'text-live' : 'text-fg-2')}>
             {live && <span className="blip mr-1.5 inline-block h-1.5 w-1.5 bg-live align-middle" />}
@@ -284,7 +284,7 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: EASE }}
-          className="t-display whitespace-nowrap text-[clamp(56px,7.4vw,118px)] text-fg"
+          className="t-display whitespace-nowrap text-[clamp(56px,7.4vw,118px)] text-fg max-md:text-[40px]"
         >
           {weekday} <span className="text-transparent [-webkit-text-stroke:1.5px_var(--fg)]">{monthDay}</span>
         </motion.h1>

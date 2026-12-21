@@ -169,19 +169,19 @@ function NewsPanel({ league, focus, onClose }: { league?: LeagueId; focus?: stri
       <motion.section
         role="dialog"
         aria-label={t('news.title')}
-        className="absolute inset-x-0 bottom-10 z-30 flex max-h-[min(72vh,760px)] flex-col border-t border-line-strong bg-bg"
+        className="absolute inset-x-0 bottom-10 z-30 flex max-h-[min(72vh,760px)] flex-col border-t max-md:max-h-[calc(100dvh-100px)] border-line-strong bg-bg"
         initial={{ y: 24, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         exit={{ y: 16, opacity: 0, transition: { duration: 0.15 } }}
         transition={{ duration: 0.3, ease: EASE }}
       >
-        <header className="flex shrink-0 items-end justify-between gap-6 border-b border-line px-8 pb-3 pt-5">
+        <header className="flex shrink-0 items-end justify-between gap-6 border-b border-line px-8 pb-3 pt-5 max-md:gap-3 max-md:px-4 max-md:pt-4">
           <div>
             <div className="label text-[9.5px]">{scope}</div>
             <h2 className="t-display mt-1 text-[30px] leading-none text-fg">{t('news.title')}</h2>
           </div>
           <div className="flex items-center gap-5">
-            <p className="t-mono max-w-[520px] text-right text-[10.5px] leading-relaxed text-fg-3">
+            <p className="t-mono max-w-[520px] text-right text-[10.5px] leading-relaxed text-fg-3 max-md:hidden">
               {status?.engine === 'deepl' ? t('news.engineDeepl') : t('news.engineOffline')}
             </p>
             <button type="button" onClick={onClose} className="label border border-line px-3 py-2 text-[10px] hover:border-line-strong hover:text-fg">
@@ -189,9 +189,9 @@ function NewsPanel({ league, focus, onClose }: { league?: LeagueId; focus?: stri
             </button>
           </div>
         </header>
-        <div className="min-h-0 flex-1 overflow-y-auto px-8 py-6">
+        <div className="min-h-0 flex-1 overflow-y-auto px-8 py-6 max-md:px-4 max-md:py-4">
           {q.isPending ? (
-            <div className="grid grid-cols-3 gap-4">
+            <div className="grid grid-cols-3 gap-4 max-md:grid-cols-1">
               {[0, 1, 2, 3, 4, 5].map((i) => (
                 <Skeleton key={i} className="h-[260px]" />
               ))}
@@ -199,7 +199,7 @@ function NewsPanel({ league, focus, onClose }: { league?: LeagueId; focus?: stri
           ) : !lead ? (
             <p className="label">{t('news.empty')}</p>
           ) : (
-            <div className="grid grid-cols-3 gap-4">
+            <div className="grid grid-cols-3 gap-4 max-md:grid-cols-1">
               <NewsCard item={lead} lead />
               {rest.map((it, i) => (
                 <NewsCard key={it.id} item={it} index={i} />
@@ -256,17 +256,17 @@ export function NewsCard({ item, lead, index = 0 }: { item: NewsItem; lead?: boo
         delay: Math.min(index, 12) * 0.03,
         ease: EASE
       }}
-      className={cx('hud hud-sm group flex overflow-hidden', lead ? 'col-span-3 flex-row' : 'flex-col')}
+      className={cx('hud hud-sm group flex overflow-hidden', lead ? 'col-span-3 flex-row max-md:col-span-1 max-md:flex-col' : 'flex-col')}
     >
       <button
         type="button"
         onClick={() => openSource(item.url)}
-        className={cx('block shrink-0 text-left', lead && 'w-[58%]')}
+        className={cx('block shrink-0 text-left', lead && 'w-[58%] max-md:w-full')}
         aria-label={`${item.title} (${item.source.name})`}
       >
-        <Picture item={item} className={cx('w-full', lead ? 'h-full min-h-[300px]' : 'aspect-[16/9]')} />
+        <Picture item={item} className={cx('w-full', lead ? 'h-full min-h-[300px] max-md:aspect-[16/9] max-md:h-auto max-md:min-h-0' : 'aspect-[16/9]')} />
       </button>
-      <div className={cx('flex flex-1 flex-col gap-2', lead ? 'px-7 pb-6 pt-6' : 'px-4 pb-4 pt-3')}>
+      <div className={cx('flex flex-1 flex-col gap-2', lead ? 'px-7 pb-6 pt-6 max-md:px-4 max-md:pb-4 max-md:pt-3' : 'px-4 pb-4 pt-3')}>
         <div className="flex items-center gap-2">
           <span className="t-mono text-[10px] uppercase tracking-[0.1em]" style={{ color: league?.accent }}>
             {item.source.name}
@@ -277,7 +277,7 @@ export function NewsCard({ item, lead, index = 0 }: { item: NewsItem; lead?: boo
           </span>
         </div>
         <button type="button" onClick={() => openSource(item.url)} className="text-left">
-          <h3 className={cx('font-serif leading-snug text-fg group-hover:text-acc', lead ? 'text-[26px]' : 'text-[17px]')} lang={original ? item.lang : 'en'}>
+          <h3 className={cx('font-serif leading-snug text-fg group-hover:text-acc', lead ? 'text-[26px] max-md:text-[20px]' : 'text-[17px]')} lang={original ? item.lang : 'en'}>
             {title}
           </h3>
         </button>

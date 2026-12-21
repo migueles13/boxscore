@@ -53,17 +53,17 @@ function Hero({ page, league, seasonPicker, historyButton }: { page: TeamPage; l
     <section className="hud hud-lg relative mb-8 overflow-hidden">
       <div className="pointer-events-none absolute inset-0 opacity-50" style={{ background: `linear-gradient(100deg, color-mix(in srgb, ${colour} 38%, transparent), transparent 60%)` }} />
       <div className="pointer-events-none absolute -left-24 -top-24 h-[360px] w-[360px] rounded-full opacity-30 blur-3xl" style={{ background: colour }} />
-      <div className="relative flex items-center gap-8 px-9 pb-7 pt-8">
-        <TeamLogo team={page.team} size={128} />
+      <div className="relative flex items-center gap-8 px-9 pb-7 pt-8 max-md:flex-wrap max-md:gap-4 max-md:px-4 max-md:pb-5 max-md:pt-5">
+        <TeamLogo team={page.team} size={128} className="max-md:h-16! max-md:w-16!" />
         <div className="min-w-0 flex-1">
-          <div className="label flex items-center gap-2.5 text-[10px]">
+          <div className="label flex flex-wrap items-center gap-2.5 text-[10px]">
             <Flag country={league.country} />
             <Link to={`/league/${league.id}`} className="hover:text-fg">
               {league.name}
             </Link>
             {page.group && page.group !== league.name && <span>· {page.group}</span>}
           </div>
-          <h1 className="t-display mt-2 truncate text-[56px] leading-[0.95] text-fg">{page.team.shortName.toUpperCase()}</h1>
+          <h1 className="t-display mt-2 truncate text-[56px] leading-[0.95] text-fg max-md:text-[30px]">{page.team.shortName.toUpperCase()}</h1>
           {page.team.parent && (
             <div className="mt-3 flex items-center gap-2.5">
               <span className="label text-[9.5px]">{t('team.affiliate')}</span>
@@ -76,26 +76,26 @@ function Hero({ page, league, seasonPicker, historyButton }: { page: TeamPage; l
             {page.firstYear && <span>{t('team.since', { year: page.firstYear })}</span>}
           </div>
         </div>
-        <div className="flex flex-col items-stretch gap-2 self-start">
+        <div className="flex flex-col items-stretch gap-2 self-start max-md:w-full">
           {seasonPicker}
           {historyButton}
         </div>
       </div>
       <div className="relative flex flex-wrap items-stretch border-t border-line">
         {stats.map(([label, value]) => (
-          <div key={label} className="border-r border-line px-6 py-3.5">
+          <div key={label} className="border-r border-line px-6 py-3.5 max-md:w-1/3 max-md:border-b max-md:px-3 max-md:py-2.5">
             <div className="label text-[9.5px]">{label}</div>
-            <div className="t-mono mt-1 text-[22px] leading-none text-fg tabular">{value}</div>
+            <div className="t-mono mt-1 text-[22px] leading-none text-fg tabular max-md:text-[18px]">{value}</div>
           </div>
         ))}
         {form.length > 0 && (
-          <div className="flex items-center gap-3 px-6 py-3.5" aria-label={t('team.form')}>
+          <div className="flex items-center gap-3 px-6 py-3.5 max-md:w-full max-md:px-3" aria-label={t('team.form')}>
             <div className="label text-[9.5px]">{t('team.form')}</div>
             <div className="flex gap-1">
               {form.map((m, i) => (
                 <span
                   key={i}
-                  className={cx('t-mono flex h-6 w-6 items-center justify-center text-[11px]', m === 'W' ? 'bg-volt text-volt-ink' : 'bg-panel-3 text-fg-2')}
+                  className={cx('t-mono flex h-6 w-6 items-center justify-center text-[11px] max-md:h-5 max-md:w-5 max-md:text-[10px]', m === 'W' ? 'bg-volt text-volt-ink' : 'bg-panel-3 text-fg-2')}
                   title={m === 'W' ? t('team.win') : t('team.loss')}
                 >
                   {m}
@@ -117,16 +117,19 @@ function GameRow({ g, teamId }: { g: Game; teamId: string }) {
   return (
     <Link
       to={`/game/${g.id}`}
-      className="group grid grid-cols-[110px_34px_minmax(0,1fr)_auto_140px] items-center gap-3 border-b border-line px-4 py-2 transition-colors last:border-b-0 hover:bg-panel-2"
+      className="group grid grid-cols-[110px_34px_minmax(0,1fr)_auto_140px] items-center gap-3 border-b border-line px-4 py-2 max-md:grid-cols-[64px_18px_minmax(0,1fr)_auto] max-md:gap-2 max-md:px-3 transition-colors last:border-b-0 hover:bg-panel-2"
     >
       <span className="t-mono text-[11.5px] text-fg-2">{formatDateLabel(g.officialDate)}</span>
       <span className="t-mono text-[11px] text-fg-3">{r.home ? 'vs' : '@'}</span>
       <span className="flex min-w-0 items-center gap-2.5">
         <TeamLogo team={r.opp.team} size={22} />
-        <span className="truncate t-cond text-[14.5px] text-fg">{r.opp.team.name}</span>
+        <span className="truncate t-cond text-[14.5px] text-fg">
+          <span className="max-md:hidden">{r.opp.team.name}</span>
+          <span className="md:hidden">{r.opp.team.shortName}</span>
+        </span>
         <GameTypeTag game={g} />
       </span>
-      <span className="t-mono text-[11px] text-fg-3">{g.status === 'final' && g.decisions?.winner ? `W ${g.decisions.winner.shortName ?? g.decisions.winner.name}` : ''}</span>
+      <span className="t-mono text-[11px] text-fg-3 max-md:hidden">{g.status === 'final' && g.decisions?.winner ? `W ${g.decisions.winner.shortName ?? g.decisions.winner.name}` : ''}</span>
       <span className="flex items-center justify-end gap-2.5">
         {r.mark ? (
           <>
@@ -209,7 +212,8 @@ function RosterTab({ page }: { page: TeamPage }) {
             <h3 className="t-cond text-[15px] uppercase tracking-wide text-fg">{t(GROUP_LABEL[group])}</h3>
             <span className="t-mono text-[11px] text-fg-3">{players.length}</span>
           </div>
-          <table className="hud hud-sm w-full text-left" aria-label={t(GROUP_LABEL[group])}>
+          <div className="no-scrollbar max-md:overflow-x-auto">
+          <table className="hud hud-sm w-full text-left max-md:min-w-[520px]" aria-label={t(GROUP_LABEL[group])}>
             <thead>
               <tr className="label text-[9.5px]">
                 <th className="w-12 px-4 py-2 font-normal">#</th>
@@ -238,6 +242,7 @@ function RosterTab({ page }: { page: TeamPage }) {
               ))}
             </tbody>
           </table>
+          </div>
         </section>
       ))}
     </div>
@@ -345,7 +350,8 @@ function HistoryTab({ page, league, onSeason }: { page: TeamPage; league: League
 
       {recordsQ.isPending ? <Skeleton className="mb-6 h-[220px]" /> : recordsQ.data && <RecordBoards records={recordsQ.data} colour={colour} title={t('team.records')} note={t('team.recordsNote')} />}
 
-      <table className="hud hud-sm w-full text-left" aria-label={t('team.history')}>
+      <div className="no-scrollbar max-md:overflow-x-auto">
+      <table className="hud hud-sm w-full text-left max-md:min-w-[520px]" aria-label={t('team.history')}>
         <thead>
           <tr className="label text-[9.5px]">
             <th className="w-64 px-4 py-2 font-normal">{t('team.season')}</th>
@@ -402,6 +408,7 @@ function HistoryTab({ page, league, onSeason }: { page: TeamPage; league: League
           })}
         </tbody>
       </table>
+      </div>
       <p className="t-mono mt-3 text-[10.5px] text-fg-3">{t('team.historyNote')}</p>
     </div>
   )

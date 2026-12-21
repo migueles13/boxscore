@@ -11,6 +11,7 @@ import { PhaseDot } from '../PhaseChip'
 import { WbcCountdown } from '../WbcTicket'
 import { TeamLogo } from '../TeamLogo'
 import { cx, teamPath } from '../ui'
+import { setNavOpen, useNavOpen } from '@/lib/navStore'
 
 function NavItem({ to, icon, label }: { to: string; icon: ReactNode; label: string }) {
   return (
@@ -111,9 +112,20 @@ export function Sidebar() {
   const { data: statuses } = useLeagueStatuses()
   const now = useNow(60_000)
   const byLeague = new Map(statuses?.map((s) => [s.league, s]))
+  const open = useNavOpen()
 
   return (
-    <aside className="flex w-[232px] shrink-0 flex-col border-r border-line bg-bg-deep">
+    <>
+    {/* Below 1024 px (tablets, phones): the list is a drawer over the page, closed by tapping outside it. */}
+    {open && <div className="fixed inset-0 z-40 bg-black/55 lg:hidden" aria-hidden onClick={() => setNavOpen(false)} />}
+    <aside
+      className={cx(
+        'flex w-[232px] shrink-0 flex-col border-r border-line bg-bg-deep',
+        'max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:w-[280px] max-lg:transition-transform max-lg:duration-200',
+        !open && 'max-lg:-translate-x-full max-lg:invisible'
+      )}
+      aria-label={t('nav.leagues')}
+    >
       <nav className="flex flex-col pt-3">
         <NavItem to="/" icon={<HomeIcon />} label={t('nav.home')} />
       </nav>
@@ -148,6 +160,7 @@ export function Sidebar() {
         <NavItem to="/settings" icon={<GearIcon />} label={t('nav.settings')} />
       </div>
     </aside>
+    </>
   )
 }
 

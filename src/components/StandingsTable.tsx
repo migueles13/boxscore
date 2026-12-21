@@ -36,6 +36,9 @@ function TeamCell({ r, fav, compact }: { r: StandingsRow; fav: boolean; compact?
   )
 }
 
+/** Columns left out on a phone, where W, L, PCT, GB, streak and run differential fit. */
+const PHONE_HIDDEN: ReadonlySet<string> = new Set(['HOME', 'AWAY', 'L10', 'RS', 'RA'])
+
 export function StandingsTable({ group, favorites = [], compact }: { group: StandingsGroup; favorites?: string[]; compact?: boolean }) {
   const noRuns = group.rows.every((r) => !r.runsScored && !r.runsAllowed)
   const empty: Partial<Record<Col, boolean>> = {
@@ -60,13 +63,14 @@ export function StandingsTable({ group, favorites = [], compact }: { group: Stan
         <h3 className="t-cond text-[16px] text-fg">{group.name}</h3>
         {group.playoffSpots && <span className="label text-[9.5px]">{t('standings.topAdvance', { n: group.playoffSpots })}</span>}
       </div>
+      <div className="no-scrollbar overflow-x-auto">
       <table className="w-full border-collapse text-[13.5px]">
         <thead>
           <tr className="label text-[9.5px]">
-            <th className="w-10 py-2.5 pl-5 text-left font-medium">#</th>
+            <th className="w-10 py-2.5 pl-5 text-left font-medium max-md:w-7 max-md:pl-3">#</th>
             <th className="py-2.5 pl-3 text-left font-medium">{t('standings.team')}</th>
             {cols.map((c) => (
-              <th key={c} className="px-2.5 py-2.5 text-right font-medium last:pr-5">
+              <th key={c} className={cx('px-2.5 py-2.5 text-right font-medium last:pr-5 max-md:px-2', PHONE_HIDDEN.has(c) && 'max-md:hidden')}>
                 {t(`standings.col.${c}`)}
               </th>
             ))}
@@ -93,7 +97,7 @@ export function StandingsTable({ group, favorites = [], compact }: { group: Stan
             return (
               <Fragment key={r.team.id}>
                 <tr className={cx('border-t border-line transition-colors hover:bg-panel-2', fav && 'bg-[color-mix(in_srgb,var(--volt)_6%,transparent)]')}>
-                  <td className="py-2 pl-5 t-mono text-[11.5px] text-fg-3">{String(r.rank).padStart(2, '0')}</td>
+                  <td className="py-2 pl-5 t-mono text-[11.5px] text-fg-3 max-md:pl-3">{String(r.rank).padStart(2, '0')}</td>
                   <td className="py-2 pl-3">
                     <TeamCell r={r} fav={fav} compact={compact} />
                   </td>
@@ -101,7 +105,8 @@ export function StandingsTable({ group, favorites = [], compact }: { group: Stan
                     <td
                       key={c}
                       className={cx(
-                        'relative px-2.5 py-2 text-right t-mono text-[12.5px] last:pr-5',
+                        'relative px-2.5 py-2 text-right t-mono text-[12.5px] last:pr-5 max-md:px-2',
+                        PHONE_HIDDEN.has(c) && 'max-md:hidden',
                         c === 'W' || c === 'L' || c === 'PCT' ? 'text-fg' : 'text-fg-2',
                         c === 'DIFF' && r.runDiff > 0 && 'text-win',
                         c === 'DIFF' && r.runDiff < 0 && 'text-live'
@@ -130,6 +135,7 @@ export function StandingsTable({ group, favorites = [], compact }: { group: Stan
           })}
         </tbody>
       </table>
+      </div>
     </div>
   )
 }

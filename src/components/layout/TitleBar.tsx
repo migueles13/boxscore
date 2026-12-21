@@ -10,6 +10,7 @@ import { useNow } from '@/lib/useNow'
 import { Mark } from '../Mark'
 import { SearchButton } from './SearchPalette'
 import { cx } from '../ui'
+import { setNavOpen, useNavOpen } from '@/lib/navStore'
 
 const ORDER: Record<Game['status'], number> = { live: 0, final: 1, pregame: 2, scheduled: 2, suspended: 3, postponed: 4, cancelled: 5 }
 
@@ -67,24 +68,43 @@ function Ticker() {
   )
 }
 
-/** Top bar: name, live score ticker, search and the Lisbon clock. */
+/** Phone layout: opens the league list. */
+function MenuButton() {
+  const open = useNavOpen()
+  return (
+    <button
+      type="button"
+      onClick={() => setNavOpen(!open)}
+      aria-label={t('nav.menu')}
+      aria-expanded={open}
+      className="flex w-12 shrink-0 items-center justify-center border-r border-line text-fg lg:hidden"
+    >
+      <svg viewBox="0 0 20 20" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
+        <path d="M3 5.5h14M3 10h14M3 14.5h9" />
+      </svg>
+    </button>
+  )
+}
+
+/** Top bar: name, live score ticker, search and the Lisbon clock. On a phone: menu, name, search, clock. */
 export function TitleBar() {
   const now = useNow(1000)
   const time = formatTime(now)
   return (
     <div className="drag relative z-20 flex h-11 shrink-0 items-stretch border-b border-line bg-bg-deep">
-      <div className="flex w-[232px] shrink-0 items-center gap-2.5 border-r border-line pl-4 text-fg">
+      <MenuButton />
+      <div className="flex w-[232px] shrink-0 items-center gap-2.5 border-r border-line pl-4 text-fg max-lg:w-auto max-lg:pr-4 max-md:flex-1 max-md:border-r-0 max-md:pl-3">
         <Mark size={18} />
         <span className="t-display text-[15px] tracking-[0.08em]">{t('app.name')}</span>
       </div>
-      <div className="flex shrink-0 items-center gap-2 border-r border-line bg-volt px-3 text-volt-ink">
+      <div className="flex shrink-0 items-center gap-2 border-r border-line bg-volt px-3 text-volt-ink max-md:hidden">
         <span className="t-mono text-[10px] font-bold tracking-[0.16em]">{t('ticker.label')}</span>
       </div>
-      <div className="min-w-0 flex-1">
+      <div className="min-w-0 flex-1 max-md:hidden">
         <Ticker />
       </div>
       <SearchButton />
-      <div className="flex shrink-0 items-center gap-3 border-l border-line px-4" aria-label={`${t('app.lisbon')} ${time}`}>
+      <div className="flex shrink-0 items-center gap-3 border-l border-line px-4 max-md:gap-2 max-md:px-3" aria-label={`${t('app.lisbon')} ${time}`}>
         <span className="label hidden xl:inline">{formatDateLabel(dateKeyInTz(now))}</span>
         <span className="t-mono text-[13px] font-semibold text-fg">
           {time.slice(0, 2)}

@@ -320,7 +320,7 @@ Princípios:
 - **Tipografia**: Archivo variável, expandida (largura 125 %) e pesada nos títulos, condensada nos rótulos e nomes de equipa; JetBrains Mono para números e rótulos de telemetria; Doto (dot-matrix) para dígitos LED; Source Serif 4 para notícias
 - **Movimento** (Framer Motion, respeita "reduzir movimento"): entradas em cascata, barra de separador que desliza, dígitos que mudam com animação, ticker contínuo, lâmpadas da contagem
 - Nada de cartões arredondados genéricos, gradientes roxos nem texturas de estádio
-- Modo escuro por defeito e modo claro; desktop-first, largura mínima ~1100 px
+- Modo escuro por defeito e modo claro; desktop-first, adaptado a telemóvel e tablet (fase 14)
 - Acessível: contraste AA, bases ocupadas com preenchimento e contorno (nunca só cor), estados com texto
 
 ## 6. Idioma e formatos
@@ -381,7 +381,7 @@ Princípios:
 11. ~~**Notificações**~~ (retirada em 2026-12-21: o site não tem contas, favoritos nem notificações)
 12. ✅ (feito em 2026-12-21) **Modo Torneio**: motor genérico que se liga sozinho + WBC (`/wbc`, pools, bracket, seleções com cartas "WBC") + World Series e Japan Series exclusivas na Home (temas próprios, animação do campeão) + finais da LIDOM/LVBP com destaque sem exclusividade. Testar em modo replay com o WBC 2026 e a World Series/Japan Series 2026; os playoffs da LIDOM/LVBP em janeiro servem de teste real
 13. ✅ (feito em 2026-12-21) **Páginas "About the league"** (conteúdo em inglês: história, formato, playoffs, estádios, regras próprias, lendas)
-14. **Adaptar para telemóvel** (o site é desktop-first, largura mínima 1100 px)
+14. ✅ (feito em 2026-12-21) **Adaptar para telemóvel**: barra lateral em gaveta abaixo de 1024 px, páginas sem scroll lateral a 375 px (tabelas largas e bracket com scroll próprio), o desktop fica igual
 15. **Polimento** visual e animações, incluindo o **look de cada liga mais próximo da sua imagem e branding atuais** (cores, tipografia e estilo de cada liga nas suas páginas, dentro do visual "Night broadcast"; pedido do dono, 2026-12-21)
 
 **Versão web** (feita em 2026-12-21, antes da fase 12): o site Boxscore no GitHub Pages substitui a app de PC, que ficou guardada na tag `v1.0-desktop` / ramo `desktop` (ver CLAUDE.md, "Versão web: Boxscore").
