@@ -378,16 +378,23 @@ Princípios:
 8. ✅ (feito em 2026-12-12) **Diamond Reference, parte 2**: ~~histórico Lahman~~ (decidido: sem Lahman; OPS+/ERA+ pelas médias da liga da API MLB, sem estádio) + registo Chadwick, jogadores NPB pelo npb.jp (retirados só com nome romanizado), jogadores juntos entre MLB e NPB; **história completa das equipas**: ~~títulos~~ (feito em 2026-12-11), época a época de todas as épocas da fonte, recordes do clube (MLB Stats)
 9. ✅ (feito em 2026-12-13) **Onboarding + preferências + favoritos** (as regras de notificação ficam guardadas; o envio é a fase 11)
 10. ✅ (feito em 2026-12-14; fases reordenadas a pedido do dono) **KBO + ligas novas**: adaptador KBO (calendário, linescore, classificações, playoffs, estatísticas da época atual, histórico desde 2010, página de equipa), NBL (Reino Unido) e Colômbia pela plataforma WBSC, Série do Caribe retirada. Taiwan (CPBL) ficou de fora: sem fonte grátis utilizável
-11. **Notificações** (liveWatcher + notificações nativas + menu da bandeja)
-12. **Modo Torneio**: motor genérico + WBC (`/wbc`, pools, bracket, seleções) + World Series e Japan Series exclusivas + finais das outras ligas. Testar em modo replay com o WBC 2026 e a World Series/Japan Series 2026 (não há nenhum a decorrer agora); os playoffs da LIDOM/LVBP em janeiro servem de teste real
-13. **Páginas "Sobre a liga"** (conteúdo)
-14. **Polimento visual + animações + instalador (electron-builder) + extras**
+11. ~~**Notificações**~~ (retirada em 2026-12-21: o site não tem contas, favoritos nem notificações)
+12. **Modo Torneio**: motor genérico que se liga sozinho + WBC (`/wbc`, pools, bracket, seleções com cartas "WBC") + World Series e Japan Series exclusivas na Home (temas próprios, animação do campeão) + finais da LIDOM/LVBP com destaque sem exclusividade. Testar em modo replay com o WBC 2026 e a World Series/Japan Series 2026; os playoffs da LIDOM/LVBP em janeiro servem de teste real
+13. **Páginas "About the league"** (conteúdo em inglês: história, formato, playoffs, estádios, regras próprias, lendas)
+14. **Adaptar para telemóvel** (o site é desktop-first, largura mínima 1100 px)
+15. **Polimento** visual e animações
 
-**Para tentar outra vez** (decidido em 2026-12-18): fonte grátis para a CPBL (Taiwan; hoje só a Wikipedia chinesa, sem jogos um a um); fonte mais completa para a KBO (boxscores, épocas passadas) para a tirar de "Soon", e páginas de jogador KBO pelo site inglês. Ver CLAUDE.md.
+**Versão web** (feita em 2026-12-21, antes da fase 12): o site Boxscore no GitHub Pages substitui a app de PC, que ficou guardada na tag `v1.0-desktop` / ramo `desktop` (ver CLAUDE.md, "Versão web: Boxscore").
 
-**Versão web** (pedida em 2026-12-20, antes das fases 11–14; detalhes por decidir, ver CLAUDE.md "Próximo passo"): a app de PC ficou guardada na tag `v1.0-desktop` / ramo `desktop`.
+**Fica para depois** (decidido em 2026-12-21; não entra nas fases acima):
+- Modo "Bar de desporto": vários jogos ao vivo numa grelha
+- Vista de calendário internacional ("o que há para ver hoje, a qualquer hora")
+- Gamecast: probabilidade de vitória (MLB, `v1/game/{pk}/winProbability`) e zona de strike com os lançamentos do batedor
+- Fonte grátis para a CPBL (Taiwan; hoje só a Wikipedia chinesa, sem jogos um a um)
+- Fonte mais completa para a KBO (boxscores, épocas passadas) para a tirar de "Soon", e páginas de jogador KBO pelo site inglês
+- Chave DeepL grátis (Secret `DEEPL_API_KEY`) para as notícias em japonês e coreano
 
-Critério de "feito" em cada fase: funciona com dados reais, testes a passar, e verificado na app aberta (screenshots via Playwright-Electron).
+Critério de "feito" em cada fase: funciona com dados reais, testes a passar, e verificado no site aberto (screenshots via Playwright, `npm run test:e2e`).
 
 ---
 
