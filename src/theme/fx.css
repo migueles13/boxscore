@@ -2,9 +2,14 @@
 /* In the components layer, so Tailwind utilities (absolute, etc.) still win over these. */
 @layer components {
 
-/* App background: fine grid fading out from the top, a faint accent glow and film grain. */
+/*
+ * App background: fine grid fading out from the top, a faint accent glow and film grain.
+ * The grain sits under the content (isolated, z-index -1), so its blend is worked out once
+ * against the still background instead of over every scrolling or animating element.
+ */
 .app-bg {
   position: relative;
+  isolation: isolate;
   background:
     radial-gradient(ellipse 70% 42% at 70% -12%, var(--glow), transparent 70%),
     var(--bg);
@@ -27,7 +32,7 @@
   inset: 0;
   pointer-events: none;
   opacity: var(--grain);
-  z-index: 50;
+  z-index: -1;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
   mix-blend-mode: overlay;
 }
@@ -183,4 +188,11 @@
 }
 .no-scrollbar::-webkit-scrollbar {
   display: none;
+}
+
+/* A league's brand colours under its page title (phase 15): the main colour, then the second. */
+.brand-stripe {
+  height: 4px;
+  background: linear-gradient(90deg, var(--brand-1) 0 62%, var(--brand-2) 62% 100%);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--fg) 8%, transparent);
 }

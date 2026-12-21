@@ -7,8 +7,15 @@ import { createLogger } from './log'
 
 const log = createLogger('cache')
 
+export interface PersistentRow {
+  body: string
+  fetchedAt: number
+  expiresAt: number
+}
+
+/** Reads may be asynchronous (IndexedDB is read one key at a time, when a request needs it). */
 export interface PersistentStore {
-  read(key: string): { body: string; fetchedAt: number; expiresAt: number } | undefined
+  read(key: string): PersistentRow | undefined | Promise<PersistentRow | undefined>
   write(key: string, body: string, fetchedAt: number, expiresAt: number): void
 }
 
@@ -40,8 +47,10 @@ export class TtlCache {
     let entry = this.mem.get(key)
 
     if (!entry && options.persist && this.store) {
-      const row = this.store.read(key)
-      if (row) {
+      const row = await Promise.resolve(this.store.read(key)).catch(() => undefined)
+      // Another request may have filled the key while the store was being read.
+      entry = this.mem.get(key)
+      if (!entry && row) {
         try {
           entry = { value: JSON.parse(row.body), fetchedAt: row.fetchedAt, expiresAt: row.expiresAt }
           this.remember(key, entry)
@@ -104,11 +113,11 @@ export class TtlCache {
   }
 
   /** A cached value, fresh or stale, without loading anything (undefined when there is none). */
-  peek<T>(key: string, options: CacheOptions = {}): T | undefined {
+  async peek<T>(key: string, options: CacheOptions = {}): Promise<T | undefined> {
     const e = this.mem.get(key)
     if (e) return e.value as T
     if (!options.persist || !this.store) return undefined
-    const row = this.store.read(key)
+    const row = await Promise.resolve(this.store.read(key)).catch(() => undefined)
     if (!row) return undefined
     try {
       const value = JSON.parse(row.body) as T

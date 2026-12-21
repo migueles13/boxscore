@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { getLeague } from '@shared/leagues'
 import type { Game, PlayoffRound, PlayoffSeries, Playoffs, RoundRobinRow, SeriesTeam } from '@shared/types'
 import { formatDateLabel } from '@shared/time'
@@ -144,7 +144,7 @@ function RoundRobinTable({ rows }: { rows: RoundRobinRow[] }) {
 
 function GamesList({ title, games, onClose }: { title: string; games: Game[]; onClose: () => void }) {
   return (
-    <motion.section
+    <m.section
       initial={{ opacity: 0, height: 0 }}
       animate={{ opacity: 1, height: 'auto' }}
       exit={{ opacity: 0, height: 0 }}
@@ -174,7 +174,7 @@ function GamesList({ title, games, onClose }: { title: string; games: Game[]; on
           </Stagger>
         )}
       </div>
-    </motion.section>
+    </m.section>
   )
 }
 
@@ -287,7 +287,7 @@ function ChampionBanner({ team, season, accent }: { team: SeriesTeam['team']; se
   const colour = useTeamColour(team.id, accent)
   const label = getLeague(team.league)
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, ease: EASE }}
@@ -303,6 +303,6 @@ function ChampionBanner({ team, season, accent }: { team: SeriesTeam['team']; se
       <svg viewBox="0 0 40 40" className="relative ml-auto h-14 w-14 shrink-0 text-gold max-md:hidden" aria-hidden>
         <path d="M10 6h20v8a10 10 0 0 1-20 0zM10 9H5a5 5 0 0 0 5 7M30 9h5a5 5 0 0 1-5 7M16 24h8l1 6h-10zM12 33h16v3H12z" fill="none" stroke="currentColor" strokeWidth="1.5" />
       </svg>
-    </motion.div>
+    </m.div>
   )
 }

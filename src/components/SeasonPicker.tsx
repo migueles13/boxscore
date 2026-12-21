@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import type { LeagueSeasons } from '@shared/types'
 import { t } from '@/i18n'
 import { usePopover } from '@/lib/usePopover'
@@ -57,7 +57,7 @@ export function SeasonPicker({
       </button>
       <AnimatePresence>
         {open && (
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: -6 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -4 }}
@@ -100,7 +100,7 @@ export function SeasonPicker({
                 </div>
               </div>
             ))}
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
     </div>

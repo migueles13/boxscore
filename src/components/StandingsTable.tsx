@@ -97,7 +97,7 @@ export function StandingsTable({ group, favorites = [], compact }: { group: Stan
             return (
               <Fragment key={r.team.id}>
                 <tr className={cx('border-t border-line transition-colors hover:bg-panel-2', fav && 'bg-[color-mix(in_srgb,var(--volt)_6%,transparent)]')}>
-                  <td className="py-2 pl-5 t-mono text-[11.5px] text-fg-3 max-md:pl-3">{String(r.rank).padStart(2, '0')}</td>
+                  <td className="py-2 pl-5 t-mono text-[11.5px] text-fg-3 max-md:pl-3">{r.rank}</td>
                   <td className="py-2 pl-3">
                     <TeamCell r={r} fav={fav} compact={compact} />
                   </td>

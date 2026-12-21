@@ -77,7 +77,7 @@
     "sources": "Data sources",
     "sourcesText": "MLB Stats API (MLB, minors, winter leagues, WBC), npb.jp, beisbolencuba.com, the WBSC federations' stats sites, BSM (Germany) and the news feeds of each outlet. News show a headline and a short summary only, with a link to the source.",
     "news": "News",
-    "newsText": "Collected every 30 minutes. Spanish, Japanese and Korean stories are translated to English, with the original language marked."
+    "newsText": "Collected every 30 minutes. Spanish stories are translated to English, with the original language marked; Japanese and Korean stories are left out for now."
   },
   "errors": {
     "generic": "Something went wrong",

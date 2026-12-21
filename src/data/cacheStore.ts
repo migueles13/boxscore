@@ -1,33 +1,25 @@
 /**
  * The persistent half of `TtlCache` in the browser: entries marked `persist` (seasons,
  * history, awards, past games...) are kept in IndexedDB, so a second visit starts warm.
- * The cache reads synchronously, so every entry is loaded into memory at start-up;
- * entries expired for more than 30 days are dropped then.
+ * Rows are read one at a time when a request needs them (the site does not wait for the
+ * whole store at start-up); rows expired for more than 30 days are dropped in the background.
  */
-import type { PersistentStore } from '@core/lib/cache'
-import { idbDelete, idbEntries, idbPut } from './idb'
-
-interface Row {
-  body: string
-  fetchedAt: number
-  expiresAt: number
-}
+import type { PersistentRow, PersistentStore } from '@core/lib/cache'
+import { idbDeleteWhere, idbGet, idbPut } from './idb'
 
 const KEEP_EXPIRED_MS = 30 * 24 * 60 * 60 * 1000
 
-export async function openCacheStore(now = Date.now()): Promise<PersistentStore> {
-  const rows = new Map<string, Row>()
-  const old: string[] = []
-  for (const [key, row] of await idbEntries<Row>('cache')) {
-    if (row.expiresAt + KEEP_EXPIRED_MS < now) old.push(key)
-    else rows.set(key, row)
-  }
-  void idbDelete('cache', old)
+export function openCacheStore(now = Date.now()): PersistentStore {
+  // Rows written during this visit: a later read must not race the IndexedDB write.
+  const written = new Map<string, PersistentRow>()
+  const prune = () => void idbDeleteWhere<PersistentRow>('cache', (row) => row.expiresAt + KEEP_EXPIRED_MS < now)
+  if (typeof requestIdleCallback === 'function') requestIdleCallback(prune, { timeout: 10_000 })
+  else setTimeout(prune, 5_000)
   return {
-    read: (key) => rows.get(key),
+    read: (key) => written.get(key) ?? idbGet<PersistentRow>('cache', key),
     write: (key, body, fetchedAt, expiresAt) => {
       const row = { body, fetchedAt, expiresAt }
-      rows.set(key, row)
+      written.set(key, row)
       void idbPut('cache', key, row)
     }
   }

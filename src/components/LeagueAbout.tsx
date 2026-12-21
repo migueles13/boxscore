@@ -27,8 +27,6 @@ export function LeagueAboutView({ league, clubs }: { league: LeagueDef; clubs?: 
   if (q.isPending) return <Skeleton className="h-[420px]" />
   const a = q.data
   if (!a) return <Empty word={t('about.noneWord')}>{t('about.none')}</Empty>
-  let n = 0
-  const num = () => String(++n).padStart(2, '0')
   return (
     <article aria-label={t('about.title', { league: league.shortName })} style={{ ['--lg' as string]: league.accent }}>
       <p className="t-display mb-6 max-w-[980px] text-[clamp(20px,2vw,28px)] leading-[1.15] text-fg">{a.tagline}</p>
@@ -44,17 +42,17 @@ export function LeagueAboutView({ league, clubs }: { league: LeagueDef; clubs?: 
 
       <div className="grid grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] gap-10 max-[1300px]:grid-cols-1">
         <div>
-          <SectionTitle n={num()}>{t('about.history')}</SectionTitle>
+          <SectionTitle>{t('about.history')}</SectionTitle>
           <Prose paragraphs={a.history} lead />
-          <SectionTitle n={num()}>{t('about.format')}</SectionTitle>
+          <SectionTitle>{t('about.format')}</SectionTitle>
           <Prose paragraphs={a.format} />
-          <SectionTitle n={num()}>{t('about.postseason')}</SectionTitle>
+          <SectionTitle>{t('about.postseason')}</SectionTitle>
           <Prose paragraphs={a.postseason} />
         </div>
         <aside>
           {a.rules.length > 0 && (
             <>
-              <SectionTitle n={num()}>{t('about.rules')}</SectionTitle>
+              <SectionTitle>{t('about.rules')}</SectionTitle>
               <div className="flex flex-col gap-2.5">
                 {a.rules.map((r) => (
                   <div key={r.title} className="hud hud-sm border-l-2 px-4 py-3" style={{ borderLeftColor: 'var(--lg)' }}>
@@ -67,7 +65,7 @@ export function LeagueAboutView({ league, clubs }: { league: LeagueDef; clubs?: 
           )}
           {a.legends.length > 0 && (
             <>
-              <SectionTitle n={num()}>{a.legendsTitle ?? t('about.legends')}</SectionTitle>
+              <SectionTitle>{a.legendsTitle ?? t('about.legends')}</SectionTitle>
               <ol className="flex flex-col">
                 {a.legends.map((l) => (
                   <li key={l.name} className="border-t border-line py-2.5 first:border-t-0">
@@ -83,7 +81,7 @@ export function LeagueAboutView({ league, clubs }: { league: LeagueDef; clubs?: 
 
       {a.venues.length > 0 && (
         <>
-          <SectionTitle n={num()} className="mt-12">
+          <SectionTitle className="mt-12">
             {t('about.venues')}
           </SectionTitle>
           <div className="grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-3">
@@ -106,7 +104,7 @@ export function LeagueAboutView({ league, clubs }: { league: LeagueDef; clubs?: 
 
       {clubs && (
         <>
-          <SectionTitle n={num()} className="mt-12">
+          <SectionTitle className="mt-12">
             {t('about.clubs')}
           </SectionTitle>
           {clubs}

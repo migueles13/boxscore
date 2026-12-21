@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import type { GameMedia as GameMediaData, GameMediaLink, GameVideo } from '@shared/types'
 import { t } from '@/i18n'
 import { openExternal } from '@/lib/api'
@@ -58,7 +58,7 @@ export function GameMediaSection({ media }: { media: GameMediaData | undefined }
   if (videos.length === 0 && links.length === 0) return null
 
   return (
-    <motion.section initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, ease: EASE }}>
+    <m.section initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, ease: EASE }}>
       {videos.length > 0 && current && (
         <div className="hud grid grid-cols-1 overflow-hidden xl:grid-cols-[1fr_340px]">
           <div className="relative bg-black">
@@ -118,6 +118,6 @@ export function GameMediaSection({ media }: { media: GameMediaData | undefined }
           ))}
         </div>
       )}
-    </motion.section>
+    </m.section>
   )
 }

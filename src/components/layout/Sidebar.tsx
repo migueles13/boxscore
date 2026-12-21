@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { NavLink } from 'react-router'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { MAIN_LEAGUES, MINOR_LEAGUES, getLeague, type LeagueDef, type LeagueId } from '@shared/leagues'
 import type { LeagueStatus } from '@shared/types'
 import { t } from '@/i18n'
@@ -24,7 +24,7 @@ function NavItem({ to, icon, label }: { to: string; icon: ReactNode; label: stri
     >
       {({ isActive }) => (
         <>
-          {isActive && <motion.span layoutId="nav-bar" className="absolute inset-y-1 left-0 w-[2px] bg-volt" />}
+          {isActive && <m.span layoutId="nav-bar" className="absolute inset-y-1 left-0 w-[2px] bg-volt" />}
           <span className="w-4 text-center">{icon}</span>
           {label}
         </>
@@ -68,7 +68,7 @@ function LeagueItem({ league, status, main, muted }: { league: LeagueDef; status
     >
       {({ isActive }) => (
         <>
-          {isActive && <motion.span layoutId="nav-bar" className="absolute inset-y-0 left-0 w-[2px]" style={{ background: league.accent }} />}
+          {isActive && <m.span layoutId="nav-bar" className="absolute inset-y-0 left-0 w-[2px]" style={{ background: league.accent }} />}
           {minor && (
             <span className="t-mono w-8 text-[10px]" style={{ color: isActive ? league.accent : undefined }}>
               {index}

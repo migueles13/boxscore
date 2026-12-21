@@ -4,7 +4,7 @@
  */
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 import { getLeague } from '@shared/leagues'
 import type { Game, PlayoffSeries, TeamRef, TournamentEvent } from '@shared/types'
 import { dateKeyInTz, formatDateLabel, formatTime } from '@shared/time'
@@ -120,7 +120,7 @@ function Confetti({ id }: { id: string }) {
 
 function ChampionCard({ team, title, season }: { team: TeamRef; title: string; season: number }) {
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 12, rotate: -2 }}
       animate={{ opacity: 1, y: 0, rotate: 0 }}
       transition={{ duration: 0.7, ease: EASE }}
@@ -135,7 +135,7 @@ function ChampionCard({ team, title, season }: { team: TeamRef; title: string; s
       <span className="t-mono text-[11px] tracking-[0.3em]" style={{ color: 'var(--t-text)' }}>
         ★ {t('tournament.champions').toUpperCase()} ★
       </span>
-    </motion.div>
+    </m.div>
   )
 }
 

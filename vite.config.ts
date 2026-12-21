@@ -65,7 +65,19 @@ export default defineConfig(({ mode }) => {
     plugins: [react(), tailwindcss(), cspPlugin(env.VITE_PROXY_URL ?? '')],
     build: {
       outDir: resolve(root, 'dist'),
-      emptyOutDir: true
+      emptyOutDir: true,
+      rolldownOptions: {
+        output: {
+          // Libraries in their own files: they rarely change, so the browser keeps them
+          // across deploys and only the site's own code is downloaded again.
+          codeSplitting: {
+            groups: [
+              { name: 'react', test: /node_modules[\\/](react|react-dom|scheduler|react-router)[\\/]/, priority: 3 },
+              { name: 'query', test: /node_modules[\\/]@tanstack[\\/]/, priority: 1 }
+            ]
+          }
+        }
+      }
     },
     server: { port: 5173, strictPort: true },
     preview: { port: 4173, strictPort: true }

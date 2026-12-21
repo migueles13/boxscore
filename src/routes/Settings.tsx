@@ -16,11 +16,10 @@ function Row({ label, hint, children }: { label: string; hint?: string; children
   )
 }
 
-function Group({ title, n, children }: { title: string; n: string; children: ReactNode }) {
+function Group({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="mb-8">
       <h2 className="mb-3 flex items-center gap-3">
-        <span className="t-mono text-[11px] text-acc">{n}</span>
         <span className="t-cond text-[16px] text-fg">{title}</span>
         <span className="h-px flex-1 bg-line" />
       </h2>
@@ -41,9 +40,9 @@ export function SettingsRoute() {
 
   return (
     <div className="max-w-[1120px]">
-      <PageHeader index="SYS" kicker={t('settings.subtitle')} title={t('settings.title')} />
+      <PageHeader kicker={t('settings.subtitle')} title={t('settings.title')} />
 
-      <Group n="01" title={t('settings.appearance')}>
+      <Group title={t('settings.appearance')}>
         <Row label={t('settings.theme')} hint={t('settings.themeHint')}>
           <Segmented<ThemeMode>
             id="theme"
@@ -58,7 +57,7 @@ export function SettingsRoute() {
         </Row>
       </Group>
 
-      <Group n="02" title={t('settings.about')}>
+      <Group title={t('settings.about')}>
         <Row label={t('settings.aboutSite')} hint={t('settings.aboutSiteText')} />
         <Row label={t('settings.sources')} hint={t('settings.sourcesText')} />
         <Row label={t('settings.news')} hint={t('settings.newsText')} />

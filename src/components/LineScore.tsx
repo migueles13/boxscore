@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import type { Game, LineScore as LineScoreData } from '@shared/types'
 import { t } from '@/i18n'
 import { cx } from './ui'
@@ -14,9 +14,9 @@ function Cell({ children, wide, on, strong }: { children: ReactNode; wide?: bool
         strong ? 'font-bold text-white' : !on && 'text-[#cfd3d9]'
       )}
     >
-      <motion.span key={String(children)} initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }}>
+      <m.span key={String(children)} initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }}>
         {children}
-      </motion.span>
+      </m.span>
     </div>
   )
 }

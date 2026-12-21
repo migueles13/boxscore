@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import type { Bases, GameDetail, GameTeam, LiveState } from '@shared/types'
 import { getLeague } from '@shared/leagues'
 import { formatLongDate, formatTime } from '@shared/time'
@@ -17,21 +17,21 @@ import { GameMediaSection } from '@/components/GameMedia'
 import { ReplayPanel } from '@/components/Replay'
 import { GameTypeTag } from '@/components/ScoreTile'
 import { WithTeamColours } from '@/components/TeamColours'
-import { EASE, ErrorBox, Pane, Skeleton, Tabs, cx, teamPath, useTeamColour } from '@/components/ui'
+import { AccentText, EASE, ErrorBox, Pane, Skeleton, Tabs, cx, teamPath, useTeamColour } from '@/components/ui'
 
 type Tab = 'box' | 'plays' | 'scoring'
 
 function TeamBlock({ side, align, dim, accent }: { side: GameTeam; align: 'left' | 'right'; dim: boolean; accent: string }) {
   const colour = useTeamColour(side.team.id, accent)
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, x: align === 'left' ? -20 : 20 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.5, ease: EASE }}
       className={cx('relative flex min-w-0 items-center gap-5 max-md:flex-col max-md:gap-2 max-md:text-center', align === 'right' && 'flex-row-reverse text-right max-md:flex-col max-md:text-center')}
     >
       <div className="relative">
-        <div className="absolute inset-0 scale-150 opacity-30 blur-2xl" style={{ background: colour }} />
+        <div className="absolute -inset-12 opacity-30" style={{ background: `radial-gradient(closest-side, ${colour}, transparent)` }} />
         <TeamLogo team={side.team} size={88} className="relative max-md:h-12! max-md:w-12!" />
       </div>
       <div className="min-w-0">
@@ -48,7 +48,7 @@ function TeamBlock({ side, align, dim, accent }: { side: GameTeam; align: 'left'
         </Link>
         {side.record && <div className="t-mono mt-1 text-[12px] text-fg-3">{`${side.record.wins}-${side.record.losses}`}</div>}
       </div>
-    </motion.div>
+    </m.div>
   )
 }
 
@@ -67,9 +67,9 @@ function Scoreboard({ d }: { d: GameDetail }) {
     <Pane size="lg" className={cx('relative overflow-hidden', live && 'hud-live')}>
       <div className="pointer-events-none absolute inset-0 opacity-[0.18]" style={{ background: `linear-gradient(90deg, ${awayColour}, transparent 38%, transparent 62%, ${homeColour})` }} />
       <div className="relative flex items-center justify-between border-b border-line px-8 py-2.5 max-md:flex-wrap max-md:gap-x-3 max-md:gap-y-1 max-md:px-3">
-        <span className="t-mono text-[10px] tracking-[0.14em]" style={{ color: accent }}>
+        <AccentText colour={accent} className="t-mono text-[10px] tracking-[0.14em]">
           {league?.name.toUpperCase()}
-        </span>
+        </AccentText>
         <GameTypeTag game={g} />
         <span className="label text-[9.5px]">
           {formatLongDate(g.officialDate)}

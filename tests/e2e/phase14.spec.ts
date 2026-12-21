@@ -3,7 +3,8 @@ import { SITE, launchApp, shot } from './helpers'
 
 /**
  * Nothing on the page sticks out past the right edge of the screen, unless it sits inside its own
- * horizontal scroller (wide tables, the bracket) or is decoration (blurred glows).
+ * horizontal scroller (wide tables, the bracket) or is decoration (glows that take no clicks,
+ * clipped by the page).
  */
 async function fitsTheScreen(page: Page): Promise<void> {
   const out = await page.evaluate(() => {
@@ -11,7 +12,7 @@ async function fitsTheScreen(page: Page): Promise<void> {
     const bad: string[] = []
     for (const el of document.querySelectorAll('main *')) {
       const r = el.getBoundingClientRect()
-      if (!r.width || r.right <= W + 1 || String(el.className).includes('blur-')) continue
+      if (!r.width || r.right <= W + 1 || String(el.className).includes('pointer-events-none')) continue
       let p = el.parentElement
       let clipped = false
       while (p && p.tagName !== 'MAIN') {

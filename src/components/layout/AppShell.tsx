@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { Outlet, useLocation } from 'react-router'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { usePrefs } from '@/lib/queries'
 import { setNavOpen } from '@/lib/navStore'
 import { useTournamentView } from '@/lib/tournament'
@@ -48,7 +48,7 @@ export function AppShell() {
         <div className="relative flex min-w-0 flex-1 flex-col">
           <main ref={mainRef} className="app-bg min-h-0 flex-1 overflow-y-auto max-md:overflow-x-hidden">
             {/* Fade in on each new page; no exit animation, so the old page never shows the new outlet. */}
-            <motion.div
+            <m.div
               key={location.pathname}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -56,7 +56,7 @@ export function AppShell() {
               className="relative z-10 mx-auto max-w-[1440px] px-10 pb-20 pt-9 max-md:px-4 max-md:pb-14 max-md:pt-5"
             >
               <Outlet />
-            </motion.div>
+            </m.div>
           </main>
           <NewsStrip />
         </div>

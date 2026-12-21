@@ -15,7 +15,7 @@ import { BaseballCard } from '@/components/BaseballCard'
 import { WithTeamColours } from '@/components/TeamColours'
 import { TeamLogo } from '@/components/TeamLogo'
 import { careerTeams, heightCm, kg, mainTeam, type CareerTeam } from '@shared/playerTeams'
-import { Empty, ErrorBox, Led, Skeleton, Tabs, cx, teamPath, useReadableColour, useTeamColour } from '@/components/ui'
+import { AccentText, Empty, ErrorBox, Led, Skeleton, Tabs, cx, teamPath, useReadableColour, useTeamColour } from '@/components/ui'
 import { ParentOrgTag } from '@/components/ParentOrg'
 
 type Tab = 'hitting' | 'pitching' | 'gamelog'
@@ -316,7 +316,7 @@ function PlayerView({ player }: { player: PlayerPage }) {
         <BaseballCard player={player} colour={colour} mainTeam={main} />
         <div className="min-w-0 pt-2 max-md:w-full">
           <div className="label flex flex-wrap items-center gap-2 text-[10px]">
-            {league && <span style={{ color: league.accent }}>{league.shortName}</span>}
+            {league && <AccentText colour={league.accent}>{league.shortName}</AccentText>}
             <span>{player.positionName ?? player.position}</span>
             {player.number && <span>#{player.number}</span>}
             <span className={player.active ? 'text-win' : 'text-fg-3'}>{player.active ? t('player.active') : t('player.retired')}</span>

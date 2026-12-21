@@ -1,5 +1,5 @@
 import { createContext, useContext, useMemo, type CSSProperties, type ReactNode } from 'react'
-import { motion, type Variants } from 'framer-motion'
+import { m, type Variants } from 'framer-motion'
 import { t } from '@/i18n'
 import { Link } from 'react-router'
 import { readableOn } from '@shared/colour'
@@ -25,25 +25,25 @@ export const item: Variants = {
 
 export function Stagger({ children, className, style }: { children: ReactNode; className?: string; style?: CSSProperties }) {
   return (
-    <motion.div variants={stagger} initial="hidden" animate="show" className={className} style={style}>
+    <m.div variants={stagger} initial="hidden" animate="show" className={className} style={style}>
       {children}
-    </motion.div>
+    </m.div>
   )
 }
 
 export function StaggerItem({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <motion.div variants={item} className={className}>
+    <m.div variants={item} className={className}>
       {children}
-    </motion.div>
+    </m.div>
   )
 }
 
 // ---------------------------------------------------------------- page structure
 
 /**
- * Page header: a mono kicker line, then a big expanded title. `index` prints a
- * broadcast-style channel number in front of the kicker.
+ * Page header: a mono kicker line, then a big expanded title. `index` prints a short
+ * tag (the parent league of a minor league) in front of the kicker.
  */
 export function PageHeader({
   kicker,
@@ -51,7 +51,8 @@ export function PageHeader({
   sub,
   accent,
   right,
-  index
+  index,
+  stripe
 }: {
   kicker?: ReactNode
   title: ReactNode
@@ -59,6 +60,8 @@ export function PageHeader({
   accent?: string
   right?: ReactNode
   index?: string
+  /** The league's brand stripe under the title (inside a LeagueBrand). */
+  stripe?: boolean
 }) {
   return (
     <header className="mb-7 flex items-end justify-between gap-8 max-md:flex-col max-md:items-stretch max-md:gap-4">
@@ -66,22 +69,23 @@ export function PageHeader({
         {(kicker || index) && (
           <div className="label mb-3 flex items-center gap-3">
             {index && (
-              <span className="text-fg" style={accent ? { color: accent } : undefined}>
+              <AccentText colour={accent ?? 'var(--fg)'} className="text-fg">
                 {index}
-              </span>
+              </AccentText>
             )}
             {index && kicker && <span className="h-px w-8 bg-line-strong" />}
             {kicker}
           </div>
         )}
-        <motion.h1
+        <m.h1
           initial={{ opacity: 0, x: -14 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5, ease: EASE }}
           className="t-display text-[clamp(44px,5.4vw,76px)] text-fg max-md:text-[38px] max-md:break-words"
         >
           {title}
-        </motion.h1>
+        </m.h1>
+        {stripe && <div aria-hidden className="brand-stripe mt-3 w-28" />}
         {sub && <div className="mt-3 text-[14px] text-fg-2">{sub}</div>}
       </div>
       {right && <div className="shrink-0">{right}</div>}
@@ -89,11 +93,10 @@ export function PageHeader({
   )
 }
 
-/** Section divider: numbered mono label, hairline rule, optional right side. */
-export function SectionTitle({ children, n, right, className }: { children: ReactNode; n?: string; right?: ReactNode; className?: string }) {
+/** Section divider: title, hairline rule, optional right side. */
+export function SectionTitle({ children, right, className }: { children: ReactNode; right?: ReactNode; className?: string }) {
   return (
     <div className={cx('mb-3.5 mt-10 flex items-center gap-4 first:mt-0 max-md:flex-wrap max-md:gap-x-3 max-md:gap-y-1', className)}>
-      {n && <span className="t-mono text-[11px] text-acc">{n}</span>}
       <h2 className="t-cond text-[17px] text-fg">{children}</h2>
       <span className="h-px flex-1 bg-line" />
       {right}
@@ -146,7 +149,7 @@ export function Toggle({
         disabled && 'opacity-40'
       )}
     >
-      <motion.span
+      <m.span
         layout
         transition={{ type: 'spring', stiffness: 600, damping: 36 }}
         className={cx('h-4 w-5', checked ? 'ml-auto bg-volt-ink' : 'bg-fg-3')}
@@ -182,7 +185,7 @@ export function Segmented<T extends string>({
             className={cx('relative px-3.5 py-1.5 t-cond text-[13px] transition-colors', on ? 'text-volt-ink' : 'text-fg-2 hover:text-fg')}
           >
             {on && (
-              <motion.span
+              <m.span
                 layoutId={`seg-${id}`}
                 className="absolute inset-0 bg-volt"
                 transition={{ type: 'spring', stiffness: 520, damping: 40 }}
@@ -226,7 +229,7 @@ export function Tabs<T extends string>({
             {tab.label}
             {tab.badge}
             {on && (
-              <motion.span
+              <m.span
                 layoutId={`tab-${id}`}
                 className="absolute inset-x-0 -bottom-px h-[2px]"
                 style={{ background: accent ?? 'var(--acc)' }}
@@ -363,6 +366,16 @@ export function useReadableColour(colour: string, min = 4.5): string {
   const { data: prefs } = usePrefs()
   const theme = prefs?.theme === 'light' ? 'light' : 'dark'
   return useMemo(() => readableOn(colour, theme, min), [colour, theme, min])
+}
+
+/** Text in a league or team colour, kept readable on the current theme. */
+export function AccentText({ colour, className, children }: { colour: string | undefined; className?: string; children: ReactNode }) {
+  const readable = useReadableColour(colour ?? 'var(--fg-3)')
+  return (
+    <span className={className} style={{ color: readable }}>
+      {children}
+    </span>
+  )
 }
 
 /** The button under a season picker that opens the all-time view (club or league history). */

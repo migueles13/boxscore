@@ -13,6 +13,7 @@ import { StandingsTable } from '@/components/StandingsTable'
 import { SeasonPicker } from '@/components/SeasonPicker'
 import { Bracket } from '@/components/Bracket'
 import { TeamLogo } from '@/components/TeamLogo'
+import { LeagueBrand } from '@/components/LeagueBrand'
 import { WithTeamColours } from '@/components/TeamColours'
 import { Empty, ErrorBox, HistoryBar, HistoryToggle, PageHeader, Segmented, Skeleton, Stagger, StaggerItem, Tabs, cx, teamPath, useTeamColour } from '@/components/ui'
 import { RecordBoards } from '@/components/Records'
@@ -130,7 +131,7 @@ function TeamCard({ team, season }: { team: import('@shared/types').TeamRef; sea
   const colour = useTeamColour(team.id, getLeague(team.league)?.accent ?? '#888')
   return (
     <Link to={teamPath(team, season)} className="hud hud-sm hud-hover relative flex items-center gap-4 overflow-hidden px-5 py-4">
-      <div className="pointer-events-none absolute -left-6 top-0 h-full w-24 opacity-20 blur-2xl" style={{ background: colour }} />
+      <div className="pointer-events-none absolute -left-16 -top-6 h-[calc(100%+48px)] w-44 opacity-25" style={{ background: `radial-gradient(closest-side, ${colour}, transparent)` }} />
       <TeamLogo team={team} size={48} className="relative" />
       <div className="relative min-w-0">
         <div className="truncate t-cond text-[17px] text-fg">{team.name}</div>
@@ -205,7 +206,8 @@ export function LeagueRoute() {
   // A tournament between editions opens on its last day with games, like a past season.
   const followToday = isCurrent && (groupOf(league) !== 'event' || isActivePhase(status))
   const date = isValidDateKey(dateParam) ? dateParam : followToday ? today : undefined
-  const index = groupOf(league) === 'minors' ? (getLeague(league.parent ?? '')?.shortName ?? '') : league.country
+  // The minors name their parent league in front of the kicker (the flag already says the country).
+  const index = groupOf(league) === 'minors' ? getLeague(league.parent ?? '')?.shortName : undefined
 
   const update = (patch: Record<string, string | null>) => {
     const next = new URLSearchParams(params)
@@ -218,103 +220,109 @@ export function LeagueRoute() {
 
   return (
     <WithTeamColours ids={teams.data?.map((x) => x.id) ?? []}>
-      <div className="relative">
-        <div className="pointer-events-none absolute -left-40 -top-40 h-[340px] w-[640px] opacity-[0.14] blur-3xl" style={{ background: `radial-gradient(closest-side, ${league.accent}, transparent)` }} />
-        <PageHeader
-          index={index}
-          accent={league.accent}
-          kicker={
-            <span className="flex items-center gap-2.5">
-              <Flag country={league.country} />
-              {league.name}
-            </span>
-          }
-          title={league.shortName}
-          sub={
-            !isCurrent && season ? (
-              <span className="flex items-center gap-4">
-                <span className="label inline-flex items-center gap-2 text-[10px] text-fg-2">
-                  <span className="h-1.5 w-1.5 bg-fg-3" />
-                  {t('season.past')}
+      <LeagueBrand league={league}>
+        <div className="relative">
+          <div
+            className="pointer-events-none absolute -left-48 -top-48 h-[440px] w-[760px] opacity-[0.16]"
+            style={{ background: `radial-gradient(closest-side, ${league.accent}, transparent), radial-gradient(closest-side at 70% 60%, ${league.brand[0]}, transparent)` }}
+          />
+          <PageHeader
+            stripe
+            index={index}
+            accent={league.accent}
+            kicker={
+              <span className="flex items-center gap-2.5">
+                <Flag country={league.country} />
+                {league.name}
+              </span>
+            }
+            title={league.shortName}
+            sub={
+              !isCurrent && season ? (
+                <span className="flex items-center gap-4">
+                  <span className="label inline-flex items-center gap-2 text-[10px] text-fg-2">
+                    <span className="h-1.5 w-1.5 bg-fg-3" />
+                    {t('season.past')}
+                  </span>
+                  <span>{t('season.pastSub', { season: seasonLabel(league, season) })}</span>
                 </span>
-                <span>{t('season.pastSub', { season: seasonLabel(league, season) })}</span>
-              </span>
-            ) : status ? (
-              <span className="flex items-center gap-4">
-                <PhaseChip phase={status.phase} />
-                <span>{describeStatus(status, dateKeyInTz(new Date()))}</span>
-              </span>
-            ) : undefined
-          }
-          right={
-            <div className="flex flex-col items-stretch gap-2">
-              <SeasonPicker
-                seasons={seasons.data}
-                value={season}
-                accent={league.accent}
-                onChange={(s) => update({ season: s === seasons.data?.current ? null : String(s), date: null, view: null, ...(params.get('tab') === 'history' ? { tab: null } : {}) })}
-              />
-              {hasHistory && (
-                <HistoryToggle
-                  label={t('league.historyButton')}
-                  on={historyView}
-                  onClick={() => update({ view: historyView ? null : 'history', ...(params.get('tab') === 'history' ? { tab: null } : {}) })}
+              ) : status ? (
+                <span className="flex items-center gap-4">
+                  <PhaseChip phase={status.phase} />
+                  <span>{describeStatus(status, dateKeyInTz(new Date()))}</span>
+                </span>
+              ) : undefined
+            }
+            right={
+              <div className="flex flex-col items-stretch gap-2">
+                <SeasonPicker
+                  seasons={seasons.data}
+                  value={season}
+                  accent={league.accent}
+                  onChange={(s) => update({ season: s === seasons.data?.current ? null : String(s), date: null, view: null, ...(params.get('tab') === 'history' ? { tab: null } : {}) })}
                 />
-              )}
-              {aboutPage && <HistoryToggle label={t('about.button')} on={aboutView} onClick={() => update({ view: aboutView ? null : 'about', ...(params.get('tab') === 'history' ? { tab: null } : {}) })} />}
-            </div>
-          }
-        />
-      </div>
-
-      {aboutView ? (
-        <>
-          <HistoryBar
-            title={t('about.button')}
-            note={t('about.note')}
-            back={t('league.backToSeason', { season: season ? seasonLabel(league, season) : '' })}
-            onBack={() => update({ view: null })}
+                {hasHistory && (
+                  <HistoryToggle
+                    label={t('league.historyButton')}
+                    on={historyView}
+                    onClick={() => update({ view: historyView ? null : 'history', ...(params.get('tab') === 'history' ? { tab: null } : {}) })}
+                  />
+                )}
+                {aboutPage && <HistoryToggle label={t('about.button')} on={aboutView} onClick={() => update({ view: aboutView ? null : 'about', ...(params.get('tab') === 'history' ? { tab: null } : {}) })} />}
+              </div>
+            }
           />
-          <LeagueAboutView league={league} clubs={<TeamsTab league={league} />} />
-        </>
-      ) : historyView ? (
-        <>
-          <HistoryBar
-            title={t('league.historyButton')}
-            note={t('league.historyNote')}
-            back={t('league.backToSeason', { season: season ? seasonLabel(league, season) : '' })}
-            onBack={() => update({ view: null, ...(params.get('tab') === 'history' ? { tab: null } : {}) })}
-          />
-          <LeagueRecordsView league={league} />
-          <LeagueHistoryView league={league} />
-        </>
-      ) : (
-        <>
-      <Tabs<Tab>
-        id="league"
-        value={tab}
-        accent={league.accent}
-        onChange={(id) => update({ tab: id === 'scores' ? null : id })}
-        tabs={tabs.map((id) => ({ id, label: t(`league.tab.${id}`) }))}
-      />
+        </div>
 
-      {tab === 'scores' && (
-        <ScoresTab
-          league={league}
-          season={season}
-          isCurrent={followToday}
-          date={date}
-          today={today}
-          setDate={(d) => update({ date: d === today && followToday ? null : d })}
+        {aboutView ? (
+          <>
+            <HistoryBar
+              title={t('about.button')}
+              note={t('about.note')}
+              back={t('league.backToSeason', { season: season ? seasonLabel(league, season) : '' })}
+              onBack={() => update({ view: null })}
+            />
+            <LeagueAboutView league={league} clubs={<TeamsTab league={league} />} />
+          </>
+        ) : historyView ? (
+          <>
+            <HistoryBar
+              title={t('league.historyButton')}
+              note={t('league.historyNote')}
+              back={t('league.backToSeason', { season: season ? seasonLabel(league, season) : '' })}
+              onBack={() => update({ view: null, ...(params.get('tab') === 'history' ? { tab: null } : {}) })}
+            />
+            <LeagueRecordsView league={league} />
+            <LeagueHistoryView league={league} />
+          </>
+        ) : (
+          <>
+        <Tabs<Tab>
+          id="league"
+          value={tab}
+          accent={league.accent}
+          onChange={(id) => update({ tab: id === 'scores' ? null : id })}
+          tabs={tabs.map((id) => ({ id, label: t(`league.tab.${id}`) }))}
         />
-      )}
-      {tab === 'standings' && <StandingsTab league={league} season={seasonParam} kind={kind} setKind={(k) => update({ kind: k === 'regular' ? null : k })} />}
-      {tab === 'stats' && <LeagueStatsView league={league} season={seasonParam} />}
-      {tab === 'playoffs' && <PlayoffsTab league={league} season={seasonParam} />}
-      {tab === 'teams' && <TeamsTab league={league} season={seasonParam} />}
-      {tab === 'awards' && <LeagueAwardsView league={league} season={seasonParam} />}
-        </>
-      )}
+
+        {tab === 'scores' && (
+          <ScoresTab
+            league={league}
+            season={season}
+            isCurrent={followToday}
+            date={date}
+            today={today}
+            setDate={(d) => update({ date: d === today && followToday ? null : d })}
+          />
+        )}
+        {tab === 'standings' && <StandingsTab league={league} season={seasonParam} kind={kind} setKind={(k) => update({ kind: k === 'regular' ? null : k })} />}
+        {tab === 'stats' && <LeagueStatsView league={league} season={seasonParam} />}
+        {tab === 'playoffs' && <PlayoffsTab league={league} season={seasonParam} />}
+        {tab === 'teams' && <TeamsTab league={league} season={seasonParam} />}
+        {tab === 'awards' && <LeagueAwardsView league={league} season={seasonParam} />}
+          </>
+        )}
+      </LeagueBrand>
     </WithTeamColours>
   )
 }

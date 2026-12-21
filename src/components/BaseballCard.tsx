@@ -5,7 +5,7 @@
  * The card tilts toward the pointer with a holographic sheen (off with reduced motion).
  */
 import { useState, type PointerEvent } from 'react'
-import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'framer-motion'
+import { m, useMotionValue, useReducedMotion, useSpring, useTransform } from 'framer-motion'
 import { formatStat } from '@shared/stats'
 import type { PlayerPage, PlayerPhotoCredit, PlayerSeasonRow, StatGroup } from '@shared/types'
 import type { LeagueId } from '@shared/leagues'
@@ -227,8 +227,8 @@ export function BaseballCard({ player, colour, mainTeam }: { player: PlayerPage;
     <div className="flex flex-col items-center gap-3">
       {/* The shadow sits outside the 3D chain: a filter inside it would flatten the flip. */}
       <div style={{ perspective: 1100, width: W, height: H, filter: `drop-shadow(0 18px 40px color-mix(in srgb, ${colour} 35%, transparent))` }} onPointerMove={onMove} onPointerLeave={onLeave}>
-        <motion.div className="relative h-full w-full" style={{ rotateX: reduce ? 0 : rx, rotateY: reduce ? 0 : ry, transformStyle: 'preserve-3d' }}>
-          <motion.button
+        <m.div className="relative h-full w-full" style={{ rotateX: reduce ? 0 : rx, rotateY: reduce ? 0 : ry, transformStyle: 'preserve-3d' }}>
+          <m.button
             type="button"
             aria-label={t('player.flip')}
             aria-pressed={flipped}
@@ -240,9 +240,9 @@ export function BaseballCard({ player, colour, mainTeam }: { player: PlayerPage;
           >
             <Front player={player} colour={colour} mainTeam={mainTeam} />
             <Back player={player} colour={colour} />
-          </motion.button>
-          {!reduce && <motion.div aria-hidden className="pointer-events-none absolute inset-0 mix-blend-overlay" style={{ background: glare, clipPath: CLIP }} />}
-        </motion.div>
+          </m.button>
+          {!reduce && <m.div aria-hidden className="pointer-events-none absolute inset-0 mix-blend-overlay" style={{ background: glare, clipPath: CLIP }} />}
+        </m.div>
       </div>
       <button type="button" onClick={() => setFlipped((f) => !f)} className="label text-[9.5px] hover:text-fg">
         ⟲ {flipped ? t('player.front') : t('player.back')}

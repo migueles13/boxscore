@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { getLeague, seasonLabel, type LeagueDef } from '@shared/leagues'
 import type { Game, RosterGroup, RosterPlayer, TeamPage, TeamSeasonRecord, TeamTitle } from '@shared/types'
 import { formatDateLabel, formatTime } from '@shared/time'
@@ -12,6 +12,7 @@ import { TeamLogo } from '@/components/TeamLogo'
 import { ParentOrgTag } from '@/components/ParentOrg'
 import { SeasonPicker } from '@/components/SeasonPicker'
 import { RecordBoards } from '@/components/Records'
+import { LeagueBrand } from '@/components/LeagueBrand'
 import { WithTeamColours } from '@/components/TeamColours'
 import { GameTypeTag } from '@/components/ScoreTile'
 import { EASE, Empty, ErrorBox, HistoryBar, HistoryToggle, PlayerName, Skeleton, Tabs, cx, useTeamColour } from '@/components/ui'
@@ -52,7 +53,7 @@ function Hero({ page, league, seasonPicker, historyButton }: { page: TeamPage; l
   return (
     <section className="hud hud-lg relative mb-8 overflow-hidden">
       <div className="pointer-events-none absolute inset-0 opacity-50" style={{ background: `linear-gradient(100deg, color-mix(in srgb, ${colour} 38%, transparent), transparent 60%)` }} />
-      <div className="pointer-events-none absolute -left-24 -top-24 h-[360px] w-[360px] rounded-full opacity-30 blur-3xl" style={{ background: colour }} />
+      <div className="pointer-events-none absolute -left-40 -top-40 h-[520px] w-[520px] opacity-30" style={{ background: `radial-gradient(closest-side, ${colour}, transparent)` }} />
       <div className="relative flex items-center gap-8 px-9 pb-7 pt-8 max-md:flex-wrap max-md:gap-4 max-md:px-4 max-md:pb-5 max-md:pt-5">
         <TeamLogo team={page.team} size={128} className="max-md:h-16! max-md:w-16!" />
         <div className="min-w-0 flex-1">
@@ -63,7 +64,7 @@ function Hero({ page, league, seasonPicker, historyButton }: { page: TeamPage; l
             </Link>
             {page.group && page.group !== league.name && <span>· {page.group}</span>}
           </div>
-          <h1 className="t-display mt-2 truncate text-[56px] leading-[0.95] text-fg max-md:text-[30px]">{page.team.shortName.toUpperCase()}</h1>
+          <h1 className="t-display mt-2 truncate text-[clamp(36px,3.6vw,56px)] leading-[0.95] text-fg max-md:text-[30px]">{page.team.shortName.toUpperCase()}</h1>
           {page.team.parent && (
             <div className="mt-3 flex items-center gap-2.5">
               <span className="label text-[9.5px]">{t('team.affiliate')}</span>
@@ -257,7 +258,7 @@ function TitleCards({ titles, colour }: { titles: TeamTitle[]; colour: string })
       <h3 className="label mb-2 text-[9.5px]">{t('team.titles')}</h3>
       <div className="grid gap-3" style={{ gridTemplateColumns: `repeat(${Math.min(titles.length, 3)}, minmax(0, 1fr))` }}>
         {titles.map((tt, i) => (
-          <motion.div
+          <m.div
             key={tt.label}
             initial={{ opacity: 0, y: 6 }}
             animate={{ opacity: 1, y: 0 }}
@@ -270,7 +271,7 @@ function TitleCards({ titles, colour }: { titles: TeamTitle[]; colour: string })
               <span className="t-cond text-[14px] uppercase tracking-[0.04em] text-fg-2">{tt.label}</span>
             </div>
             <p className="t-mono mt-2 text-[10.5px] leading-relaxed text-fg-3">{tt.years}</p>
-          </motion.div>
+          </m.div>
         ))}
       </div>
     </section>
@@ -381,7 +382,7 @@ function HistoryTab({ page, league, onSeason }: { page: TeamPage; league: League
                   {/* .500 is the centre line: winning seasons grow right in the team colour. */}
                   <div className="relative h-2.5">
                     <span className="absolute inset-y-[-3px] left-1/2 w-px bg-line-strong" />
-                    <motion.span
+                    <m.span
                       initial={{ scaleX: 0 }}
                       animate={{ scaleX: 1 }}
                       transition={{ duration: 0.5, ease: EASE }}
@@ -454,7 +455,7 @@ export function TeamRoute() {
 
   return (
     <WithTeamColours ids={[page.team.id, ...opponents]}>
-      <div className={cx(q.isPlaceholderData && 'opacity-60 transition-opacity')}>
+      <LeagueBrand league={league} className={cx(q.isPlaceholderData && 'opacity-60 transition-opacity')}>
         <Link to={`/league/${league.id}?tab=teams`} className="label mb-4 inline-flex items-center gap-2 text-[10px] hover:text-fg">
           ‹ {league.shortName} {t('league.tab.teams')}
         </Link>
@@ -487,7 +488,7 @@ export function TeamRoute() {
             {tab === 'roster' && <RosterTab page={page} />}
           </>
         )}
-      </div>
+      </LeagueBrand>
     </WithTeamColours>
   )
 }

@@ -1,11 +1,11 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import type { Bases } from '@shared/types'
 import { basesLabel } from './MiniDiamond'
 
 /** Infield diagram: lit bases with the runners' surnames (live strip and replay). */
 export function Field({ bases, outs }: { bases: Bases; outs: number }) {
   const base = (x: number, y: number, on: boolean) => (
-    <motion.rect
+    <m.rect
       x={x - 9}
       y={y - 9}
       width="18"

@@ -6,7 +6,7 @@
  */
 import type { PlayerIndex } from '@core/players/service'
 import type { SearchPlayer } from '@shared/types'
-import { idbEntries, idbPut } from './idb'
+import { idbEntries, idbPutMany } from './idb'
 
 const fold = (s: string): string =>
   s
@@ -14,16 +14,33 @@ const fold = (s: string): string =>
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
 
-export async function openPlayerIndex(): Promise<PlayerIndex> {
-  const players = new Map<string, { p: SearchPlayer; text: string }>()
-  const put = (p: SearchPlayer) => players.set(p.id, { p, text: fold(`${p.name} ${p.team ?? ''}`) })
-  for (const [, p] of await idbEntries<SearchPlayer>('players')) put(p)
+export function openPlayerIndex(): PlayerIndex {
+  const players = new Map<string, { p: SearchPlayer; text: string; json: string }>()
+  const put = (p: SearchPlayer, json = JSON.stringify(p)) => players.set(p.id, { p, text: fold(`${p.name} ${p.team ?? ''}`), json })
+  // Loaded in the background: the site does not wait for it (a search before it arrives
+  // still asks the source). A player seen meanwhile is newer than the stored copy.
+  void idbEntries<SearchPlayer>('players').then((rows) => {
+    for (const [id, p] of rows) if (!players.has(id)) put(p)
+  })
+  // Only new or changed players are written, together, once the page has settled: the NPB
+  // register alone offers ~8,400 entries on every visit, nearly all of them already stored.
+  let pending = new Map<string, SearchPlayer>()
+  let timer: ReturnType<typeof setTimeout> | null = null
+  const flush = () => {
+    timer = null
+    const batch = [...pending]
+    pending = new Map()
+    void idbPutMany('players', batch)
+  }
   return {
     upsert(list) {
       for (const p of list) {
-        put(p)
-        void idbPut('players', p.id, p)
+        const json = JSON.stringify(p)
+        if (players.get(p.id)?.json === json) continue
+        put(p, json)
+        pending.set(p.id, p)
       }
+      if (pending.size && !timer) timer = setTimeout(flush, 2_000)
     },
     search(query, limit) {
       const words = fold(query).split(/\s+/).filter(Boolean)

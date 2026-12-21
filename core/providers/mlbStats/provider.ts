@@ -441,7 +441,6 @@ export class MlbStatsProvider implements LeagueProvider {
       .flatMap((d) => d.games)
       .map((g) => mapScheduleGame(g, this.league.id))
       .filter((g): g is Game => g !== null && (g.away.team.id === team.id || g.home.team.id === team.id))
-      .sort((a, b) => a.startTime.localeCompare(b.startTime))
     const firstYear = Number(raw.firstYearOfPlay)
     return {
       team,
@@ -451,7 +450,7 @@ export class MlbStatsProvider implements LeagueProvider {
       ...(raw.division?.name ? { group: raw.division.name } : {}),
       ...(firstYear ? { firstYear } : {}),
       standing: standingOf(standings, team.id),
-      games,
+      games: onePerGame(games),
       roster: roster ? mapRoster(roster, this.league.id === 'wbc') : null,
       history: pitching ? mapTeamHistory(pitching, hitting, names, team.name) : null,
       ...(names.length > 1 ? { names } : {})
@@ -556,4 +555,18 @@ const CHAMPION_LABEL: Partial<Record<string, string>> = { mlb: 'World Series', w
 
 function minimalTeam(id: string, league: TeamRef['league']): TeamRef {
   return { id, league, name: '', shortName: '', abbreviation: '' }
+}
+
+/**
+ * A team's season lists a postponed game on its first date and again when it was played, and a
+ * suspended game on both days (each marked final): only the last appearance counts, so the
+ * schedule shows it once and the record and the last ten count it once.
+ */
+export function onePerGame(games: Game[]): Game[] {
+  const last = new Map<string, Game>()
+  for (const g of [...games].sort((a, b) => a.startTime.localeCompare(b.startTime))) {
+    last.delete(g.id)
+    last.set(g.id, g)
+  }
+  return [...last.values()]
 }

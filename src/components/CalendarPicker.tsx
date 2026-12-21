@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m as motion } from 'framer-motion'
 import type { CalendarDay } from '@shared/types'
 import { formatMonthDay } from '@shared/time'
 import { t } from '@/i18n'

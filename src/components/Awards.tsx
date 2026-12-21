@@ -169,7 +169,7 @@ export function LeagueAwardsView({ league, season }: { league: LeagueDef; season
     <div>
       {data.sections.map((s, i) => (
         <section key={s.title} aria-label={s.title} className="mt-10 first:mt-0">
-          <SectionTitle n={String(i + 1).padStart(2, '0')}>{s.title}</SectionTitle>
+          <SectionTitle>{s.title}</SectionTitle>
           {s.layout === 'cards' && <AwardCards section={s} season={data.season} accent={league.accent} big={i === 0} />}
           {s.layout === 'positions' && <PositionTable section={s} season={data.season} />}
           {s.layout === 'roster' && (

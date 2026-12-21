@@ -1,12 +1,12 @@
 import { Link } from 'react-router'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import type { Game, GameTeam } from '@shared/types'
 import { getLeague } from '@shared/leagues'
 import { t } from '@/i18n'
 import { dayOffsetLabel, isUnderway, localTimeTooltip, statusLabel } from '@/lib/gameFormat'
 import { MiniDiamond } from './MiniDiamond'
 import { TeamLogo } from './TeamLogo'
-import { cx, useTeamColour } from './ui'
+import { AccentText, cx, useTeamColour } from './ui'
 
 function TeamRow({ side, game, isWinner, accent }: { side: GameTeam; game: Game; isWinner: boolean; accent: string }) {
   const colour = useTeamColour(side.team.id, accent)
@@ -22,7 +22,7 @@ function TeamRow({ side, game, isWinner, accent }: { side: GameTeam; game: Game;
       </div>
       {side.record && <span className="t-mono shrink-0 text-[10.5px] text-fg-3">{`${side.record.wins}-${side.record.losses}`}</span>}
       {isUnderway(game) && (
-        <motion.span
+        <m.span
           key={side.score}
           initial={{ y: -8, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -30,7 +30,7 @@ function TeamRow({ side, game, isWinner, accent }: { side: GameTeam; game: Game;
           className={cx('w-8 shrink-0 text-right t-mono text-[24px] font-bold leading-none', dim ? 'text-fg-3' : 'text-fg')}
         >
           {side.score ?? 0}
-        </motion.span>
+        </m.span>
       )}
       {isWinner && game.status === 'final' && <span className="absolute right-0 h-0 w-0 border-y-[5px] border-r-[6px] border-y-transparent border-r-acc" aria-hidden />}
     </div>
@@ -91,9 +91,9 @@ export function ScoreTile({ game, showLeague }: { game: Game; showLeague?: boole
         <div className="min-w-0 flex items-center gap-2">
           <GameTypeTag game={game} />
           {showLeague && league && (
-            <span className="t-mono text-[10px] tracking-[0.12em]" style={{ color: accent }}>
+            <AccentText colour={accent} className="t-mono text-[10px] tracking-[0.12em]">
               {league.shortName.toUpperCase()}
-            </span>
+            </AccentText>
           )}
         </div>
       </div>

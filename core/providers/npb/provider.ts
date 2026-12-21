@@ -649,7 +649,7 @@ export class NpbProvider implements LeagueProvider {
           // links). Missing rosters are read afterwards, in the background, for the next view.
           const key = franchiseKey(code)
           const rosterPath = key ? `bis/eng/teams/rst_${key}.html` : null
-          const roster = year >= current && rosterPath ? this.cache.peek<NpbRosterEntry[]>(`npb:${NPB_BASE}/${rosterPath}`, { persist: true }) : undefined
+          const roster = year >= current && rosterPath ? await this.cache.peek<NpbRosterEntry[]>(`npb:${NPB_BASE}/${rosterPath}`, { persist: true }) : undefined
           if (year >= current && rosterPath && !roster) missing.push(rosterPath)
           const ids = new Map((roster ?? []).filter((r) => r.playerPage).map((r) => [npbNameKey(r.name), r.playerPage!]))
           return { code, lines, ids }

@@ -1,13 +1,13 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useLocation } from 'react-router'
 import { useTournamentView } from '@/lib/tournament'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { getLeague, isLeagueId, type LeagueId } from '@shared/leagues'
 import type { NewsItem, NewsLang, TranslationStatus } from '@shared/types'
 import { t } from '@/i18n'
 import { openExternal } from '@/lib/api'
 import { useNews } from '@/lib/queries'
-import { EASE, Skeleton, cx } from '../ui'
+import { AccentText, EASE, Skeleton, cx } from '../ui'
 
 const LANG_NAME: Record<NewsLang, string> = {
   en: 'English',
@@ -60,9 +60,9 @@ function StripItem({ item, onOpen }: { item: NewsItem; onOpen: () => void }) {
       onClick={onOpen}
       className="flex h-full shrink-0 items-center gap-2.5 border-r border-line px-4 text-left transition-colors hover:bg-panel-2"
     >
-      <span className="t-mono text-[10px] uppercase tracking-[0.1em]" style={{ color: accent }}>
+      <AccentText colour={accent} className="t-mono text-[10px] uppercase tracking-[0.1em]">
         {item.source.name}
-      </span>
+      </AccentText>
       <span className="max-w-[520px] truncate text-[13px] text-fg">{item.title}</span>
       <LangBadge item={item} />
       <span className="t-mono text-[10.5px] text-fg-3">{ago(item.publishedAt)}</span>
@@ -156,7 +156,7 @@ function NewsPanel({ league, focus, onClose }: { league?: LeagueId; focus?: stri
 
   return (
     <>
-      <motion.button
+      <m.button
         type="button"
         aria-label={t('news.close')}
         className="fixed inset-0 z-20 cursor-default bg-bg-deep/60"
@@ -166,7 +166,7 @@ function NewsPanel({ league, focus, onClose }: { league?: LeagueId; focus?: stri
         transition={{ duration: 0.2 }}
         onClick={onClose}
       />
-      <motion.section
+      <m.section
         role="dialog"
         aria-label={t('news.title')}
         className="absolute inset-x-0 bottom-10 z-30 flex max-h-[min(72vh,760px)] flex-col border-t max-md:max-h-[calc(100dvh-100px)] border-line-strong bg-bg"
@@ -207,7 +207,7 @@ function NewsPanel({ league, focus, onClose }: { league?: LeagueId; focus?: stri
             </div>
           )}
         </div>
-      </motion.section>
+      </m.section>
     </>
   )
 }
@@ -248,7 +248,7 @@ export function NewsCard({ item, lead, index = 0 }: { item: NewsItem; lead?: boo
   const summary = original && item.original ? item.original.summary : item.summary
   const league = getLeague(item.leagues[0] ?? 'mlb')
   return (
-    <motion.article
+    <m.article
       initial={{ opacity: 0, y: 6 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{
@@ -303,6 +303,6 @@ export function NewsCard({ item, lead, index = 0 }: { item: NewsItem; lead?: boo
           </button>
         </div>
       </div>
-    </motion.article>
+    </m.article>
   )
 }

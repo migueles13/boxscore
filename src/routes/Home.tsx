@@ -1,5 +1,5 @@
 import { Link, useSearchParams } from 'react-router'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { MAIN_LEAGUES as LEAGUES, getLeague } from '@shared/leagues'
 import type { Game, TournamentEvent } from '@shared/types'
 import { dateKeyInTz, diffDays, formatDateLabel, formatMonthDay, todayGameDate, zonedParts } from '@shared/time'
@@ -16,7 +16,7 @@ import { WithTeamColours } from '@/components/TeamColours'
 import { ReplayBanner, TournamentHero } from '@/components/Tournament'
 import { Bracket } from '@/components/Bracket'
 import { setShowOthers, useTournamentView } from '@/lib/tournament'
-import { EASE, Empty, ErrorBox, SectionTitle, Skeleton, Stagger, StaggerItem, cx, useTeamColour } from '@/components/ui'
+import { AccentText, EASE, Empty, ErrorBox, SectionTitle, Skeleton, Stagger, StaggerItem, cx, useTeamColour } from '@/components/ui'
 
 const LEAGUE_ORDER = new Map<string, number>([['wbc', -1], ...LEAGUES.map((l, i) => [l.id, i] as [string, number])])
 
@@ -56,9 +56,9 @@ function FeaturedGame({ game }: { game: Game }) {
         <span className="label text-acc">{t('home.featured')}</span>
         <span className="flex items-center gap-3">
           <GameTypeTag game={game} />
-          <span className="t-mono text-[10px] tracking-[0.12em]" style={{ color: accent }}>
+          <AccentText colour={accent} className="t-mono text-[10px] tracking-[0.12em]">
             {league?.shortName.toUpperCase()}
-          </span>
+          </AccentText>
         </span>
       </div>
       <div className="relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-6 px-7 py-9 max-md:gap-2 max-md:px-3 max-md:py-5">
@@ -177,7 +177,7 @@ function Roads({ events, first }: { events: TournamentEvent[]; first: number }) 
     <>
       {withBracket.map((e, i) => (
         <section key={e.id}>
-          <SectionTitle n={String(first + i).padStart(2, '0')} className="mt-14">
+          <SectionTitle className="mt-14">
             {t('tournament.road', { name: e.name })}
           </SectionTitle>
           <Bracket playoffs={e.playoffs!} accent={BRACKET_ACCENT[e.theme]} />
@@ -199,8 +199,6 @@ function ExclusiveHome({ events, asOf, replay, viewKey }: { events: TournamentEv
       <section>
         <div className="label mb-4 flex items-center justify-between gap-3">
           <span className="flex items-center gap-3">
-            <span className="text-acc">00</span>
-            <span className="h-px w-8 bg-line-strong" />
             {t('tournament.kicker')}
           </span>
           {!replay && (
@@ -276,18 +274,16 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
       )}
       <section>
         <div className="label mb-4 flex items-center gap-3">
-          <span className="text-acc">00</span>
-          <span className="h-px w-8 bg-line-strong" />
           {t('home.kicker')}
         </div>
-        <motion.h1
+        <m.h1
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: EASE }}
           className="t-display whitespace-nowrap text-[clamp(56px,7.4vw,118px)] text-fg max-md:text-[40px]"
         >
           {weekday} <span className="text-transparent [-webkit-text-stroke:1.5px_var(--fg)]">{monthDay}</span>
-        </motion.h1>
+        </m.h1>
         <div className="mt-8 grid grid-cols-1 items-stretch gap-6 xl:grid-cols-[300px_minmax(0,1fr)]">
           <div className="flex flex-col justify-between border-y border-line">
             {stats.map(([label, value, hot]) => (
@@ -308,14 +304,14 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
 
       {games.length > 0 && (
         <>
-          <SectionTitle n="01" className="mt-14">
+          <SectionTitle className="mt-14">
             {t('home.timeline')}
           </SectionTitle>
           <Timeline games={games} gameDate={gameDate} now={now} />
         </>
       )}
 
-      <SectionTitle n="02" className="mt-12" right={<span className="label">{t('scores.todaysGamesHint')}</span>}>
+      <SectionTitle className="mt-12" right={<span className="label">{t('scores.todaysGamesHint')}</span>}>
         {t('scores.todaysGames')}
       </SectionTitle>
       {schedule.error ? (
@@ -354,7 +350,7 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
         </div>
       )}
 
-      <SectionTitle n="03" className="mt-14" right={<span className="label">{t('home.aroundTheLeaguesHint')}</span>}>
+      <SectionTitle className="mt-14" right={<span className="label">{t('home.aroundTheLeaguesHint')}</span>}>
         {t('home.aroundTheLeagues')}
       </SectionTitle>
       {statuses.error ? (
@@ -365,14 +361,11 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
             const s = byLeague.get(league.id)
             const card = (
               <div className={cx('hud hud-sm relative h-full overflow-hidden px-5 pb-4 pt-4', league.available ? 'hud-hover' : 'opacity-55')}>
-                <div className="pointer-events-none absolute -right-8 -top-10 h-28 w-28 opacity-[0.16] blur-2xl" style={{ background: league.accent }} />
+                <div className="pointer-events-none absolute -right-14 -top-16 h-40 w-40 opacity-[0.2]" style={{ background: `radial-gradient(closest-side, ${league.accent}, transparent)` }} />
                 <div className="flex items-center justify-between">
-                  <span className="t-mono text-[10px]" style={{ color: league.accent }}>
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
+                  <div className="t-display text-[26px] text-fg">{league.shortName}</div>
                   <Flag country={league.country} />
                 </div>
-                <div className="t-display mt-3 text-[26px] text-fg">{league.shortName}</div>
                 <div className="mt-0.5 truncate text-[12.5px] text-fg-3">{league.name}</div>
                 <div className="mt-4 border-t border-line pt-3">
                   {!league.available ? <span className="label">{t('nav.comingSoon')}</span> : s ? <PhaseChip phase={s.phase} /> : <Skeleton className="h-3 w-20" />}

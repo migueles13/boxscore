@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { seasonLabel, type LeagueDef } from '@shared/leagues'
 import type { HistoryAward, LeagueHistory, TeamRef } from '@shared/types'
 import { t } from '@/i18n'
@@ -50,7 +50,7 @@ function Facts({ h, league }: { h: LeagueHistory; league: LeagueDef }) {
   return (
     <div className="mb-6 grid grid-cols-4 gap-3">
       {facts.map((f, i) => (
-        <motion.div
+        <m.div
           key={f.label}
           initial={{ opacity: 0, y: 6 }}
           animate={{ opacity: 1, y: 0 }}
@@ -63,7 +63,7 @@ function Facts({ h, league }: { h: LeagueHistory; league: LeagueDef }) {
             <div className="t-mono mt-1.5 truncate text-[22px] leading-none text-fg tabular">{f.value}</div>
             {f.sub && <div className="t-mono mt-1 truncate text-[11px] text-fg-3">{f.sub}</div>}
           </div>
-        </motion.div>
+        </m.div>
       ))}
     </div>
   )
@@ -73,14 +73,14 @@ function TitleRow({ row, rank, max, league }: { row: LeagueHistory['titles'][num
   const colour = useTeamColour(row.team.id, league.accent)
   return (
     <li className="grid grid-cols-[28px_minmax(180px,260px)_1fr_44px] items-center gap-3 border-t border-line px-4 py-2 first:border-t-0">
-      <span className="t-mono text-[11px] text-fg-3">{String(rank).padStart(2, '0')}</span>
+      <span className="t-mono text-[11px] text-fg-3">{rank}</span>
       <Link to={teamPath(row.team)} className="flex min-w-0 items-center gap-2.5 hover:underline">
         <TeamLogo team={row.team} size={24} />
         <span className="t-cond truncate text-[14.5px] text-fg">{row.team.name}</span>
       </Link>
       <div className="min-w-0">
         <div className="relative h-[6px] bg-panel-2">
-          <motion.div
+          <m.div
             className="absolute inset-y-0 left-0"
             style={{ background: colour }}
             initial={{ width: 0 }}

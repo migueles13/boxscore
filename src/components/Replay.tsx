@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import type { Game, GameReplay, ReplayStep } from '@shared/types'
 import { getLeague } from '@shared/leagues'
 import { t } from '@/i18n'
@@ -35,9 +35,9 @@ function ScoreChip({ team, runs, batting }: { team: Game['away']['team']; runs: 
     <div className={cx('flex items-center gap-2.5 border-l-2 px-3 py-1.5', batting ? 'bg-white/[0.06]' : '')} style={{ borderColor: colour }}>
       <TeamLogo team={team} size={22} />
       <span className="t-cond w-12 text-[15px] text-white">{team.abbreviation}</span>
-      <motion.span key={runs} initial={{ scale: 1.5, color: '#d4ff3a' }} animate={{ scale: 1, color: '#ffffff' }} transition={{ duration: 0.6 }} className="t-mono w-7 text-right text-[20px] tabular">
+      <m.span key={runs} initial={{ scale: 1.5, color: '#d4ff3a' }} animate={{ scale: 1, color: '#ffffff' }} transition={{ duration: 0.6 }} className="t-mono w-7 text-right text-[20px] tabular">
         {runs}
-      </motion.span>
+      </m.span>
     </div>
   )
 }
@@ -122,7 +122,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
   const pct = steps.length > 1 ? (index / (steps.length - 1)) * 100 : 0
 
   return (
-    <motion.section
+    <m.section
       ref={panel}
       tabIndex={-1}
       onKeyDown={onKey}
@@ -170,7 +170,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
           )}
           <div className="min-h-[56px] border-t border-white/10 pt-3">
             <AnimatePresence mode="wait">
-              <motion.div key={index} initial={{ opacity: 0, x: 8 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.18 }}>
+              <m.div key={index} initial={{ opacity: 0, x: 8 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.18 }}>
                 {step.kind === 'play' && step.event && (
                   <span className={cx('t-mono mr-2 px-1.5 py-0.5 text-[10px] tracking-[0.12em]', step.isScoring ? 'bg-volt text-volt-ink' : 'bg-white/10 text-white')}>{step.event.toUpperCase()}</span>
                 )}
@@ -182,7 +182,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
                   </span>
                 )}
                 <span className={cx('text-[14px]', step.kind === 'play' ? 'text-white' : 'text-[#cfd3d9]')}>{step.text}</span>
-              </motion.div>
+              </m.div>
             </AnimatePresence>
           </div>
         </div>
@@ -203,7 +203,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
       <div className="border-t border-white/10 px-6 pb-4 pt-3">
         <div className="relative h-7">
           <div className="absolute inset-x-0 top-3 h-[3px] bg-white/10" />
-          <motion.div className="absolute left-0 top-3 h-[3px] bg-volt" animate={{ width: `${pct}%` }} transition={{ duration: 0.2 }} />
+          <m.div className="absolute left-0 top-3 h-[3px] bg-volt" animate={{ width: `${pct}%` }} transition={{ duration: 0.2 }} />
           {starts.map((s) => (
             <span key={s.index} className="absolute top-1 h-[11px] w-px bg-white/25" style={{ left: `${(s.index / Math.max(1, steps.length - 1)) * 100}%` }}>
               {s.half === 'top' && <span className="t-mono absolute left-1 top-[13px] text-[9px] text-[#7b818c]">{s.inning}</span>}
@@ -260,6 +260,6 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
         </div>
         <p className="t-mono mt-2 text-[9.5px] text-[#5a606a]">{t('replay.keys')}</p>
       </div>
-    </motion.section>
+    </m.section>
   )
 }

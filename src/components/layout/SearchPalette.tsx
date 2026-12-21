@@ -4,7 +4,7 @@
  */
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, m } from 'framer-motion'
 import { getLeague } from '@shared/leagues'
 import type { SearchPlayer, TeamRef } from '@shared/types'
 import { t } from '@/i18n'
@@ -12,7 +12,7 @@ import { useSearch } from '@/lib/queries'
 import { setSearchOpen, useSearchOpen } from '@/lib/searchStore'
 import { Flag } from '../Flag'
 import { TeamLogo } from '../TeamLogo'
-import { EASE, cx, playerPath, teamPath } from '../ui'
+import { AccentText, EASE, cx, playerPath, teamPath } from '../ui'
 
 type Hit = { kind: 'player'; player: SearchPlayer } | { kind: 'team'; team: TeamRef } | { kind: 'league'; id: string }
 
@@ -75,8 +75,8 @@ function Palette() {
 
   return (
     <div className="fixed inset-0 z-[60] flex items-start justify-center pt-[12vh] max-md:pt-14" role="dialog" aria-modal="true" aria-label={t('search.button')} onKeyDown={(e) => e.key === 'Escape' && setSearchOpen(false)}>
-      <motion.div className="absolute inset-0 bg-black/55 backdrop-blur-[2px]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setSearchOpen(false)} />
-      <motion.div
+      <m.div className="absolute inset-0 bg-black/55 backdrop-blur-[2px]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setSearchOpen(false)} />
+      <m.div
         className="hud relative w-[640px] max-w-[calc(100vw-80px)] max-md:max-w-[calc(100vw-24px)] overflow-hidden bg-panel shadow-2xl"
         initial={{ opacity: 0, y: -12, scale: 0.98 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -132,7 +132,7 @@ function Palette() {
             ))
           )}
         </div>
-      </motion.div>
+      </m.div>
     </div>
   )
 }
@@ -147,9 +147,9 @@ function PlayerHit({ p }: { p: SearchPlayer }) {
         <span className="block truncate text-[11.5px] text-fg-3">{[p.team, p.active === false ? `${t('search.retired')}${p.years ? ` · ${p.years}` : ''}` : null].filter(Boolean).join(' · ')}</span>
       </span>
       {league && (
-        <span className="label shrink-0 text-[9px]" style={{ color: league.accent }}>
+        <AccentText colour={league.accent} className="label shrink-0 text-[9px]">
           {league.shortName}
-        </span>
+        </AccentText>
       )}
     </>
   )
@@ -177,9 +177,9 @@ function LeagueHit({ id }: { id: string }) {
         <Flag country={league.country} />
       </span>
       <span className="min-w-0 flex-1 truncate t-cond text-[15px] text-fg">{league.name}</span>
-      <span className="label shrink-0 text-[9px]" style={{ color: league.accent }}>
+      <AccentText colour={league.accent} className="label shrink-0 text-[9px]">
         {league.shortName}
-      </span>
+      </AccentText>
     </>
   )
 }

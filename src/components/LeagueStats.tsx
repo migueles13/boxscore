@@ -3,7 +3,7 @@
  * every player of the season, sortable and filterable, with CSV export.
  */
 import { useMemo, useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { seasonLabel, type LeagueDef } from '@shared/leagues'
 import { LEADER_CATEGORIES, formatStat, leaders, statDef, statDefs, toCsv, type LeaderCategory } from '@shared/stats'
 import type { LeagueStats, StatGroup, StatRow } from '@shared/types'
@@ -18,7 +18,7 @@ function LeaderCard({ cat, rows, index, accent }: { cat: LeaderCategory; rows: S
   const top = leaders(rows, cat, 5)
   const first = top[0]
   return (
-    <motion.section
+    <m.section
       initial={{ opacity: 0, y: 8 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.35, ease: EASE, delay: Math.min(index * 0.03, 0.3) }}
@@ -38,7 +38,7 @@ function LeaderCard({ cat, rows, index, accent }: { cat: LeaderCategory; rows: S
               <PlayerName player={first.row.player} className="block truncate t-cond text-[17px] text-fg" />
               <div className="label mt-0.5 text-[9.5px]">{first.row.team?.abbreviation ?? ''}</div>
             </div>
-            <Led value={formatStat(cat.group, cat.key, first.value)} className="shrink-0 text-[34px] leading-none" style={{ color: accent }} />
+            <Led value={formatStat(cat.group, cat.key, first.value)} className="shrink-0 text-[34px] leading-none" style={{ color: 'var(--acc)' }} />
           </div>
           <ol className="mt-1.5 space-y-[3px]">
             {top.slice(1).map((l) => (
@@ -52,7 +52,7 @@ function LeaderCard({ cat, rows, index, accent }: { cat: LeaderCategory; rows: S
           </ol>
         </>
       )}
-    </motion.section>
+    </m.section>
   )
 }
 
@@ -245,7 +245,7 @@ function SortHead({
   const on = sort.key === k
   return (
     <th className={cx('px-2 py-0 font-medium', align === 'left' ? 'text-left' : 'text-right')} aria-sort={on ? (sort.desc ? 'descending' : 'ascending') : 'none'}>
-      <button type="button" title={title} onClick={() => onSort(k)} className={cx('label py-2 text-[9.5px] hover:text-fg', on && 'text-fg')} style={on ? { color: accent } : undefined}>
+      <button type="button" title={title} onClick={() => onSort(k)} className={cx('label py-2 text-[9.5px] hover:text-fg', on && 'text-fg')} style={on ? { color: 'var(--acc)' } : undefined}>
         {label}
         {on ? (sort.desc ? ' ↓' : ' ↑') : ''}
       </button>

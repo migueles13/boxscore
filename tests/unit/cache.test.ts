@@ -63,4 +63,13 @@ describe('TtlCache', () => {
     expect(cache.ageOf('a')).toBeNull()
     expect(cache.ageOf('c')).not.toBeNull()
   })
+
+  it('reads a persisted entry from an asynchronous store (IndexedDB)', async () => {
+    const rows = new Map([['k', { body: '"stored"', fetchedAt: 0, expiresAt: Date.now() + 60_000 }]])
+    const cache = new TtlCache({ read: async (k) => rows.get(k), write: () => undefined })
+    const loader = vi.fn().mockResolvedValue('fresh')
+    expect(await cache.get('k', 100, loader, { persist: true })).toBe('stored')
+    expect(await cache.peek('k', { persist: true })).toBe('stored')
+    expect(loader).not.toHaveBeenCalled()
+  })
 })

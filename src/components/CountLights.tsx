@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { t } from '@/i18n'
 
 function Row({ label, count, max, color }: { label: string; count: number; max: number; color: string }) {
@@ -6,7 +6,7 @@ function Row({ label, count, max, color }: { label: string; count: number; max: 
     <div className="flex items-center gap-2.5" aria-label={`${label} ${count}`}>
       <span className="w-3 t-mono text-[12px] font-bold text-[#a3a9b3]">{label}</span>
       {Array.from({ length: max }, (_, i) => (
-        <motion.span
+        <m.span
           key={i}
           animate={{ opacity: i < count ? 1 : 0.22 }}
           transition={{ duration: 0.25 }}

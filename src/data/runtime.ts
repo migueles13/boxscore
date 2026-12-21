@@ -75,7 +75,8 @@ async function start(): Promise<IpcHandlers> {
       }
     }
   })
-  const [store, index] = await Promise.all([openCacheStore(), openPlayerIndex()])
+  const store = openCacheStore()
+  const index = openPlayerIndex()
   const cache = new TtlCache(store, 600)
   const client = new MlbStatsClient(cache)
   const registry = new ProviderRegistry(client, cache)
