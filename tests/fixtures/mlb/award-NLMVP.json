@@ -1,0 +1,1071 @@
+{
+ "awards": [
+  {
+   "id": "NLMVP",
+   "season": "2026",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 691718,
+    "nameFirstLast": "Pete Crow-Armstrong"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2025",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 660271,
+    "nameFirstLast": "Shohei Ohtani"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2024",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 660271,
+    "nameFirstLast": "Shohei Ohtani"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2023",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 660670,
+    "nameFirstLast": "Ronald Acuña Jr."
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2022",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 502671,
+    "nameFirstLast": "Paul Goldschmidt"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2021",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 547180,
+    "nameFirstLast": "Bryce Harper"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2020",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 518692,
+    "nameFirstLast": "Freddie Freeman"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2019",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 641355,
+    "nameFirstLast": "Cody Bellinger"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2018",
+   "team": {
+    "id": 158
+   },
+   "player": {
+    "id": 592885,
+    "nameFirstLast": "Christian Yelich"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2017",
+   "team": {
+    "id": 146
+   },
+   "player": {
+    "id": 519317,
+    "nameFirstLast": "Giancarlo Stanton"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2016",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 592178,
+    "nameFirstLast": "Kris Bryant"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2015",
+   "team": {
+    "id": 120
+   },
+   "player": {
+    "id": 547180,
+    "nameFirstLast": "Bryce Harper"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2014",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 477132,
+    "nameFirstLast": "Clayton Kershaw"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2013",
+   "team": {
+    "id": 134
+   },
+   "player": {
+    "id": 457705,
+    "nameFirstLast": "Andrew McCutchen"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2012",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 457763,
+    "nameFirstLast": "Buster Posey"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2011",
+   "team": {
+    "id": 158
+   },
+   "player": {
+    "id": 460075,
+    "nameFirstLast": "Ryan Braun"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2010",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 458015,
+    "nameFirstLast": "Joey Votto"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2009",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 405395,
+    "nameFirstLast": "Albert Pujols"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2008",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 405395,
+    "nameFirstLast": "Albert Pujols"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2007",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 276519,
+    "nameFirstLast": "Jimmy Rollins"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2006",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 429667,
+    "nameFirstLast": "Ryan Howard"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2005",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 405395,
+    "nameFirstLast": "Albert Pujols"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2004",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 111188,
+    "nameFirstLast": "Barry Bonds"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2003",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 111188,
+    "nameFirstLast": "Barry Bonds"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2002",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 111188,
+    "nameFirstLast": "Barry Bonds"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2001",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 111188,
+    "nameFirstLast": "Barry Bonds"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "2000",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 116999,
+    "nameFirstLast": "Jeff Kent"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1999",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 116706,
+    "nameFirstLast": "Chipper Jones"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1998",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 122544,
+    "nameFirstLast": "Sammy Sosa"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1997",
+   "team": {
+    "id": 115
+   },
+   "player": {
+    "id": 123833,
+    "nameFirstLast": "Larry Walker"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1996",
+   "team": {
+    "id": 135
+   },
+   "player": {
+    "id": 111908,
+    "nameFirstLast": "Ken Caminiti"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1995",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 117501,
+    "nameFirstLast": "Barry Larkin"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1994",
+   "team": {
+    "id": 117
+   },
+   "player": {
+    "id": 110432,
+    "nameFirstLast": "Jeff Bagwell"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1993",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 111188,
+    "nameFirstLast": "Barry Bonds"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1992",
+   "team": {
+    "id": 134
+   },
+   "player": {
+    "id": 111188,
+    "nameFirstLast": "Barry Bonds"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1991",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 120381,
+    "nameFirstLast": "Terry Pendleton"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1990",
+   "team": {
+    "id": 134
+   },
+   "player": {
+    "id": 111188,
+    "nameFirstLast": "Barry Bonds"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1989",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 119195,
+    "nameFirstLast": "Kevin Mitchell"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1988",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 114752,
+    "nameFirstLast": "Kirk Gibson"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1987",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 113151,
+    "nameFirstLast": "Andre Dawson"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1986",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 121836,
+    "nameFirstLast": "Mike Schmidt"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1985",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 118694,
+    "nameFirstLast": "Willie McGee"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1984",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 121665,
+    "nameFirstLast": "Ryne Sandberg"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1983",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 119545,
+    "nameFirstLast": "Dale Murphy"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1982",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 119545,
+    "nameFirstLast": "Dale Murphy"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1981",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 121836,
+    "nameFirstLast": "Mike Schmidt"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1980",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 121836,
+    "nameFirstLast": "Mike Schmidt"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1979",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 115826,
+    "nameFirstLast": "Keith Hernandez"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1979",
+   "team": {
+    "id": 134
+   },
+   "player": {
+    "id": 122685,
+    "nameFirstLast": "Willie Stargell"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1978",
+   "team": {
+    "id": 134
+   },
+   "player": {
+    "id": 120225,
+    "nameFirstLast": "Dave Parker"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1977",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 114333,
+    "nameFirstLast": "George Foster"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1976",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 119371,
+    "nameFirstLast": "Joe Morgan"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1975",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 119371,
+    "nameFirstLast": "Joe Morgan"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1974",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 114641,
+    "nameFirstLast": "Steve Garvey"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1973",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 121454,
+    "nameFirstLast": "Pete Rose"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1972",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 110849,
+    "nameFirstLast": "Johnny Bench"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1971",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 123406,
+    "nameFirstLast": "Joe Torre"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1970",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 110849,
+    "nameFirstLast": "Johnny Bench"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1969",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 118605,
+    "nameFirstLast": "Willie McCovey"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1968",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 114756,
+    "nameFirstLast": "Bob Gibson"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1967",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 112157,
+    "nameFirstLast": "Orlando Cepeda"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1966",
+   "team": {
+    "id": 134
+   },
+   "player": {
+    "id": 112391,
+    "nameFirstLast": "Roberto Clemente"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1965",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 118495,
+    "nameFirstLast": "Willie Mays"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1964",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 111321,
+    "nameFirstLast": "Ken Boyer"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1963",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 117277,
+    "nameFirstLast": "Sandy Koufax"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1962",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 124371,
+    "nameFirstLast": "Maury Wills"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1961",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 121311,
+    "nameFirstLast": "Frank Robinson"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1960",
+   "team": {
+    "id": 134
+   },
+   "player": {
+    "id": 115176,
+    "nameFirstLast": "Dick Groat"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1959",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 110533,
+    "nameFirstLast": "Ernie Banks"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1958",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 110533,
+    "nameFirstLast": "Ernie Banks"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1957",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 110001,
+    "nameFirstLast": "Hank Aaron"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1956",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 119733,
+    "nameFirstLast": "Don Newcombe"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1955",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 111915,
+    "nameFirstLast": "Roy Campanella"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1954",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 118495,
+    "nameFirstLast": "Willie Mays"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1953",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 111915,
+    "nameFirstLast": "Roy Campanella"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1952",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 121710,
+    "nameFirstLast": "Hank Sauer"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1951",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 111915,
+    "nameFirstLast": "Roy Campanella"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1950",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 117250,
+    "nameFirstLast": "Jim Konstanty"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1949",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 121314,
+    "nameFirstLast": "Jackie Robinson"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1948",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 119602,
+    "nameFirstLast": "Stan Musial"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1947",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 113813,
+    "nameFirstLast": "Bob Elliott"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1946",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 119602,
+    "nameFirstLast": "Stan Musial"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1945",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 112146,
+    "nameFirstLast": "Phil Cavarretta"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1944",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 118286,
+    "nameFirstLast": "Marty Marion"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1943",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 119602,
+    "nameFirstLast": "Stan Musial"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1942",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 112657,
+    "nameFirstLast": "Mort Cooper"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1941",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 111905,
+    "nameFirstLast": "Dolph Camilli"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1940",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 118593,
+    "nameFirstLast": "Frank McCormick"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1939",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 123898,
+    "nameFirstLast": "Bucky Walters"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1938",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 117880,
+    "nameFirstLast": "Ernie Lombardi"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1937",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 118904,
+    "nameFirstLast": "Joe Medwick"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1936",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 116249,
+    "nameFirstLast": "Carl Hubbell"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1935",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 115572,
+    "nameFirstLast": "Gabby Hartnett"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1934",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 113168,
+    "nameFirstLast": "Dizzy Dean"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1933",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 116249,
+    "nameFirstLast": "Carl Hubbell"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1932",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 117141,
+    "nameFirstLast": "Chuck Klein"
+   }
+  },
+  {
+   "id": "NLMVP",
+   "season": "1931",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 114448,
+    "nameFirstLast": "Frankie Frisch"
+   }
+  }
+ ]
+}

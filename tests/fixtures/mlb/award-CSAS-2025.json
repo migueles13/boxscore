@@ -1,0 +1,214 @@
+{
+ "awards": [
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 1191,
+    "name": "Dominican Republic",
+    "season": 2025,
+    "abbreviation": "DR",
+    "teamName": "Dom. Rep."
+   },
+   "player": {
+    "id": 614173,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Franchy Cordero"
+   }
+  },
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 1191,
+    "name": "Dominican Republic",
+    "season": 2025,
+    "abbreviation": "DR",
+    "teamName": "Dom. Rep."
+   },
+   "player": {
+    "id": 622772,
+    "primaryPosition": {
+     "name": "Relief Pitcher",
+     "abbreviation": "RP"
+    },
+    "nameFirstLast": "Jimmy Cordero"
+   }
+  },
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 6487,
+    "name": "Mexico Verde",
+    "season": 2025,
+    "abbreviation": "MXV",
+    "teamName": "Mexico Verde"
+   },
+   "player": {
+    "id": 608841,
+    "primaryPosition": {
+     "name": "Designated Hitter",
+     "abbreviation": "DH"
+    },
+    "nameFirstLast": "Joey Meneses"
+   }
+  },
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 1191,
+    "name": "Dominican Republic",
+    "season": 2025,
+    "abbreviation": "DR",
+    "teamName": "Dom. Rep."
+   },
+   "player": {
+    "id": 516809,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Junior Lake"
+   }
+  },
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 1192,
+    "name": "Mexico Rojo",
+    "season": 2025,
+    "abbreviation": "MXR",
+    "teamName": "Mexico Rojo"
+   },
+   "player": {
+    "id": 642532,
+    "primaryPosition": {
+     "name": "Starting Pitcher",
+     "abbreviation": "SP"
+    },
+    "nameFirstLast": "Luis Fernando Miranda"
+   }
+  },
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 6487,
+    "name": "Mexico Verde",
+    "season": 2025,
+    "abbreviation": "MXV",
+    "teamName": "Mexico Verde"
+   },
+   "player": {
+    "id": 677605,
+    "primaryPosition": {
+     "name": "Shortstop",
+     "abbreviation": "SS"
+    },
+    "nameFirstLast": "Luis Verdugo"
+   }
+  },
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 1192,
+    "name": "Mexico Rojo",
+    "season": 2025,
+    "abbreviation": "MXR",
+    "teamName": "Mexico Rojo"
+   },
+   "player": {
+    "id": 681933,
+    "primaryPosition": {
+     "name": "Second Base",
+     "abbreviation": "2B"
+    },
+    "nameFirstLast": "Michael Wielansky"
+   }
+  },
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 6487,
+    "name": "Mexico Verde",
+    "season": 2025,
+    "abbreviation": "MXV",
+    "teamName": "Mexico Verde"
+   },
+   "player": {
+    "id": 616613,
+    "primaryPosition": {
+     "name": "Third Base",
+     "abbreviation": "3B"
+    },
+    "nameFirstLast": "Rodolfo Amador"
+   }
+  },
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 1191,
+    "name": "Dominican Republic",
+    "season": 2025,
+    "abbreviation": "DR",
+    "teamName": "Dom. Rep."
+   },
+   "player": {
+    "id": 593647,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Sócrates Brito"
+   }
+  },
+  {
+   "id": "CSAS",
+   "name": "Caribbean Series All-Star",
+   "date": "2026-02-07",
+   "season": "2025",
+   "team": {
+    "id": 690,
+    "name": "Puerto Rico",
+    "season": 2025,
+    "abbreviation": "PUR",
+    "teamName": "Puerto Rico"
+   },
+   "player": {
+    "id": 691002,
+    "primaryPosition": {
+     "name": "First Base",
+     "abbreviation": "1B"
+    },
+    "nameFirstLast": "Yohandy Morales"
+   }
+  }
+ ]
+}

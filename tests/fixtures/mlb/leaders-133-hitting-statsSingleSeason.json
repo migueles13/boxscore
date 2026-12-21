@@ -1,0 +1,760 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "leagueLeaders": [
+  {
+   "leaderCategory": "stolenBases",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "130",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 115749,
+      "fullName": "Rickey Henderson",
+      "link": "/api/v1/people/115749",
+      "firstName": "Rickey",
+      "lastName": "Henderson",
+      "nameSlug": "rickey-henderson-115749"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1982"
+    },
+    {
+     "rank": 2,
+     "value": "108",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 115749,
+      "fullName": "Rickey Henderson",
+      "link": "/api/v1/people/115749",
+      "firstName": "Rickey",
+      "lastName": "Henderson",
+      "nameSlug": "rickey-henderson-115749"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1983"
+    },
+    {
+     "rank": 3,
+     "value": "100",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 115749,
+      "fullName": "Rickey Henderson",
+      "link": "/api/v1/people/115749",
+      "firstName": "Rickey",
+      "lastName": "Henderson",
+      "nameSlug": "rickey-henderson-115749"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1980"
+    },
+    {
+     "rank": 4,
+     "value": "81",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112506,
+      "fullName": "Eddie Collins Sr.",
+      "link": "/api/v1/people/112506",
+      "firstName": "Eddie",
+      "lastName": "Collins",
+      "nameSlug": "eddie-collins-112506"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1910"
+    },
+    {
+     "rank": 5,
+     "value": "75",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 119845,
+      "fullName": "Bill North",
+      "link": "/api/v1/people/119845",
+      "firstName": "Bill",
+      "lastName": "North",
+      "nameSlug": "bill-north-119845"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1976"
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 1000
+  },
+  {
+   "leaderCategory": "homeRuns",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "58",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114367,
+      "fullName": "Jimmie Foxx",
+      "link": "/api/v1/people/114367",
+      "firstName": "Jimmie",
+      "lastName": "Foxx",
+      "nameSlug": "jimmie-foxx-114367"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1932"
+    },
+    {
+     "rank": 2,
+     "value": "52",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 118743,
+      "fullName": "Mark McGwire",
+      "link": "/api/v1/people/118743",
+      "firstName": "Mark",
+      "lastName": "McGwire",
+      "nameSlug": "mark-mcgwire-118743"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1996"
+    },
+    {
+     "rank": 3,
+     "value": "49",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 118743,
+      "fullName": "Mark McGwire",
+      "link": "/api/v1/people/118743",
+      "firstName": "Mark",
+      "lastName": "McGwire",
+      "nameSlug": "mark-mcgwire-118743"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1987"
+    },
+    {
+     "rank": 4,
+     "value": "48",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 501981,
+      "fullName": "Khris Davis",
+      "link": "/api/v1/people/501981",
+      "firstName": "Khris",
+      "lastName": "Davis",
+      "nameSlug": "khris-davis-501981"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "2018"
+    },
+    {
+     "rank": 4,
+     "value": "48",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114367,
+      "fullName": "Jimmie Foxx",
+      "link": "/api/v1/people/114367",
+      "firstName": "Jimmie",
+      "lastName": "Foxx",
+      "nameSlug": "jimmie-foxx-114367"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1933"
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 1000
+  },
+  {
+   "leaderCategory": "battingAverage",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": ".421",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 117414,
+      "fullName": "Nap Lajoie",
+      "link": "/api/v1/people/117414",
+      "firstName": "Nap",
+      "lastName": "Lajoie",
+      "nameSlug": "nap-lajoie-117414"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1901"
+    },
+    {
+     "rank": 2,
+     "value": ".390",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1931"
+    },
+    {
+     "rank": 3,
+     "value": ".387",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1925"
+    },
+    {
+     "rank": 4,
+     "value": ".381",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1930"
+    },
+    {
+     "rank": 5,
+     "value": ".365",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112506,
+      "fullName": "Eddie Collins Sr.",
+      "link": "/api/v1/people/112506",
+      "firstName": "Eddie",
+      "lastName": "Collins",
+      "nameSlug": "eddie-collins-112506"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1911"
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 632
+  },
+  {
+   "leaderCategory": "runsBattedIn",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "169",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114367,
+      "fullName": "Jimmie Foxx",
+      "link": "/api/v1/people/114367",
+      "firstName": "Jimmie",
+      "lastName": "Foxx",
+      "nameSlug": "jimmie-foxx-114367"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1932"
+    },
+    {
+     "rank": 2,
+     "value": "165",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1930"
+    },
+    {
+     "rank": 3,
+     "value": "163",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114367,
+      "fullName": "Jimmie Foxx",
+      "link": "/api/v1/people/114367",
+      "firstName": "Jimmie",
+      "lastName": "Foxx",
+      "nameSlug": "jimmie-foxx-114367"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1933"
+    },
+    {
+     "rank": 4,
+     "value": "157",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1929"
+    },
+    {
+     "rank": 5,
+     "value": "156",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114367,
+      "fullName": "Jimmie Foxx",
+      "link": "/api/v1/people/114367",
+      "firstName": "Jimmie",
+      "lastName": "Foxx",
+      "nameSlug": "jimmie-foxx-114367"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1930"
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 1000
+  },
+  {
+   "leaderCategory": "hits",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "253",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1925"
+    },
+    {
+     "rank": 2,
+     "value": "229",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 117414,
+      "fullName": "Nap Lajoie",
+      "link": "/api/v1/people/117414",
+      "firstName": "Nap",
+      "lastName": "Lajoie",
+      "nameSlug": "nap-lajoie-117414"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1901"
+    },
+    {
+     "rank": 3,
+     "value": "216",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1932"
+    },
+    {
+     "rank": 4,
+     "value": "214",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112785,
+      "fullName": "Doc Cramer",
+      "link": "/api/v1/people/112785",
+      "firstName": "Doc",
+      "lastName": "Cramer",
+      "nameSlug": "doc-cramer-112785"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1935"
+    },
+    {
+     "rank": 5,
+     "value": "213",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114367,
+      "fullName": "Jimmie Foxx",
+      "link": "/api/v1/people/114367",
+      "firstName": "Jimmie",
+      "lastName": "Foxx",
+      "nameSlug": "jimmie-foxx-114367"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1932"
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 1000
+  }
+ ]
+}

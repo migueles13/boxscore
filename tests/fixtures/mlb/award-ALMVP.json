@@ -1,0 +1,1060 @@
+{
+ "awards": [
+  {
+   "id": "ALMVP",
+   "season": "2026",
+   "team": {
+    "id": 117
+   },
+   "player": {
+    "id": 670541,
+    "nameFirstLast": "Yordan Alvarez"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2025",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 592450,
+    "nameFirstLast": "Aaron Judge"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2024",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 592450,
+    "nameFirstLast": "Aaron Judge"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2023",
+   "team": {
+    "id": 108
+   },
+   "player": {
+    "id": 660271,
+    "nameFirstLast": "Shohei Ohtani"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2022",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 592450,
+    "nameFirstLast": "Aaron Judge"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2021",
+   "team": {
+    "id": 108
+   },
+   "player": {
+    "id": 660271,
+    "nameFirstLast": "Shohei Ohtani"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2020",
+   "team": {
+    "id": 145
+   },
+   "player": {
+    "id": 547989,
+    "nameFirstLast": "José Abreu"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2019",
+   "team": {
+    "id": 108
+   },
+   "player": {
+    "id": 545361,
+    "nameFirstLast": "Mike Trout"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2018",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 605141,
+    "nameFirstLast": "Mookie Betts"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2017",
+   "team": {
+    "id": 117
+   },
+   "player": {
+    "id": 514888,
+    "nameFirstLast": "Jose Altuve"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2016",
+   "team": {
+    "id": 108
+   },
+   "player": {
+    "id": 545361,
+    "nameFirstLast": "Mike Trout"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2015",
+   "team": {
+    "id": 141
+   },
+   "player": {
+    "id": 518626,
+    "nameFirstLast": "Josh Donaldson"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2014",
+   "team": {
+    "id": 108
+   },
+   "player": {
+    "id": 545361,
+    "nameFirstLast": "Mike Trout"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2013",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 408234,
+    "nameFirstLast": "Miguel Cabrera"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2012",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 408234,
+    "nameFirstLast": "Miguel Cabrera"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2011",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 434378,
+    "nameFirstLast": "Justin Verlander"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2010",
+   "team": {
+    "id": 140
+   },
+   "player": {
+    "id": 285078,
+    "nameFirstLast": "Josh Hamilton"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2009",
+   "team": {
+    "id": 142
+   },
+   "player": {
+    "id": 408045,
+    "nameFirstLast": "Joe Mauer"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2008",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 456030,
+    "nameFirstLast": "Dustin Pedroia"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2007",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 121347,
+    "nameFirstLast": "Alex Rodriguez"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2006",
+   "team": {
+    "id": 142
+   },
+   "player": {
+    "id": 408047,
+    "nameFirstLast": "Justin Morneau"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2005",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 121347,
+    "nameFirstLast": "Alex Rodriguez"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2004",
+   "team": {
+    "id": 108
+   },
+   "player": {
+    "id": 115223,
+    "nameFirstLast": "Vladimir Guerrero"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2003",
+   "team": {
+    "id": 140
+   },
+   "player": {
+    "id": 121347,
+    "nameFirstLast": "Alex Rodriguez"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2002",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 123173,
+    "nameFirstLast": "Miguel Tejada"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2001",
+   "team": {
+    "id": 136
+   },
+   "player": {
+    "id": 400085,
+    "nameFirstLast": "Ichiro Suzuki"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "2000",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 114739,
+    "nameFirstLast": "Jason Giambi"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1999",
+   "team": {
+    "id": 140
+   },
+   "player": {
+    "id": 121358,
+    "nameFirstLast": "Ivan Rodriguez"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1998",
+   "team": {
+    "id": 140
+   },
+   "player": {
+    "id": 114932,
+    "nameFirstLast": "Juan Gonzalez"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1997",
+   "team": {
+    "id": 136
+   },
+   "player": {
+    "id": 115135,
+    "nameFirstLast": "Ken Griffey Jr."
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1996",
+   "team": {
+    "id": 140
+   },
+   "player": {
+    "id": 114932,
+    "nameFirstLast": "Juan Gonzalez"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1995",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 123678,
+    "nameFirstLast": "Mo Vaughn"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1994",
+   "team": {
+    "id": 145
+   },
+   "player": {
+    "id": 123245,
+    "nameFirstLast": "Frank Thomas"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1993",
+   "team": {
+    "id": 145
+   },
+   "player": {
+    "id": 123245,
+    "nameFirstLast": "Frank Thomas"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1992",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 113726,
+    "nameFirstLast": "Dennis Eckersley"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1991",
+   "team": {
+    "id": 110
+   },
+   "player": {
+    "id": 121222,
+    "nameFirstLast": "Cal Ripken Jr."
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1990",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 115749,
+    "nameFirstLast": "Rickey Henderson"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1989",
+   "team": {
+    "id": 158
+   },
+   "player": {
+    "id": 124721,
+    "nameFirstLast": "Robin Yount"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1988",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 111962,
+    "nameFirstLast": "José Canseco"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1987",
+   "team": {
+    "id": 141
+   },
+   "player": {
+    "id": 110823,
+    "nameFirstLast": "George Bell"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1986",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 112388,
+    "nameFirstLast": "Roger Clemens"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1985",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 118443,
+    "nameFirstLast": "Don Mattingly"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1984",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 115822,
+    "nameFirstLast": "Willie Hernandez"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1983",
+   "team": {
+    "id": 110
+   },
+   "player": {
+    "id": 121222,
+    "nameFirstLast": "Cal Ripken Jr."
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1982",
+   "team": {
+    "id": 158
+   },
+   "player": {
+    "id": 124721,
+    "nameFirstLast": "Robin Yount"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1981",
+   "team": {
+    "id": 158
+   },
+   "player": {
+    "id": 114129,
+    "nameFirstLast": "Rollie Fingers"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1980",
+   "team": {
+    "id": 118
+   },
+   "player": {
+    "id": 111437,
+    "nameFirstLast": "George Brett"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1979",
+   "team": {
+    "id": 108
+   },
+   "player": {
+    "id": 110719,
+    "nameFirstLast": "Don Baylor"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1978",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 121140,
+    "nameFirstLast": "Jim Rice"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1977",
+   "team": {
+    "id": 142
+   },
+   "player": {
+    "id": 111986,
+    "nameFirstLast": "Rod Carew"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1976",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 119531,
+    "nameFirstLast": "Thurman Munson"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1975",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 118040,
+    "nameFirstLast": "Fred Lynn"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1974",
+   "team": {
+    "id": 140
+   },
+   "player": {
+    "id": 111773,
+    "nameFirstLast": "Jeff Burroughs"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1973",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 116439,
+    "nameFirstLast": "Reggie Jackson"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1972",
+   "team": {
+    "id": 145
+   },
+   "player": {
+    "id": 110157,
+    "nameFirstLast": "Dick Allen"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1971",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 111119,
+    "nameFirstLast": "Vida Blue"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1970",
+   "team": {
+    "id": 110
+   },
+   "player": {
+    "id": 120719,
+    "nameFirstLast": "Boog Powell"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1969",
+   "team": {
+    "id": 142
+   },
+   "player": {
+    "id": 117051,
+    "nameFirstLast": "Harmon Killebrew"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1968",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 118787,
+    "nameFirstLast": "Denny McLain"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1967",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 124650,
+    "nameFirstLast": "Carl Yastrzemski"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1966",
+   "team": {
+    "id": 110
+   },
+   "player": {
+    "id": 121311,
+    "nameFirstLast": "Frank Robinson"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1965",
+   "team": {
+    "id": 142
+   },
+   "player": {
+    "id": 123713,
+    "nameFirstLast": "Zoilo Versalles"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1964",
+   "team": {
+    "id": 110
+   },
+   "player": {
+    "id": 121301,
+    "nameFirstLast": "Brooks Robinson"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1963",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 116204,
+    "nameFirstLast": "Elston Howard"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1962",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 118258,
+    "nameFirstLast": "Mickey Mantle"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1961",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 118287,
+    "nameFirstLast": "Roger Maris"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1960",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 118287,
+    "nameFirstLast": "Roger Maris"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1959",
+   "team": {
+    "id": 145
+   },
+   "player": {
+    "id": 114361,
+    "nameFirstLast": "Nellie Fox"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1958",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 116533,
+    "nameFirstLast": "Jackie Jensen"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1957",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 118258,
+    "nameFirstLast": "Mickey Mantle"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1956",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 118258,
+    "nameFirstLast": "Mickey Mantle"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1955",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 110925,
+    "nameFirstLast": "Yogi Berra"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1954",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 110925,
+    "nameFirstLast": "Yogi Berra"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1953",
+   "team": {
+    "id": 114
+   },
+   "player": {
+    "id": 121461,
+    "nameFirstLast": "Al Rosen"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1952",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 122060,
+    "nameFirstLast": "Bobby Shantz"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1951",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 110925,
+    "nameFirstLast": "Yogi Berra"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1950",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 121257,
+    "nameFirstLast": "Phil Rizzuto"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1949",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 124341,
+    "nameFirstLast": "Ted Williams"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1948",
+   "team": {
+    "id": 114
+   },
+   "player": {
+    "id": 111272,
+    "nameFirstLast": "Lou Boudreau"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1947",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 113376,
+    "nameFirstLast": "Joe DiMaggio"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1946",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 124341,
+    "nameFirstLast": "Ted Williams"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1945",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 119739,
+    "nameFirstLast": "Hal Newhouser"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1944",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 119739,
+    "nameFirstLast": "Hal Newhouser"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1943",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 112187,
+    "nameFirstLast": "Spud Chandler"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1942",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 114967,
+    "nameFirstLast": "Joe Gordon"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1941",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 113376,
+    "nameFirstLast": "Joe DiMaggio"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1940",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 115096,
+    "nameFirstLast": "Hank Greenberg"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1939",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 113376,
+    "nameFirstLast": "Joe DiMaggio"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1938",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 114367,
+    "nameFirstLast": "Jimmie Foxx"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1937",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 114682,
+    "nameFirstLast": "Charlie Gehringer"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1936",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 114680,
+    "nameFirstLast": "Lou Gehrig"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1935",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 115096,
+    "nameFirstLast": "Hank Greenberg"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1934",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 112437,
+    "nameFirstLast": "Mickey Cochrane"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1933",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 114367,
+    "nameFirstLast": "Jimmie Foxx"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1932",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 114367,
+    "nameFirstLast": "Jimmie Foxx"
+   }
+  },
+  {
+   "id": "ALMVP",
+   "season": "1931",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 115201,
+    "nameFirstLast": "Lefty Grove"
+   }
+  }
+ ]
+}

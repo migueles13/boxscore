@@ -1,0 +1,398 @@
+import { createContext, useContext, useMemo, type CSSProperties, type ReactNode } from 'react'
+import { motion, type Variants } from 'framer-motion'
+import { t } from '@/i18n'
+import { Link } from 'react-router'
+import { readableOn } from '@shared/colour'
+import { usePrefs } from '@/lib/queries'
+
+export function cx(...parts: Array<string | false | null | undefined>): string {
+  return parts.filter(Boolean).join(' ')
+}
+
+// ---------------------------------------------------------------- motion
+
+export const EASE = [0.2, 0.8, 0.2, 1] as const
+
+/** Parent of a staggered grid/list: children use `item`. */
+export const stagger: Variants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.035, delayChildren: 0.04 } }
+}
+export const item: Variants = {
+  hidden: { opacity: 0, y: 10 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.38, ease: EASE } }
+}
+
+export function Stagger({ children, className, style }: { children: ReactNode; className?: string; style?: CSSProperties }) {
+  return (
+    <motion.div variants={stagger} initial="hidden" animate="show" className={className} style={style}>
+      {children}
+    </motion.div>
+  )
+}
+
+export function StaggerItem({ children, className }: { children: ReactNode; className?: string }) {
+  return (
+    <motion.div variants={item} className={className}>
+      {children}
+    </motion.div>
+  )
+}
+
+// ---------------------------------------------------------------- page structure
+
+/**
+ * Page header: a mono kicker line, then a big expanded title. `index` prints a
+ * broadcast-style channel number in front of the kicker.
+ */
+export function PageHeader({
+  kicker,
+  title,
+  sub,
+  accent,
+  right,
+  index
+}: {
+  kicker?: ReactNode
+  title: ReactNode
+  sub?: ReactNode
+  accent?: string
+  right?: ReactNode
+  index?: string
+}) {
+  return (
+    <header className="mb-7 flex items-end justify-between gap-8">
+      <div className="min-w-0">
+        {(kicker || index) && (
+          <div className="label mb-3 flex items-center gap-3">
+            {index && (
+              <span className="text-fg" style={accent ? { color: accent } : undefined}>
+                {index}
+              </span>
+            )}
+            {index && kicker && <span className="h-px w-8 bg-line-strong" />}
+            {kicker}
+          </div>
+        )}
+        <motion.h1
+          initial={{ opacity: 0, x: -14 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.5, ease: EASE }}
+          className="t-display text-[clamp(44px,5.4vw,76px)] text-fg"
+        >
+          {title}
+        </motion.h1>
+        {sub && <div className="mt-3 text-[14px] text-fg-2">{sub}</div>}
+      </div>
+      {right && <div className="shrink-0">{right}</div>}
+    </header>
+  )
+}
+
+/** Section divider: numbered mono label, hairline rule, optional right side. */
+export function SectionTitle({ children, n, right, className }: { children: ReactNode; n?: string; right?: ReactNode; className?: string }) {
+  return (
+    <div className={cx('mb-3.5 mt-10 flex items-center gap-4 first:mt-0', className)}>
+      {n && <span className="t-mono text-[11px] text-acc">{n}</span>}
+      <h2 className="t-cond text-[17px] text-fg">{children}</h2>
+      <span className="h-px flex-1 bg-line" />
+      {right}
+    </div>
+  )
+}
+
+export function Pane({
+  children,
+  className,
+  size,
+  style
+}: {
+  children: ReactNode
+  className?: string
+  size?: 'sm' | 'lg'
+  style?: CSSProperties
+}) {
+  return (
+    <div className={cx('hud', size === 'sm' && 'hud-sm', size === 'lg' && 'hud-lg', className)} style={style}>
+      {children}
+    </div>
+  )
+}
+
+// ---------------------------------------------------------------- controls
+
+export function Toggle({
+  checked,
+  onChange,
+  disabled,
+  label
+}: {
+  checked: boolean
+  onChange: (value: boolean) => void
+  disabled?: boolean
+  label: string
+}) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={checked}
+      aria-label={label}
+      disabled={disabled}
+      onClick={() => onChange(!checked)}
+      className={cx(
+        'relative flex h-6 w-[52px] shrink-0 items-center border px-[3px] transition-colors',
+        checked ? 'border-volt bg-volt' : 'border-line-strong bg-panel-2',
+        disabled && 'opacity-40'
+      )}
+    >
+      <motion.span
+        layout
+        transition={{ type: 'spring', stiffness: 600, damping: 36 }}
+        className={cx('h-4 w-5', checked ? 'ml-auto bg-volt-ink' : 'bg-fg-3')}
+      />
+    </button>
+  )
+}
+
+export function Segmented<T extends string>({
+  value,
+  options,
+  onChange,
+  label,
+  id
+}: {
+  value: T
+  options: { value: T; label: string }[]
+  onChange: (value: T) => void
+  label: string
+  id: string
+}) {
+  return (
+    <div role="radiogroup" aria-label={label} className="inline-flex border border-line bg-bg-deep/60 p-[3px]">
+      {options.map((o) => {
+        const on = value === o.value
+        return (
+          <button
+            key={o.value}
+            type="button"
+            role="radio"
+            aria-checked={on}
+            onClick={() => onChange(o.value)}
+            className={cx('relative px-3.5 py-1.5 t-cond text-[13px] transition-colors', on ? 'text-volt-ink' : 'text-fg-2 hover:text-fg')}
+          >
+            {on && (
+              <motion.span
+                layoutId={`seg-${id}`}
+                className="absolute inset-0 bg-volt"
+                transition={{ type: 'spring', stiffness: 520, damping: 40 }}
+              />
+            )}
+            <span className="relative">{o.label}</span>
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
+/** Underlined tab strip with a sliding accent bar. */
+export function Tabs<T extends string>({
+  value,
+  tabs,
+  onChange,
+  id,
+  accent
+}: {
+  value: T
+  tabs: { id: T; label: string; badge?: ReactNode }[]
+  onChange: (id: T) => void
+  id: string
+  accent?: string
+}) {
+  return (
+    <div role="tablist" className="mb-6 flex gap-7 border-b border-line">
+      {tabs.map((tab) => {
+        const on = value === tab.id
+        return (
+          <button
+            key={tab.id}
+            role="tab"
+            type="button"
+            aria-selected={on}
+            onClick={() => onChange(tab.id)}
+            className={cx('relative flex items-center gap-2 pb-3 pt-1 t-cond text-[15px] transition-colors', on ? 'text-fg' : 'text-fg-3 hover:text-fg-2')}
+          >
+            {tab.label}
+            {tab.badge}
+            {on && (
+              <motion.span
+                layoutId={`tab-${id}`}
+                className="absolute inset-x-0 -bottom-px h-[2px]"
+                style={{ background: accent ?? 'var(--acc)' }}
+                transition={{ type: 'spring', stiffness: 500, damping: 40 }}
+              />
+            )}
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
+export function Button({
+  children,
+  onClick,
+  disabled,
+  variant = 'ghost',
+  className,
+  title,
+  type = 'button'
+}: {
+  children: ReactNode
+  onClick?: () => void
+  disabled?: boolean
+  variant?: 'ghost' | 'solid'
+  className?: string
+  title?: string
+  type?: 'button' | 'submit'
+}) {
+  return (
+    <button
+      type={type}
+      onClick={onClick}
+      disabled={disabled}
+      title={title}
+      className={cx(
+        'inline-flex items-center gap-2 px-3.5 py-1.5 t-cond text-[13px] transition-colors disabled:opacity-40',
+        variant === 'solid' ? 'bg-volt text-volt-ink hover:brightness-110' : 'border border-line-strong text-fg hover:border-fg-3 hover:bg-panel-2',
+        className
+      )}
+    >
+      {children}
+    </button>
+  )
+}
+
+// ---------------------------------------------------------------- states
+
+export function Skeleton({ className }: { className?: string }) {
+  return <div className={cx('skeleton', className)} />
+}
+
+export function ErrorBox({ error, onRetry }: { error: unknown; onRetry?: () => void }) {
+  const message = error instanceof Error ? error.message : String(error)
+  return (
+    <div className="hud hud-sm flex items-center justify-between gap-4 px-5 py-4" style={{ ['--edge' as string]: 'color-mix(in srgb, var(--live) 55%, transparent)' }}>
+      <div className="flex items-center gap-4">
+        <span className="t-mono text-[11px] text-live">ERR</span>
+        <div>
+          <div className="t-cond text-[14px] text-fg">{t('errors.generic')}</div>
+          <div className="text-[13px] text-fg-2">{message}</div>
+        </div>
+      </div>
+      {onRetry && <Button onClick={onRetry}>{t('errors.retry')}</Button>}
+    </div>
+  )
+}
+
+/** Empty state: big outlined word plus a line of explanation. */
+export function Empty({ word, children }: { word: string; children?: ReactNode }) {
+  return (
+    <div className="hud hatch flex flex-col items-center justify-center px-6 py-16 text-center">
+      <div className="t-display text-[44px] text-transparent [-webkit-text-stroke:1px_var(--line-strong)]">{word}</div>
+      {children && <p className="mt-3 max-w-[460px] text-[14px] text-fg-2">{children}</p>}
+    </div>
+  )
+}
+
+// ---------------------------------------------------------------- team colours
+
+type ColourMap = Record<string, string[]>
+const TeamColoursContext = createContext<ColourMap>({})
+export const TeamColoursProvider = TeamColoursContext.Provider
+
+/** First logo colour of a team, or the fallback (league accent). */
+export function useTeamColour(teamId: string, fallback: string): string {
+  return useContext(TeamColoursContext)[teamId]?.[0] ?? fallback
+}
+
+/** Route of a team page (season optional: defaults to the league's current one). */
+export function teamPath(team: { id: string; league: string }, season?: number): string {
+  return `/team/${team.league}/${team.id}${season ? `?season=${season}` : ''}`
+}
+
+/** Route of a player page (only MLB Stats players have one in part 1). */
+export function playerPath(id: string): string {
+  return `/player/${id}`
+}
+
+/** MLB Stats players (`ms-…`) and NPB players with an npb.jp page (`npb-p…`). */
+export const hasPlayerPage = (id: string | undefined): id is string => !!id && /^(?:ms-\d+|npb-p\d{6,10})$/.test(id)
+
+/** A player's name, linked to the player page when there is one. */
+export function PlayerName({ player, className }: { player: { id?: string; name: string }; className?: string }) {
+  if (!hasPlayerPage(player.id)) return <span className={className}>{player.name}</span>
+  return (
+    <Link to={playerPath(player.id)} className={cx(className, 'underline-offset-[3px] decoration-acc/60 hover:text-acc hover:underline')}>
+      {player.name}
+    </Link>
+  )
+}
+
+/**
+ * A number in the LED face. Doto draws "." as a dot cluster that reads like "+", so the
+ * decimal point is set in the mono face instead.
+ */
+export function Led({ value, className, style }: { value: string; className?: string; style?: CSSProperties }) {
+  const parts = value.split('.')
+  return (
+    <span className={cx('led', className)} style={style}>
+      {parts.map((p, i) => (
+        <span key={i}>
+          {i > 0 && <span className="font-mono font-bold">.</span>}
+          {p}
+        </span>
+      ))}
+    </span>
+  )
+}
+
+/** A team colour made readable as text on the current theme (dark navies, greens and browns get lighter). */
+export function useReadableColour(colour: string, min = 4.5): string {
+  const { data: prefs } = usePrefs()
+  const theme = prefs?.theme === 'light' ? 'light' : 'dark'
+  return useMemo(() => readableOn(colour, theme, min), [colour, theme, min])
+}
+
+/** The button under a season picker that opens the all-time view (club or league history). */
+export function HistoryToggle({ label, on, onClick }: { label: string; on: boolean; onClick: () => void }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={on}
+      onClick={onClick}
+      className={cx(
+        'flex w-full items-center justify-between gap-3 border px-3 py-1.5 t-cond text-[12.5px] tracking-[0.04em] transition-colors',
+        on ? 'border-acc bg-panel-2 text-fg' : 'border-line-strong text-fg-2 hover:border-acc hover:text-fg'
+      )}
+    >
+      <span>{label}</span>
+      <span className="t-mono text-[10.5px] text-fg-3">{on ? '✕' : '↗'}</span>
+    </button>
+  )
+}
+
+/** Title bar of an all-time view, with the way back to the season. */
+export function HistoryBar({ title, note, back, onBack }: { title: string; note: string; back: string; onBack: () => void }) {
+  return (
+    <div className="mb-6 flex items-center gap-4 border-b border-line pb-3">
+      <h2 className="t-cond text-[20px] text-fg">{title}</h2>
+      <span className="label text-[9.5px]">{note}</span>
+      <span className="flex-1" />
+      <button type="button" onClick={onBack} className="label text-acc hover:text-fg">
+        ‹ {back}
+      </button>
+    </div>
+  )
+}

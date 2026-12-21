@@ -1,0 +1,25 @@
+{
+ "awards": [
+  {
+   "id": "ALMVP",
+   "name": "AL MVP",
+   "date": "2025-11-13",
+   "season": "2025",
+   "team": {
+    "id": 147,
+    "name": "New York Yankees",
+    "season": 2025,
+    "abbreviation": "NYY",
+    "teamName": "Yankees"
+   },
+   "player": {
+    "id": 592450,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Aaron Judge"
+   }
+  }
+ ]
+}

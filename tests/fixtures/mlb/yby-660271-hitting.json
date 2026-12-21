@@ -1,0 +1,943 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "stats": [
+  {
+   "type": {
+    "displayName": "yearByYear"
+   },
+   "group": {
+    "displayName": "hitting"
+   },
+   "exemptions": [],
+   "splits": [
+    {
+     "season": "2018",
+     "stat": {
+      "age": 23,
+      "gamesPlayed": 114,
+      "groundOuts": 71,
+      "airOuts": 61,
+      "runs": 59,
+      "doubles": 21,
+      "triples": 2,
+      "homeRuns": 22,
+      "strikeOuts": 102,
+      "baseOnBalls": 37,
+      "intentionalWalks": 2,
+      "hits": 93,
+      "hitByPitch": 2,
+      "avg": ".285",
+      "atBats": 326,
+      "obp": ".361",
+      "slg": ".564",
+      "ops": ".925",
+      "caughtStealing": 4,
+      "stolenBases": 10,
+      "stolenBasePercentage": ".714",
+      "caughtStealingPercentage": ".286",
+      "groundIntoDoublePlay": 2,
+      "numberOfPitches": 1455,
+      "plateAppearances": 367,
+      "totalBases": 184,
+      "rbi": 61,
+      "leftOnBase": 128,
+      "sacBunts": 0,
+      "sacFlies": 1,
+      "babip": ".350",
+      "groundOutsToAirouts": "1.16",
+      "catchersInterference": 1,
+      "atBatsPerHomeRun": "14.82"
+     },
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 108,
+      "name": "Los Angeles Angels",
+      "link": "/api/v1/teams/108",
+      "season": 2018,
+      "venue": {
+       "id": 1,
+       "name": "Angel Stadium",
+       "link": "/api/v1/venues/1"
+      },
+      "springVenue": {
+       "id": 2500,
+       "link": "/api/v1/venues/2500"
+      },
+      "teamCode": "ana",
+      "fileCode": "ana",
+      "abbreviation": "LAA",
+      "teamName": "Angels",
+      "locationName": "Anaheim",
+      "firstYearOfPlay": "1961",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Angels",
+      "franchiseName": "Los Angeles",
+      "clubName": "Angels",
+      "active": true
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "abbreviation": "MLB"
+     },
+     "gameType": "R"
+    },
+    {
+     "season": "2019",
+     "stat": {
+      "age": 24,
+      "gamesPlayed": 106,
+      "groundOuts": 101,
+      "airOuts": 67,
+      "runs": 51,
+      "doubles": 20,
+      "triples": 5,
+      "homeRuns": 18,
+      "strikeOuts": 110,
+      "baseOnBalls": 33,
+      "intentionalWalks": 1,
+      "hits": 110,
+      "hitByPitch": 2,
+      "avg": ".286",
+      "atBats": 384,
+      "obp": ".343",
+      "slg": ".505",
+      "ops": ".848",
+      "caughtStealing": 3,
+      "stolenBases": 12,
+      "stolenBasePercentage": ".800",
+      "caughtStealingPercentage": ".200",
+      "groundIntoDoublePlay": 6,
+      "numberOfPitches": 1683,
+      "plateAppearances": 425,
+      "totalBases": 194,
+      "rbi": 62,
+      "leftOnBase": 192,
+      "sacBunts": 0,
+      "sacFlies": 4,
+      "babip": ".354",
+      "groundOutsToAirouts": "1.51",
+      "catchersInterference": 2,
+      "atBatsPerHomeRun": "21.33"
+     },
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 108,
+      "name": "Los Angeles Angels",
+      "link": "/api/v1/teams/108",
+      "season": 2019,
+      "venue": {
+       "id": 1,
+       "name": "Angel Stadium",
+       "link": "/api/v1/venues/1"
+      },
+      "springVenue": {
+       "id": 2500,
+       "link": "/api/v1/venues/2500"
+      },
+      "teamCode": "ana",
+      "fileCode": "ana",
+      "abbreviation": "LAA",
+      "teamName": "Angels",
+      "locationName": "Anaheim",
+      "firstYearOfPlay": "1961",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Angels",
+      "franchiseName": "Los Angeles",
+      "clubName": "Angels",
+      "active": true
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "abbreviation": "MLB"
+     },
+     "gameType": "R"
+    },
+    {
+     "season": "2020",
+     "stat": {
+      "age": 25,
+      "gamesPlayed": 46,
+      "groundOuts": 44,
+      "airOuts": 30,
+      "runs": 23,
+      "doubles": 6,
+      "triples": 0,
+      "homeRuns": 7,
+      "strikeOuts": 50,
+      "baseOnBalls": 22,
+      "intentionalWalks": 0,
+      "hits": 29,
+      "hitByPitch": 0,
+      "avg": ".190",
+      "atBats": 153,
+      "obp": ".291",
+      "slg": ".366",
+      "ops": ".657",
+      "caughtStealing": 1,
+      "stolenBases": 7,
+      "stolenBasePercentage": ".875",
+      "caughtStealingPercentage": ".125",
+      "groundIntoDoublePlay": 3,
+      "numberOfPitches": 739,
+      "plateAppearances": 175,
+      "totalBases": 56,
+      "rbi": 24,
+      "leftOnBase": 99,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".229",
+      "groundOutsToAirouts": "1.47",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "21.86"
+     },
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 108,
+      "name": "Los Angeles Angels",
+      "link": "/api/v1/teams/108",
+      "season": 2020,
+      "venue": {
+       "id": 1,
+       "name": "Angel Stadium",
+       "link": "/api/v1/venues/1"
+      },
+      "springVenue": {
+       "id": 2500,
+       "link": "/api/v1/venues/2500"
+      },
+      "teamCode": "ana",
+      "fileCode": "ana",
+      "abbreviation": "LAA",
+      "teamName": "Angels",
+      "locationName": "Anaheim",
+      "firstYearOfPlay": "1961",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Angels",
+      "franchiseName": "Los Angeles",
+      "clubName": "Angels",
+      "active": true
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "abbreviation": "MLB"
+     },
+     "gameType": "R"
+    },
+    {
+     "season": "2021",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 158,
+      "groundOuts": 101,
+      "airOuts": 111,
+      "runs": 103,
+      "doubles": 26,
+      "triples": 8,
+      "homeRuns": 46,
+      "strikeOuts": 189,
+      "baseOnBalls": 96,
+      "intentionalWalks": 20,
+      "hits": 138,
+      "hitByPitch": 4,
+      "avg": ".257",
+      "atBats": 537,
+      "obp": ".372",
+      "slg": ".592",
+      "ops": ".964",
+      "caughtStealing": 10,
+      "stolenBases": 26,
+      "stolenBasePercentage": ".722",
+      "caughtStealingPercentage": ".278",
+      "groundIntoDoublePlay": 7,
+      "numberOfPitches": 2594,
+      "plateAppearances": 639,
+      "totalBases": 318,
+      "rbi": 100,
+      "leftOnBase": 187,
+      "sacBunts": 0,
+      "sacFlies": 2,
+      "babip": ".303",
+      "groundOutsToAirouts": "0.91",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "11.67"
+     },
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 108,
+      "name": "Los Angeles Angels",
+      "link": "/api/v1/teams/108",
+      "season": 2021,
+      "venue": {
+       "id": 1,
+       "name": "Angel Stadium",
+       "link": "/api/v1/venues/1"
+      },
+      "springVenue": {
+       "id": 2500,
+       "link": "/api/v1/venues/2500"
+      },
+      "teamCode": "ana",
+      "fileCode": "ana",
+      "abbreviation": "LAA",
+      "teamName": "Angels",
+      "locationName": "Anaheim",
+      "firstYearOfPlay": "1961",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Angels",
+      "franchiseName": "Los Angeles",
+      "clubName": "Angels",
+      "active": true
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "abbreviation": "MLB"
+     },
+     "gameType": "R"
+    },
+    {
+     "season": "2022",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 157,
+      "groundOuts": 136,
+      "airOuts": 132,
+      "runs": 90,
+      "doubles": 30,
+      "triples": 6,
+      "homeRuns": 34,
+      "strikeOuts": 161,
+      "baseOnBalls": 72,
+      "intentionalWalks": 14,
+      "hits": 160,
+      "hitByPitch": 5,
+      "avg": ".273",
+      "atBats": 586,
+      "obp": ".356",
+      "slg": ".519",
+      "ops": ".875",
+      "caughtStealing": 9,
+      "stolenBases": 11,
+      "stolenBasePercentage": ".550",
+      "caughtStealingPercentage": ".450",
+      "groundIntoDoublePlay": 6,
+      "numberOfPitches": 2546,
+      "plateAppearances": 666,
+      "totalBases": 304,
+      "rbi": 95,
+      "leftOnBase": 196,
+      "sacBunts": 0,
+      "sacFlies": 3,
+      "babip": ".320",
+      "groundOutsToAirouts": "1.03",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "17.24"
+     },
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 108,
+      "name": "Los Angeles Angels",
+      "link": "/api/v1/teams/108",
+      "season": 2022,
+      "venue": {
+       "id": 1,
+       "name": "Angel Stadium",
+       "link": "/api/v1/venues/1"
+      },
+      "springVenue": {
+       "id": 2500,
+       "link": "/api/v1/venues/2500"
+      },
+      "teamCode": "ana",
+      "fileCode": "ana",
+      "abbreviation": "LAA",
+      "teamName": "Angels",
+      "locationName": "Anaheim",
+      "firstYearOfPlay": "1961",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Angels",
+      "franchiseName": "Los Angeles",
+      "clubName": "Angels",
+      "active": true
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "abbreviation": "MLB"
+     },
+     "gameType": "R"
+    },
+    {
+     "season": "2023",
+     "stat": {
+      "age": 28,
+      "gamesPlayed": 135,
+      "groundOuts": 103,
+      "airOuts": 103,
+      "runs": 102,
+      "doubles": 26,
+      "triples": 8,
+      "homeRuns": 44,
+      "strikeOuts": 143,
+      "baseOnBalls": 91,
+      "intentionalWalks": 21,
+      "hits": 151,
+      "hitByPitch": 3,
+      "avg": ".304",
+      "atBats": 497,
+      "obp": ".412",
+      "slg": ".654",
+      "ops": "1.066",
+      "caughtStealing": 6,
+      "stolenBases": 20,
+      "stolenBasePercentage": ".769",
+      "caughtStealingPercentage": ".231",
+      "groundIntoDoublePlay": 9,
+      "numberOfPitches": 2321,
+      "plateAppearances": 599,
+      "totalBases": 325,
+      "rbi": 95,
+      "leftOnBase": 194,
+      "sacBunts": 0,
+      "sacFlies": 3,
+      "babip": ".342",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 5,
+      "atBatsPerHomeRun": "11.30"
+     },
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 108,
+      "name": "Los Angeles Angels",
+      "link": "/api/v1/teams/108",
+      "season": 2023,
+      "venue": {
+       "id": 1,
+       "name": "Angel Stadium",
+       "link": "/api/v1/venues/1"
+      },
+      "springVenue": {
+       "id": 2500,
+       "link": "/api/v1/venues/2500"
+      },
+      "teamCode": "ana",
+      "fileCode": "ana",
+      "abbreviation": "LAA",
+      "teamName": "Angels",
+      "locationName": "Anaheim",
+      "firstYearOfPlay": "1961",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Angels",
+      "franchiseName": "Los Angeles",
+      "clubName": "Angels",
+      "active": true
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "abbreviation": "MLB"
+     },
+     "gameType": "R"
+    },
+    {
+     "season": "2024",
+     "stat": {
+      "age": 29,
+      "gamesPlayed": 159,
+      "groundOuts": 124,
+      "airOuts": 158,
+      "runs": 134,
+      "doubles": 38,
+      "triples": 7,
+      "homeRuns": 54,
+      "strikeOuts": 162,
+      "baseOnBalls": 81,
+      "intentionalWalks": 10,
+      "hits": 197,
+      "hitByPitch": 6,
+      "avg": ".310",
+      "atBats": 636,
+      "obp": ".390",
+      "slg": ".646",
+      "ops": "1.036",
+      "caughtStealing": 4,
+      "stolenBases": 59,
+      "stolenBasePercentage": ".937",
+      "caughtStealingPercentage": ".063",
+      "groundIntoDoublePlay": 7,
+      "numberOfPitches": 2838,
+      "plateAppearances": 731,
+      "totalBases": 411,
+      "rbi": 130,
+      "leftOnBase": 236,
+      "sacBunts": 0,
+      "sacFlies": 5,
+      "babip": ".336",
+      "groundOutsToAirouts": "0.78",
+      "catchersInterference": 3,
+      "atBatsPerHomeRun": "11.78"
+     },
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 119,
+      "name": "Los Angeles Dodgers",
+      "link": "/api/v1/teams/119",
+      "season": 2024,
+      "venue": {
+       "id": 22,
+       "name": "Dodger Stadium",
+       "link": "/api/v1/venues/22"
+      },
+      "springVenue": {
+       "id": 3809,
+       "link": "/api/v1/venues/3809"
+      },
+      "teamCode": "lan",
+      "fileCode": "la",
+      "abbreviation": "LAD",
+      "teamName": "Dodgers",
+      "locationName": "Los Angeles",
+      "firstYearOfPlay": "1884",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 203,
+       "name": "National League West",
+       "link": "/api/v1/divisions/203"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Dodgers",
+      "franchiseName": "Los Angeles",
+      "clubName": "Dodgers",
+      "active": true
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 104,
+      "name": "National League",
+      "link": "/api/v1/league/104"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "abbreviation": "MLB"
+     },
+     "gameType": "R"
+    },
+    {
+     "season": "2025",
+     "stat": {
+      "age": 30,
+      "gamesPlayed": 158,
+      "groundOuts": 120,
+      "airOuts": 134,
+      "runs": 146,
+      "doubles": 25,
+      "triples": 9,
+      "homeRuns": 55,
+      "strikeOuts": 187,
+      "baseOnBalls": 109,
+      "intentionalWalks": 20,
+      "hits": 172,
+      "hitByPitch": 3,
+      "avg": ".282",
+      "atBats": 611,
+      "obp": ".392",
+      "slg": ".622",
+      "ops": "1.014",
+      "caughtStealing": 6,
+      "stolenBases": 20,
+      "stolenBasePercentage": ".769",
+      "caughtStealingPercentage": ".231",
+      "groundIntoDoublePlay": 9,
+      "numberOfPitches": 2865,
+      "plateAppearances": 727,
+      "totalBases": 380,
+      "rbi": 102,
+      "leftOnBase": 188,
+      "sacBunts": 0,
+      "sacFlies": 2,
+      "babip": ".315",
+      "groundOutsToAirouts": "0.90",
+      "catchersInterference": 2,
+      "atBatsPerHomeRun": "11.11"
+     },
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 119,
+      "name": "Los Angeles Dodgers",
+      "link": "/api/v1/teams/119",
+      "season": 2025,
+      "venue": {
+       "id": 22,
+       "name": "Dodger Stadium",
+       "link": "/api/v1/venues/22"
+      },
+      "springVenue": {
+       "id": 3809,
+       "link": "/api/v1/venues/3809"
+      },
+      "teamCode": "lan",
+      "fileCode": "la",
+      "abbreviation": "LAD",
+      "teamName": "Dodgers",
+      "locationName": "Los Angeles",
+      "firstYearOfPlay": "1884",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 203,
+       "name": "National League West",
+       "link": "/api/v1/divisions/203"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Dodgers",
+      "franchiseName": "Los Angeles",
+      "clubName": "Dodgers",
+      "active": true
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 104,
+      "name": "National League",
+      "link": "/api/v1/league/104"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "abbreviation": "MLB"
+     },
+     "gameType": "R"
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 31,
+      "gamesPlayed": 139,
+      "groundOuts": 117,
+      "airOuts": 115,
+      "runs": 89,
+      "doubles": 26,
+      "triples": 4,
+      "homeRuns": 30,
+      "strikeOuts": 152,
+      "baseOnBalls": 81,
+      "intentionalWalks": 16,
+      "hits": 144,
+      "hitByPitch": 7,
+      "avg": ".275",
+      "atBats": 523,
+      "obp": ".377",
+      "slg": ".512",
+      "ops": ".889",
+      "caughtStealing": 3,
+      "stolenBases": 11,
+      "stolenBasePercentage": ".786",
+      "caughtStealingPercentage": ".214",
+      "groundIntoDoublePlay": 9,
+      "numberOfPitches": 2356,
+      "plateAppearances": 618,
+      "totalBases": 268,
+      "rbi": 81,
+      "leftOnBase": 174,
+      "sacBunts": 0,
+      "sacFlies": 5,
+      "babip": ".329",
+      "groundOutsToAirouts": "1.02",
+      "catchersInterference": 2,
+      "atBatsPerHomeRun": "17.43"
+     },
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 119,
+      "name": "Los Angeles Dodgers",
+      "link": "/api/v1/teams/119",
+      "season": 2026,
+      "venue": {
+       "id": 22,
+       "name": "UNIQLO Field at Dodger Stadium",
+       "link": "/api/v1/venues/22"
+      },
+      "springVenue": {
+       "id": 3809,
+       "link": "/api/v1/venues/3809"
+      },
+      "teamCode": "lan",
+      "fileCode": "la",
+      "abbreviation": "LAD",
+      "teamName": "Dodgers",
+      "locationName": "Los Angeles",
+      "firstYearOfPlay": "1884",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 203,
+       "name": "National League West",
+       "link": "/api/v1/divisions/203"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Dodgers",
+      "franchiseName": "Los Angeles",
+      "clubName": "Dodgers",
+      "active": true
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 104,
+      "name": "National League",
+      "link": "/api/v1/league/104"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "abbreviation": "MLB"
+     },
+     "gameType": "R"
+    }
+   ]
+  }
+ ]
+}

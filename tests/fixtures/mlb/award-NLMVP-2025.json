@@ -1,0 +1,25 @@
+{
+ "awards": [
+  {
+   "id": "NLMVP",
+   "name": "NL MVP",
+   "date": "2025-11-13",
+   "season": "2025",
+   "team": {
+    "id": 119,
+    "name": "Los Angeles Dodgers",
+    "season": 2025,
+    "abbreviation": "LAD",
+    "teamName": "Dodgers"
+   },
+   "player": {
+    "id": 660271,
+    "primaryPosition": {
+     "name": "Two-Way Player",
+     "abbreviation": "TWP"
+    },
+    "nameFirstLast": "Shohei Ohtani"
+   }
+  }
+ ]
+}

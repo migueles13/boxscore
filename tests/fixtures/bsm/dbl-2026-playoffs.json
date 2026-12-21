@@ -1,0 +1,2270 @@
+[
+ {
+  "id": 60325,
+  "match_id": "10500101",
+  "easyscore_id": "20262",
+  "time": "2026-08-15 18:00:00 +0200",
+  "state": "played",
+  "home_runs": 10,
+  "away_runs": 2,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60325/combined_scoresheets/Spiel-10500101",
+  "scoresheet_file_name": "Spiel-10500101.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-15T22:26:50.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 98,
+   "name": "Stadion Rheinaue Dedecke-Field",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Martin-Luther-King-Str. 35",
+   "postal_code": "53175",
+   "city": "Bonn",
+   "club": {
+    "type": "Club",
+    "id": 311
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=JXMbmtvwaVs",
+  "home_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Bonn Capitals",
+  "away_league_entry": {
+   "id": 47218,
+   "team": {
+    "id": 23589,
+    "name": "Stuttgart Reds",
+    "short_name": "STU",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 436,
+      "name": "Reds",
+      "acronym": "STU",
+      "short_name": "Stuttgart Reds",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/436/thumb/Stuttgart_Reds.png?1772970751"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Stuttgart Reds",
+  "statistics_published": false
+ },
+ {
+  "id": 60326,
+  "match_id": "10500102",
+  "easyscore_id": "20252",
+  "time": "2026-08-15 16:30:00 +0200",
+  "state": "played",
+  "home_runs": 6,
+  "away_runs": 5,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60326/combined_scoresheets/Spiel-10500102",
+  "scoresheet_file_name": "Spiel-10500102.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-15T22:24:57.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 73,
+   "name": "Armin-Wolf-Baseball-Arena",
+   "contact_name": "",
+   "address_addon": "",
+   "street": "Donaustaufer Straße 258",
+   "postal_code": "93055",
+   "city": "Regensburg",
+   "club": {
+    "type": "Club",
+    "id": 14
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=pg51TdrQclg",
+  "home_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Guggenberger Legionäre",
+  "away_league_entry": {
+   "id": 47211,
+   "team": {
+    "id": 23581,
+    "name": "Cologne Cardinals",
+    "short_name": "COC",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 316,
+      "name": "Cardinals",
+      "acronym": "COC",
+      "short_name": "Cologne Cardinals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/316/thumb/COC.jpeg?1707934291"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Cologne Cardinals",
+  "statistics_published": false
+ },
+ {
+  "id": 60327,
+  "match_id": "10500103",
+  "easyscore_id": "20257",
+  "time": "2026-08-15 19:00:00 +0200",
+  "state": "played",
+  "home_runs": 8,
+  "away_runs": 3,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60327/combined_scoresheets/Spiel-10500103",
+  "scoresheet_file_name": "Spiel-10500103.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-16T19:00:46.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 128,
+   "name": "Baseballfeld Langenhorst",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Langenhorst 4",
+   "postal_code": "22453",
+   "city": "Hamburg",
+   "club": {
+    "type": "Club",
+    "id": 503
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=mGOzb_qfn5c",
+  "home_league_entry": {
+   "id": 47213,
+   "team": {
+    "id": 23584,
+    "name": "Hamburg Stealers",
+    "short_name": "HHS",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 503,
+      "name": "Stealers",
+      "acronym": "HHS",
+      "short_name": "Hamburg Stealers",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/503/thumb/stealers.jpg?1587225073"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Hamburg Stealers",
+  "away_league_entry": {
+   "id": 47215,
+   "team": {
+    "id": 23587,
+    "name": "Mainz Athletics",
+    "short_name": "MAI",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 1,
+      "name": "Athletics",
+      "acronym": "MAI",
+      "short_name": "Mainz Athletics",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/001/thumb/as_logo.png?1587224970"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Mainz Athletics",
+  "statistics_published": false
+ },
+ {
+  "id": 60328,
+  "match_id": "10500104",
+  "easyscore_id": "20247",
+  "time": "2026-08-15 18:00:00 +0200",
+  "state": "played",
+  "home_runs": 6,
+  "away_runs": 1,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60328/combined_scoresheets/Spiel-10500104",
+  "scoresheet_file_name": "Spiel-10500104.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-16T18:45:26.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 113,
+   "name": "Hellenstein Energie Ballpark",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Heeracker 23",
+   "postal_code": "89522",
+   "city": "Heidenheim an der Brenz",
+   "club": {
+    "type": "Club",
+    "id": 408
+   }
+  },
+  "livestream_url": "https://youtube.com/live/m574KD7npo4?feature=share",
+  "home_league_entry": {
+   "id": 47214,
+   "team": {
+    "id": 23585,
+    "name": "Heidenheim Heideköpfe",
+    "short_name": "HDH",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 408,
+      "name": "Heideköpfe",
+      "acronym": "HDH",
+      "short_name": "Heidenheim Heideköpfe",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/408/thumb/Heidekopf_Logo2018_clipped_rev_1.png?1773132925"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Heidenheim Heideköpfe",
+  "away_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Untouchables Paderborn",
+  "statistics_published": false
+ },
+ {
+  "id": 60329,
+  "match_id": "10500201",
+  "easyscore_id": "20263",
+  "time": "2026-08-16 14:00:00 +0200",
+  "state": "played",
+  "home_runs": 7,
+  "away_runs": 2,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60329/combined_scoresheets/Spiel-10500201",
+  "scoresheet_file_name": "Spiel-10500201.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-17T12:38:01.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 98,
+   "name": "Stadion Rheinaue Dedecke-Field",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Martin-Luther-King-Str. 35",
+   "postal_code": "53175",
+   "city": "Bonn",
+   "club": {
+    "type": "Club",
+    "id": 311
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=pwpH92oJ7Co",
+  "home_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Bonn Capitals",
+  "away_league_entry": {
+   "id": 47218,
+   "team": {
+    "id": 23589,
+    "name": "Stuttgart Reds",
+    "short_name": "STU",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 436,
+      "name": "Reds",
+      "acronym": "STU",
+      "short_name": "Stuttgart Reds",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/436/thumb/Stuttgart_Reds.png?1772970751"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Stuttgart Reds",
+  "statistics_published": false
+ },
+ {
+  "id": 60330,
+  "match_id": "10500202",
+  "easyscore_id": "20253",
+  "time": "2026-08-16 13:00:00 +0200",
+  "state": "played",
+  "home_runs": 9,
+  "away_runs": 6,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60330/combined_scoresheets/Spiel-10500202",
+  "scoresheet_file_name": "Spiel-10500202.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-19T09:36:14.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 73,
+   "name": "Armin-Wolf-Baseball-Arena",
+   "contact_name": "",
+   "address_addon": "",
+   "street": "Donaustaufer Straße 258",
+   "postal_code": "93055",
+   "city": "Regensburg",
+   "club": {
+    "type": "Club",
+    "id": 14
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=pxZ3qRsSgtg",
+  "home_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Guggenberger Legionäre",
+  "away_league_entry": {
+   "id": 47211,
+   "team": {
+    "id": 23581,
+    "name": "Cologne Cardinals",
+    "short_name": "COC",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 316,
+      "name": "Cardinals",
+      "acronym": "COC",
+      "short_name": "Cologne Cardinals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/316/thumb/COC.jpeg?1707934291"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Cologne Cardinals",
+  "statistics_published": false
+ },
+ {
+  "id": 60331,
+  "match_id": "10500203",
+  "easyscore_id": "20258",
+  "time": "2026-08-16 12:00:00 +0200",
+  "state": "played",
+  "home_runs": 5,
+  "away_runs": 3,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60331/combined_scoresheets/Spiel-10500203",
+  "scoresheet_file_name": "Spiel-10500203.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-16T19:01:24.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 128,
+   "name": "Baseballfeld Langenhorst",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Langenhorst 4",
+   "postal_code": "22453",
+   "city": "Hamburg",
+   "club": {
+    "type": "Club",
+    "id": 503
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=4sGu7Zyi7es",
+  "home_league_entry": {
+   "id": 47213,
+   "team": {
+    "id": 23584,
+    "name": "Hamburg Stealers",
+    "short_name": "HHS",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 503,
+      "name": "Stealers",
+      "acronym": "HHS",
+      "short_name": "Hamburg Stealers",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/503/thumb/stealers.jpg?1587225073"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Hamburg Stealers",
+  "away_league_entry": {
+   "id": 47215,
+   "team": {
+    "id": 23587,
+    "name": "Mainz Athletics",
+    "short_name": "MAI",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 1,
+      "name": "Athletics",
+      "acronym": "MAI",
+      "short_name": "Mainz Athletics",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/001/thumb/as_logo.png?1587224970"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Mainz Athletics",
+  "statistics_published": false
+ },
+ {
+  "id": 60332,
+  "match_id": "10500204",
+  "easyscore_id": "20248",
+  "time": "2026-08-16 13:00:00 +0200",
+  "state": "played",
+  "home_runs": 8,
+  "away_runs": 2,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60332/combined_scoresheets/Spiel-10500204",
+  "scoresheet_file_name": "Spiel-10500204.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-16T18:46:33.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 113,
+   "name": "Hellenstein Energie Ballpark",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Heeracker 23",
+   "postal_code": "89522",
+   "city": "Heidenheim an der Brenz",
+   "club": {
+    "type": "Club",
+    "id": 408
+   }
+  },
+  "livestream_url": "https://youtube.com/live/Hl2yBJMWu-A?feature=share",
+  "home_league_entry": {
+   "id": 47214,
+   "team": {
+    "id": 23585,
+    "name": "Heidenheim Heideköpfe",
+    "short_name": "HDH",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 408,
+      "name": "Heideköpfe",
+      "acronym": "HDH",
+      "short_name": "Heidenheim Heideköpfe",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/408/thumb/Heidekopf_Logo2018_clipped_rev_1.png?1773132925"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Heidenheim Heideköpfe",
+  "away_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Untouchables Paderborn",
+  "statistics_published": false
+ },
+ {
+  "id": 60333,
+  "match_id": "10500301",
+  "easyscore_id": "20264",
+  "time": "2026-08-22 19:00:00 +0200",
+  "state": "played",
+  "home_runs": 1,
+  "away_runs": 4,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60333/combined_scoresheets/Spiel-10500301",
+  "scoresheet_file_name": "Spiel-10500301.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-23T00:32:01.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 118,
+   "name": "TVC-Ballpark",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Am Schnarrenberg 10",
+   "postal_code": "70376",
+   "city": "Stuttgart",
+   "club": {
+    "type": "Club",
+    "id": 436
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=hkTZzYDtU-8",
+  "home_league_entry": {
+   "id": 47218,
+   "team": {
+    "id": 23589,
+    "name": "Stuttgart Reds",
+    "short_name": "STU",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 436,
+      "name": "Reds",
+      "acronym": "STU",
+      "short_name": "Stuttgart Reds",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/436/thumb/Stuttgart_Reds.png?1772970751"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Stuttgart Reds",
+  "away_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Bonn Capitals",
+  "statistics_published": false
+ },
+ {
+  "id": 60334,
+  "match_id": "10500302",
+  "easyscore_id": "20254",
+  "time": "2026-08-22 16:00:00 +0200",
+  "state": "played",
+  "home_runs": 0,
+  "away_runs": 14,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60334/combined_scoresheets/Spiel-10500302",
+  "scoresheet_file_name": "Spiel-10500302.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-23T08:47:42.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 93,
+   "name": "Baseballstadion Köln",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Walter-Binder-Weg",
+   "postal_code": "50933",
+   "city": "Köln",
+   "club": {
+    "type": "Club",
+    "id": 316
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=iAXhkVQAuLk",
+  "home_league_entry": {
+   "id": 47211,
+   "team": {
+    "id": 23581,
+    "name": "Cologne Cardinals",
+    "short_name": "COC",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 316,
+      "name": "Cardinals",
+      "acronym": "COC",
+      "short_name": "Cologne Cardinals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/316/thumb/COC.jpeg?1707934291"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Cologne Cardinals",
+  "away_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Guggenberger Legionäre",
+  "statistics_published": false
+ },
+ {
+  "id": 60335,
+  "match_id": "10500303",
+  "easyscore_id": "20259",
+  "time": "2026-08-22 19:00:00 +0200",
+  "state": "played",
+  "home_runs": 2,
+  "away_runs": 3,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60335/combined_scoresheets/Spiel-10500303",
+  "scoresheet_file_name": "Spiel-10500303.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-23T20:26:29.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 141,
+   "name": "Baseballstadion am Hartmühlenweg",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Hartmühlenweg 3",
+   "postal_code": "55122",
+   "city": "Mainz\t",
+   "club": {
+    "type": "Club",
+    "id": 1
+   }
+  },
+  "livestream_url": "https://youtube.com/live/KOlQDlkdAi8",
+  "home_league_entry": {
+   "id": 47215,
+   "team": {
+    "id": 23587,
+    "name": "Mainz Athletics",
+    "short_name": "MAI",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 1,
+      "name": "Athletics",
+      "acronym": "MAI",
+      "short_name": "Mainz Athletics",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/001/thumb/as_logo.png?1587224970"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Mainz Athletics",
+  "away_league_entry": {
+   "id": 47213,
+   "team": {
+    "id": 23584,
+    "name": "Hamburg Stealers",
+    "short_name": "HHS",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 503,
+      "name": "Stealers",
+      "acronym": "HHS",
+      "short_name": "Hamburg Stealers",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/503/thumb/stealers.jpg?1587225073"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Hamburg Stealers",
+  "statistics_published": false
+ },
+ {
+  "id": 60336,
+  "match_id": "10500304",
+  "easyscore_id": "20249",
+  "time": "2026-08-22 18:00:00 +0200",
+  "state": "played",
+  "home_runs": 4,
+  "away_runs": 3,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60336/combined_scoresheets/Spiel-10500304",
+  "scoresheet_file_name": "Spiel-10500304.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-23T11:04:24.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 87,
+   "name": "Astroturf im Ahorn-Ballpark",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Ahornallee 2",
+   "postal_code": "33106",
+   "city": "Paderborn",
+   "club": {
+    "type": "Club",
+    "id": 365
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=vtnloVKoBro",
+  "home_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Untouchables Paderborn",
+  "away_league_entry": {
+   "id": 47214,
+   "team": {
+    "id": 23585,
+    "name": "Heidenheim Heideköpfe",
+    "short_name": "HDH",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 408,
+      "name": "Heideköpfe",
+      "acronym": "HDH",
+      "short_name": "Heidenheim Heideköpfe",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/408/thumb/Heidekopf_Logo2018_clipped_rev_1.png?1773132925"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Heidenheim Heideköpfe",
+  "statistics_published": false
+ },
+ {
+  "id": 60340,
+  "match_id": "10500404-1",
+  "easyscore_id": "20250",
+  "time": "2026-08-23 12:00:00 +0200",
+  "state": "played",
+  "home_runs": 2,
+  "away_runs": 0,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60340/combined_scoresheets/Spiel-10500404-1",
+  "scoresheet_file_name": "Spiel-10500404-1.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-24T22:03:44.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 87,
+   "name": "Astroturf im Ahorn-Ballpark",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Ahornallee 2",
+   "postal_code": "33106",
+   "city": "Paderborn",
+   "club": {
+    "type": "Club",
+    "id": 365
+   }
+  },
+  "livestream_url": "https://youtube.com/live/Bc_hy-hZgko?feature=share",
+  "home_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Untouchables Paderborn",
+  "away_league_entry": {
+   "id": 47214,
+   "team": {
+    "id": 23585,
+    "name": "Heidenheim Heideköpfe",
+    "short_name": "HDH",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 408,
+      "name": "Heideköpfe",
+      "acronym": "HDH",
+      "short_name": "Heidenheim Heideköpfe",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/408/thumb/Heidekopf_Logo2018_clipped_rev_1.png?1773132925"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Heidenheim Heideköpfe",
+  "statistics_published": false
+ },
+ {
+  "id": 60344,
+  "match_id": "10500404-2",
+  "easyscore_id": "20251",
+  "time": "2026-08-23 16:00:00 +0200",
+  "state": "played",
+  "home_runs": 10,
+  "away_runs": 12,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60344/combined_scoresheets/Spiel-10500404-2",
+  "scoresheet_file_name": "Spiel-10500404-2.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-24T22:05:02.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 87,
+   "name": "Astroturf im Ahorn-Ballpark",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Ahornallee 2",
+   "postal_code": "33106",
+   "city": "Paderborn",
+   "club": {
+    "type": "Club",
+    "id": 365
+   }
+  },
+  "livestream_url": "",
+  "home_league_entry": {
+   "id": 47214,
+   "team": {
+    "id": 23585,
+    "name": "Heidenheim Heideköpfe",
+    "short_name": "HDH",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 408,
+      "name": "Heideköpfe",
+      "acronym": "HDH",
+      "short_name": "Heidenheim Heideköpfe",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/408/thumb/Heidekopf_Logo2018_clipped_rev_1.png?1773132925"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Heidenheim Heideköpfe",
+  "away_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Untouchables Paderborn",
+  "statistics_published": false
+ },
+ {
+  "id": 60345,
+  "match_id": "10500501",
+  "easyscore_id": "20322",
+  "time": "2026-08-29 18:00:00 +0200",
+  "state": "played",
+  "home_runs": 3,
+  "away_runs": 8,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60345/combined_scoresheets/Spiel-10500501",
+  "scoresheet_file_name": "Spiel-10500501.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-29T22:39:44.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 98,
+   "name": "Stadion Rheinaue Dedecke-Field",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Martin-Luther-King-Str. 35",
+   "postal_code": "53175",
+   "city": "Bonn",
+   "club": {
+    "type": "Club",
+    "id": 311
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=f4S2jTxsIvc",
+  "home_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Bonn Capitals",
+  "away_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Untouchables Paderborn",
+  "statistics_published": false
+ },
+ {
+  "id": 60346,
+  "match_id": "10500502",
+  "easyscore_id": "20312",
+  "time": "2026-08-29 14:00:00 +0200",
+  "state": "played",
+  "home_runs": 1,
+  "away_runs": 4,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60346/combined_scoresheets/Spiel-10500502",
+  "scoresheet_file_name": "Spiel-10500502.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-29T19:37:26.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 73,
+   "name": "Armin-Wolf-Baseball-Arena",
+   "contact_name": "",
+   "address_addon": "",
+   "street": "Donaustaufer Straße 258",
+   "postal_code": "93055",
+   "city": "Regensburg",
+   "club": {
+    "type": "Club",
+    "id": 14
+   }
+  },
+  "livestream_url": "https://youtube.com/live/rWC8VFQ46qw",
+  "home_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Guggenberger Legionäre",
+  "away_league_entry": {
+   "id": 47213,
+   "team": {
+    "id": 23584,
+    "name": "Hamburg Stealers",
+    "short_name": "HHS",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 503,
+      "name": "Stealers",
+      "acronym": "HHS",
+      "short_name": "Hamburg Stealers",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/503/thumb/stealers.jpg?1587225073"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Hamburg Stealers",
+  "statistics_published": false
+ },
+ {
+  "id": 60347,
+  "match_id": "10500601",
+  "easyscore_id": "20323",
+  "time": "2026-08-30 14:00:00 +0200",
+  "state": "played",
+  "home_runs": 12,
+  "away_runs": 5,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60347/combined_scoresheets/Spiel-10500601",
+  "scoresheet_file_name": "Spiel-10500601.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-31T21:51:41.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 98,
+   "name": "Stadion Rheinaue Dedecke-Field",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Martin-Luther-King-Str. 35",
+   "postal_code": "53175",
+   "city": "Bonn",
+   "club": {
+    "type": "Club",
+    "id": 311
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=ui7il111n_s",
+  "home_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Bonn Capitals",
+  "away_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Untouchables Paderborn",
+  "statistics_published": false
+ },
+ {
+  "id": 60348,
+  "match_id": "10500602",
+  "easyscore_id": "20313",
+  "time": "2026-08-30 14:00:00 +0200",
+  "state": "played",
+  "home_runs": 4,
+  "away_runs": 2,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60348/combined_scoresheets/Spiel-10500602",
+  "scoresheet_file_name": "Spiel-10500602.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-08-31T12:06:48.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 73,
+   "name": "Armin-Wolf-Baseball-Arena",
+   "contact_name": "",
+   "address_addon": "",
+   "street": "Donaustaufer Straße 258",
+   "postal_code": "93055",
+   "city": "Regensburg",
+   "club": {
+    "type": "Club",
+    "id": 14
+   }
+  },
+  "livestream_url": "https://youtube.com/live/JzQVgHnrH1A",
+  "home_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Guggenberger Legionäre",
+  "away_league_entry": {
+   "id": 47213,
+   "team": {
+    "id": 23584,
+    "name": "Hamburg Stealers",
+    "short_name": "HHS",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 503,
+      "name": "Stealers",
+      "acronym": "HHS",
+      "short_name": "Hamburg Stealers",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/503/thumb/stealers.jpg?1587225073"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Hamburg Stealers",
+  "statistics_published": false
+ },
+ {
+  "id": 60349,
+  "match_id": "10500701",
+  "easyscore_id": "20324",
+  "time": "2026-09-05 18:30:00 +0200",
+  "state": "played",
+  "home_runs": 4,
+  "away_runs": 3,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60349/combined_scoresheets/Spiel-10500701",
+  "scoresheet_file_name": "Spiel-10500701.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-09-06T15:34:53.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 87,
+   "name": "Astroturf im Ahorn-Ballpark",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Ahornallee 2",
+   "postal_code": "33106",
+   "city": "Paderborn",
+   "club": {
+    "type": "Club",
+    "id": 365
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=kMh1ALD_N40",
+  "home_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Untouchables Paderborn",
+  "away_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Bonn Capitals",
+  "statistics_published": false
+ },
+ {
+  "id": 60350,
+  "match_id": "10500702",
+  "easyscore_id": "20314",
+  "time": "2026-09-05 18:00:00 +0200",
+  "state": "canceled",
+  "home_runs": null,
+  "away_runs": null,
+  "human_state": "ausgefallen",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": null,
+  "scoresheet_file_name": null,
+  "scoresheet_content_type": null,
+  "scoresheet_updated_at": null,
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 128,
+   "name": "Baseballfeld Langenhorst",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Langenhorst 4",
+   "postal_code": "22453",
+   "city": "Hamburg",
+   "club": {
+    "type": "Club",
+    "id": 503
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=kVQid1inw10",
+  "home_league_entry": {
+   "id": 47213,
+   "team": {
+    "id": 23584,
+    "name": "Hamburg Stealers",
+    "short_name": "HHS",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 503,
+      "name": "Stealers",
+      "acronym": "HHS",
+      "short_name": "Hamburg Stealers",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/503/thumb/stealers.jpg?1587225073"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Hamburg Stealers",
+  "away_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Guggenberger Legionäre",
+  "statistics_published": false
+ },
+ {
+  "id": 60351,
+  "match_id": "10500801-1",
+  "easyscore_id": "20325",
+  "time": "2026-09-06 13:00:00 +0200",
+  "state": "played",
+  "home_runs": 3,
+  "away_runs": 10,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60351/combined_scoresheets/Spiel-10500801-1",
+  "scoresheet_file_name": "Spiel-10500801-1.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-09-06T21:15:37.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 87,
+   "name": "Astroturf im Ahorn-Ballpark",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Ahornallee 2",
+   "postal_code": "33106",
+   "city": "Paderborn",
+   "club": {
+    "type": "Club",
+    "id": 365
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=Eff2zJxlIyk",
+  "home_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Untouchables Paderborn",
+  "away_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Bonn Capitals",
+  "statistics_published": false
+ },
+ {
+  "id": 60353,
+  "match_id": "10500801-2",
+  "easyscore_id": "20326",
+  "time": "2026-09-06 17:00:00 +0200",
+  "state": "played",
+  "home_runs": 8,
+  "away_runs": 0,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60353/combined_scoresheets/Spiel-10500801-2",
+  "scoresheet_file_name": "Spiel-10500801-2.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-09-06T21:11:51.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 87,
+   "name": "Astroturf im Ahorn-Ballpark",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Ahornallee 2",
+   "postal_code": "33106",
+   "city": "Paderborn",
+   "club": {
+    "type": "Club",
+    "id": 365
+   }
+  },
+  "livestream_url": "",
+  "home_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Bonn Capitals",
+  "away_league_entry": {
+   "id": 47216,
+   "team": {
+    "id": 23590,
+    "name": "Untouchables Paderborn",
+    "short_name": "UNT",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 365,
+      "name": "Untouchables",
+      "acronym": "UNT",
+      "short_name": "Untouchables Paderborn",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/365/thumb/Ball_auf_wei%C3%9F-1.jpg?1587225040"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Untouchables Paderborn",
+  "statistics_published": false
+ },
+ {
+  "id": 60352,
+  "match_id": "10500802-1",
+  "easyscore_id": "20315",
+  "time": "2026-09-06 12:00:00 +0200",
+  "state": "played",
+  "home_runs": 3,
+  "away_runs": 5,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60352/combined_scoresheets/Spiel-10500802-1",
+  "scoresheet_file_name": "Spiel-10500802-1.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-09-08T20:35:16.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 128,
+   "name": "Baseballfeld Langenhorst",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Langenhorst 4",
+   "postal_code": "22453",
+   "city": "Hamburg",
+   "club": {
+    "type": "Club",
+    "id": 503
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=Jpuhcmcdtlc",
+  "home_league_entry": {
+   "id": 47213,
+   "team": {
+    "id": 23584,
+    "name": "Hamburg Stealers",
+    "short_name": "HHS",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 503,
+      "name": "Stealers",
+      "acronym": "HHS",
+      "short_name": "Hamburg Stealers",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/503/thumb/stealers.jpg?1587225073"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Hamburg Stealers",
+  "away_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Guggenberger Legionäre",
+  "statistics_published": false
+ },
+ {
+  "id": 60354,
+  "match_id": "10500802-2",
+  "easyscore_id": "20316",
+  "time": "2026-09-06 16:00:00 +0200",
+  "state": "played",
+  "home_runs": 4,
+  "away_runs": 7,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60354/combined_scoresheets/Spiel-10500802-2",
+  "scoresheet_file_name": "Spiel-10500802-2.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-09-08T20:35:32.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 128,
+   "name": "Baseballfeld Langenhorst",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Langenhorst 4",
+   "postal_code": "22453",
+   "city": "Hamburg",
+   "club": {
+    "type": "Club",
+    "id": 503
+   }
+  },
+  "livestream_url": "",
+  "home_league_entry": {
+   "id": 47213,
+   "team": {
+    "id": 23584,
+    "name": "Hamburg Stealers",
+    "short_name": "HHS",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 503,
+      "name": "Stealers",
+      "acronym": "HHS",
+      "short_name": "Hamburg Stealers",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/503/thumb/stealers.jpg?1587225073"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Hamburg Stealers",
+  "away_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Guggenberger Legionäre",
+  "statistics_published": false
+ },
+ {
+  "id": 60355,
+  "match_id": "10500901",
+  "easyscore_id": "20374",
+  "time": "2026-09-12 14:00:00 +0200",
+  "state": "played",
+  "home_runs": 4,
+  "away_runs": 1,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60355/combined_scoresheets/Spiel-10500901",
+  "scoresheet_file_name": "Spiel-10500901.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-09-12T18:03:31.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 98,
+   "name": "Stadion Rheinaue Dedecke-Field",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Martin-Luther-King-Str. 35",
+   "postal_code": "53175",
+   "city": "Bonn",
+   "club": {
+    "type": "Club",
+    "id": 311
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=bgD5gaS70LY",
+  "home_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Bonn Capitals",
+  "away_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Guggenberger Legionäre",
+  "statistics_published": false
+ },
+ {
+  "id": 60357,
+  "match_id": "10501101",
+  "easyscore_id": "20376",
+  "time": "2026-09-19 14:00:00 +0200",
+  "state": "played",
+  "home_runs": 4,
+  "away_runs": 2,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60357/combined_scoresheets/Spiel-10501101",
+  "scoresheet_file_name": "Spiel-10501101.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-09-19T18:47:52.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 73,
+   "name": "Armin-Wolf-Baseball-Arena",
+   "contact_name": "",
+   "address_addon": "",
+   "street": "Donaustaufer Straße 258",
+   "postal_code": "93055",
+   "city": "Regensburg",
+   "club": {
+    "type": "Club",
+    "id": 14
+   }
+  },
+  "livestream_url": "https://youtube.com/live/U_5tJmphyuo",
+  "home_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Bonn Capitals",
+  "away_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Guggenberger Legionäre",
+  "statistics_published": false
+ },
+ {
+  "id": 60358,
+  "match_id": "10501201",
+  "easyscore_id": "20377",
+  "time": "2026-09-20 14:00:00 +0200",
+  "state": "played",
+  "home_runs": 9,
+  "away_runs": 5,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60358/combined_scoresheets/Spiel-10501201",
+  "scoresheet_file_name": "Spiel-10501201.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-09-20T21:56:36.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 73,
+   "name": "Armin-Wolf-Baseball-Arena",
+   "contact_name": "",
+   "address_addon": "",
+   "street": "Donaustaufer Straße 258",
+   "postal_code": "93055",
+   "city": "Regensburg",
+   "club": {
+    "type": "Club",
+    "id": 14
+   }
+  },
+  "livestream_url": "https://youtube.com/live/POz4VHNSOO4",
+  "home_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Guggenberger Legionäre",
+  "away_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Bonn Capitals",
+  "statistics_published": false
+ },
+ {
+  "id": 60359,
+  "match_id": "10501301",
+  "easyscore_id": "20378",
+  "time": "2026-09-26 14:00:00 +0200",
+  "state": "played",
+  "home_runs": 3,
+  "away_runs": 7,
+  "human_state": "gespielt",
+  "league": {
+   "type": "League",
+   "id": 6129,
+   "name": "Deutsche Baseball Liga Play-offs",
+   "acronym": "1BLHPO",
+   "sport": "baseball_male",
+   "human_sport": "Baseball",
+   "human_sport_short": "BB",
+   "sort": 5
+  },
+  "scoresheet_url": "https://bsm.baseball-softball.de/matches/60359/combined_scoresheets/Spiel-10501301",
+  "scoresheet_file_name": "Spiel-10501301.pdf",
+  "scoresheet_content_type": "text/html",
+  "scoresheet_updated_at": "2026-09-26T17:17:57.000+02:00",
+  "extra_rating_league": null,
+  "extra_rating_league2": null,
+  "second_league": null,
+  "field": {
+   "type": "Field",
+   "id": 98,
+   "name": "Stadion Rheinaue Dedecke-Field",
+   "contact_name": null,
+   "address_addon": "",
+   "street": "Martin-Luther-King-Str. 35",
+   "postal_code": "53175",
+   "city": "Bonn",
+   "club": {
+    "type": "Club",
+    "id": 311
+   }
+  },
+  "livestream_url": "https://www.youtube.com/watch?v=LgpiXpRz7MQ",
+  "home_league_entry": {
+   "id": 47212,
+   "team": {
+    "id": 23583,
+    "name": "Guggenberger Legionäre",
+    "short_name": "REG",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 14,
+      "name": "Legionäre",
+      "acronym": "REG",
+      "short_name": "Guggenberger Legionäre",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+     }
+    ]
+   }
+  },
+  "home_team_name": "Guggenberger Legionäre",
+  "away_league_entry": {
+   "id": 47210,
+   "team": {
+    "id": 23580,
+    "name": "Bonn Capitals",
+    "short_name": "BON",
+    "clubs": [
+     {
+      "type": "Club",
+      "id": 311,
+      "name": "Capitals",
+      "acronym": "BON",
+      "short_name": "Bonn Capitals",
+      "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/311/thumb/BonnCapitals.png?1587225033"
+     }
+    ]
+   }
+  },
+  "away_team_name": "Bonn Capitals",
+  "statistics_published": false
+ }
+]

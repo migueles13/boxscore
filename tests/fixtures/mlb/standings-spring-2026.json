@@ -1,0 +1,8295 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "records": [
+  {
+   "standingsType": "springTraining",
+   "league": {
+    "id": 104,
+    "link": "/api/v1/league/104"
+   },
+   "sport": {
+    "id": 1,
+    "link": "/api/v1/sports/1"
+   },
+   "roundRobin": {
+    "status": "false"
+   },
+   "lastUpdated": "2026-11-30T21:02:25.506Z",
+   "teamRecords": [
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 119,
+      "name": "Los Angeles Dodgers",
+      "link": "/api/v1/teams/119",
+      "season": 2026,
+      "venue": {
+       "id": 22,
+       "name": "UNIQLO Field at Dodger Stadium",
+       "link": "/api/v1/venues/22"
+      },
+      "springVenue": {
+       "id": 3809,
+       "link": "/api/v1/venues/3809"
+      },
+      "teamCode": "lan",
+      "fileCode": "la",
+      "abbreviation": "LAD",
+      "teamName": "Dodgers",
+      "locationName": "Los Angeles",
+      "firstYearOfPlay": "1884",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 203,
+       "name": "National League West",
+       "link": "/api/v1/divisions/203"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Dodgers",
+      "franchiseName": "Los Angeles",
+      "clubName": "Dodgers",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L1",
+      "streakType": "losses",
+      "streakNumber": 1
+     },
+     "leagueRank": "1",
+     "springLeagueRank": "1",
+     "wildCardRank": "1",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "-",
+     "springLeagueGamesBack": "-",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 20,
+      "losses": 9,
+      "ties": 2,
+      "pct": ".690"
+     },
+     "lastUpdated": "2026-03-25T03:00:20Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 10,
+        "losses": 4,
+        "type": "home",
+        "pct": ".714"
+       },
+       {
+        "wins": 10,
+        "losses": 5,
+        "type": "away",
+        "pct": ".667"
+       },
+       {
+        "wins": 7,
+        "losses": 2,
+        "type": "left",
+        "pct": ".778"
+       },
+       {
+        "wins": 4,
+        "losses": 0,
+        "type": "leftHome",
+        "pct": "1.000"
+       },
+       {
+        "wins": 3,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".600"
+       },
+       {
+        "wins": 6,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".600"
+       },
+       {
+        "wins": 7,
+        "losses": 3,
+        "type": "rightAway",
+        "pct": ".700"
+       },
+       {
+        "wins": 13,
+        "losses": 7,
+        "type": "right",
+        "pct": ".650"
+       },
+       {
+        "wins": 6,
+        "losses": 2,
+        "type": "lastTen",
+        "pct": ".750"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 5,
+        "losses": 2,
+        "type": "oneRun",
+        "pct": ".714"
+       },
+       {
+        "wins": 14,
+        "losses": 7,
+        "type": "day",
+        "pct": ".667"
+       },
+       {
+        "wins": 6,
+        "losses": 2,
+        "type": "night",
+        "pct": ".750"
+       },
+       {
+        "wins": 20,
+        "losses": 9,
+        "type": "grass",
+        "pct": ".690"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 10,
+        "losses": 4,
+        "type": "home",
+        "pct": ".714"
+       },
+       {
+        "wins": 10,
+        "losses": 5,
+        "type": "away",
+        "pct": ".667"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 18,
+        "losses": 13,
+        "type": "xWinLoss",
+        "pct": ".581"
+       },
+       {
+        "wins": 18,
+        "losses": 13,
+        "type": "xWinLossSeason",
+        "pct": ".581"
+       }
+      ]
+     },
+     "runsAllowed": 173,
+     "runsScored": 210,
+     "divisionLeader": false,
+     "wildCardLeader": true,
+     "wins": 20,
+     "losses": 9,
+     "runDifferential": 37,
+     "winningPercentage": ".690"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 137,
+      "name": "San Francisco Giants",
+      "link": "/api/v1/teams/137",
+      "season": 2026,
+      "venue": {
+       "id": 2395,
+       "name": "Oracle Park",
+       "link": "/api/v1/venues/2395"
+      },
+      "springVenue": {
+       "id": 2532,
+       "link": "/api/v1/venues/2532"
+      },
+      "teamCode": "sfn",
+      "fileCode": "sf",
+      "abbreviation": "SF",
+      "teamName": "Giants",
+      "locationName": "San Francisco",
+      "firstYearOfPlay": "1883",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 203,
+       "name": "National League West",
+       "link": "/api/v1/divisions/203"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "San Francisco",
+      "franchiseName": "San Francisco",
+      "clubName": "Giants",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W1",
+      "streakType": "wins",
+      "streakNumber": 1
+     },
+     "leagueRank": "2",
+     "springLeagueRank": "2",
+     "wildCardRank": "2",
+     "gamesPlayed": 29,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "0.5",
+     "springLeagueGamesBack": "0.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 19,
+      "losses": 9,
+      "ties": 1,
+      "pct": ".679"
+     },
+     "lastUpdated": "2026-11-16T19:12:35Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 10,
+        "losses": 4,
+        "type": "home",
+        "pct": ".714"
+       },
+       {
+        "wins": 9,
+        "losses": 5,
+        "type": "away",
+        "pct": ".643"
+       },
+       {
+        "wins": 6,
+        "losses": 0,
+        "type": "left",
+        "pct": "1.000"
+       },
+       {
+        "wins": 3,
+        "losses": 0,
+        "type": "leftHome",
+        "pct": "1.000"
+       },
+       {
+        "wins": 3,
+        "losses": 0,
+        "type": "leftAway",
+        "pct": "1.000"
+       },
+       {
+        "wins": 7,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".636"
+       },
+       {
+        "wins": 6,
+        "losses": 5,
+        "type": "rightAway",
+        "pct": ".545"
+       },
+       {
+        "wins": 13,
+        "losses": 9,
+        "type": "right",
+        "pct": ".591"
+       },
+       {
+        "wins": 4,
+        "losses": 6,
+        "type": "lastTen",
+        "pct": ".400"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 2,
+        "losses": 4,
+        "type": "oneRun",
+        "pct": ".333"
+       },
+       {
+        "wins": 16,
+        "losses": 7,
+        "type": "day",
+        "pct": ".696"
+       },
+       {
+        "wins": 3,
+        "losses": 2,
+        "type": "night",
+        "pct": ".600"
+       },
+       {
+        "wins": 18,
+        "losses": 9,
+        "type": "grass",
+        "pct": ".667"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 10,
+        "losses": 4,
+        "type": "home",
+        "pct": ".714"
+       },
+       {
+        "wins": 9,
+        "losses": 5,
+        "type": "away",
+        "pct": ".643"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 19,
+        "losses": 10,
+        "type": "xWinLoss",
+        "pct": ".655"
+       },
+       {
+        "wins": 19,
+        "losses": 10,
+        "type": "xWinLossSeason",
+        "pct": ".655"
+       }
+      ]
+     },
+     "runsAllowed": 128,
+     "runsScored": 176,
+     "divisionLeader": false,
+     "wildCardLeader": true,
+     "wins": 19,
+     "losses": 9,
+     "runDifferential": 48,
+     "winningPercentage": ".679"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 140,
+      "name": "Texas Rangers",
+      "link": "/api/v1/teams/140",
+      "season": 2026,
+      "venue": {
+       "id": 5325,
+       "name": "Globe Life Field",
+       "link": "/api/v1/venues/5325"
+      },
+      "springVenue": {
+       "id": 2603,
+       "link": "/api/v1/venues/2603"
+      },
+      "teamCode": "tex",
+      "fileCode": "tex",
+      "abbreviation": "TEX",
+      "teamName": "Rangers",
+      "locationName": "Arlington",
+      "firstYearOfPlay": "1961",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Texas",
+      "franchiseName": "Texas",
+      "clubName": "Rangers",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W2",
+      "streakType": "wins",
+      "streakNumber": 2
+     },
+     "leagueRank": "3",
+     "springLeagueRank": "3",
+     "wildCardRank": "3",
+     "gamesPlayed": 30,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "2.5",
+     "springLeagueGamesBack": "2.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 18,
+      "losses": 12,
+      "ties": 0,
+      "pct": ".600"
+     },
+     "lastUpdated": "2026-03-24T22:15:50Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 11,
+        "losses": 5,
+        "type": "home",
+        "pct": ".688"
+       },
+       {
+        "wins": 7,
+        "losses": 7,
+        "type": "away",
+        "pct": ".500"
+       },
+       {
+        "wins": 6,
+        "losses": 3,
+        "type": "left",
+        "pct": ".667"
+       },
+       {
+        "wins": 2,
+        "losses": 2,
+        "type": "leftHome",
+        "pct": ".500"
+       },
+       {
+        "wins": 4,
+        "losses": 1,
+        "type": "leftAway",
+        "pct": ".800"
+       },
+       {
+        "wins": 9,
+        "losses": 3,
+        "type": "rightHome",
+        "pct": ".750"
+       },
+       {
+        "wins": 3,
+        "losses": 6,
+        "type": "rightAway",
+        "pct": ".333"
+       },
+       {
+        "wins": 12,
+        "losses": 9,
+        "type": "right",
+        "pct": ".571"
+       },
+       {
+        "wins": 6,
+        "losses": 4,
+        "type": "lastTen",
+        "pct": ".600"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 6,
+        "losses": 1,
+        "type": "oneRun",
+        "pct": ".857"
+       },
+       {
+        "wins": 13,
+        "losses": 11,
+        "type": "day",
+        "pct": ".542"
+       },
+       {
+        "wins": 5,
+        "losses": 1,
+        "type": "night",
+        "pct": ".833"
+       },
+       {
+        "wins": 16,
+        "losses": 12,
+        "type": "grass",
+        "pct": ".571"
+       },
+       {
+        "wins": 2,
+        "losses": 0,
+        "type": "turf",
+        "pct": "1.000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 11,
+        "losses": 5,
+        "type": "home",
+        "pct": ".688"
+       },
+       {
+        "wins": 7,
+        "losses": 7,
+        "type": "away",
+        "pct": ".500"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 19,
+        "losses": 11,
+        "type": "xWinLoss",
+        "pct": ".633"
+       },
+       {
+        "wins": 19,
+        "losses": 11,
+        "type": "xWinLossSeason",
+        "pct": ".633"
+       }
+      ]
+     },
+     "runsAllowed": 135,
+     "runsScored": 178,
+     "divisionLeader": false,
+     "wildCardLeader": true,
+     "wins": 18,
+     "losses": 12,
+     "runDifferential": 43,
+     "winningPercentage": ".600"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 114,
+      "name": "Cleveland Guardians",
+      "link": "/api/v1/teams/114",
+      "season": 2026,
+      "venue": {
+       "id": 5,
+       "name": "Progressive Field",
+       "link": "/api/v1/venues/5"
+      },
+      "springVenue": {
+       "id": 3834,
+       "link": "/api/v1/venues/3834"
+      },
+      "teamCode": "cle",
+      "fileCode": "cle",
+      "abbreviation": "CLE",
+      "teamName": "Guardians",
+      "locationName": "Cleveland",
+      "firstYearOfPlay": "1901",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 202,
+       "name": "American League Central",
+       "link": "/api/v1/divisions/202"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Cleveland",
+      "franchiseName": "Cleveland",
+      "clubName": "Guardians",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W3",
+      "streakType": "wins",
+      "streakNumber": 3
+     },
+     "leagueRank": "4",
+     "springLeagueRank": "4",
+     "wildCardRank": "4",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "4.5",
+     "springLeagueGamesBack": "4.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 16,
+      "losses": 14,
+      "ties": 1,
+      "pct": ".533"
+     },
+     "lastUpdated": "2026-10-20T18:21:50Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 7,
+        "losses": 8,
+        "type": "away",
+        "pct": ".467"
+       },
+       {
+        "wins": 6,
+        "losses": 2,
+        "type": "left",
+        "pct": ".750"
+       },
+       {
+        "wins": 5,
+        "losses": 0,
+        "type": "leftHome",
+        "pct": "1.000"
+       },
+       {
+        "wins": 1,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".333"
+       },
+       {
+        "wins": 4,
+        "losses": 6,
+        "type": "rightHome",
+        "pct": ".400"
+       },
+       {
+        "wins": 6,
+        "losses": 6,
+        "type": "rightAway",
+        "pct": ".500"
+       },
+       {
+        "wins": 10,
+        "losses": 12,
+        "type": "right",
+        "pct": ".455"
+       },
+       {
+        "wins": 6,
+        "losses": 4,
+        "type": "lastTen",
+        "pct": ".600"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 2,
+        "losses": 3,
+        "type": "oneRun",
+        "pct": ".400"
+       },
+       {
+        "wins": 11,
+        "losses": 12,
+        "type": "day",
+        "pct": ".478"
+       },
+       {
+        "wins": 5,
+        "losses": 2,
+        "type": "night",
+        "pct": ".714"
+       },
+       {
+        "wins": 14,
+        "losses": 13,
+        "type": "grass",
+        "pct": ".519"
+       },
+       {
+        "wins": 2,
+        "losses": 0,
+        "type": "turf",
+        "pct": "1.000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 7,
+        "losses": 8,
+        "type": "away",
+        "pct": ".467"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 17,
+        "losses": 14,
+        "type": "xWinLoss",
+        "pct": ".548"
+       },
+       {
+        "wins": 17,
+        "losses": 14,
+        "type": "xWinLossSeason",
+        "pct": ".548"
+       }
+      ]
+     },
+     "runsAllowed": 168,
+     "runsScored": 186,
+     "divisionLeader": false,
+     "wins": 16,
+     "losses": 14,
+     "runDifferential": 18,
+     "winningPercentage": ".533"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 108,
+      "name": "Los Angeles Angels",
+      "link": "/api/v1/teams/108",
+      "season": 2026,
+      "venue": {
+       "id": 1,
+       "name": "Angel Stadium",
+       "link": "/api/v1/venues/1"
+      },
+      "springVenue": {
+       "id": 2500,
+       "link": "/api/v1/venues/2500"
+      },
+      "teamCode": "ana",
+      "fileCode": "ana",
+      "abbreviation": "LAA",
+      "teamName": "Angels",
+      "locationName": "Anaheim",
+      "firstYearOfPlay": "1961",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "LA Angels",
+      "franchiseName": "Los Angeles",
+      "clubName": "Angels",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W1",
+      "streakType": "wins",
+      "streakNumber": 1
+     },
+     "leagueRank": "5",
+     "springLeagueRank": "5",
+     "wildCardRank": "5",
+     "gamesPlayed": 33,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "4.5",
+     "springLeagueGamesBack": "4.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 17,
+      "losses": 15,
+      "ties": 1,
+      "pct": ".531"
+     },
+     "lastUpdated": "2026-11-16T19:14:35Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 7,
+        "losses": 8,
+        "type": "home",
+        "pct": ".467"
+       },
+       {
+        "wins": 10,
+        "losses": 7,
+        "type": "away",
+        "pct": ".588"
+       },
+       {
+        "wins": 9,
+        "losses": 3,
+        "type": "left",
+        "pct": ".750"
+       },
+       {
+        "wins": 3,
+        "losses": 1,
+        "type": "leftHome",
+        "pct": ".750"
+       },
+       {
+        "wins": 6,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".750"
+       },
+       {
+        "wins": 4,
+        "losses": 7,
+        "type": "rightHome",
+        "pct": ".364"
+       },
+       {
+        "wins": 4,
+        "losses": 5,
+        "type": "rightAway",
+        "pct": ".444"
+       },
+       {
+        "wins": 8,
+        "losses": 12,
+        "type": "right",
+        "pct": ".400"
+       },
+       {
+        "wins": 6,
+        "losses": 3,
+        "type": "lastTen",
+        "pct": ".667"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 9,
+        "losses": 1,
+        "type": "oneRun",
+        "pct": ".900"
+       },
+       {
+        "wins": 15,
+        "losses": 13,
+        "type": "day",
+        "pct": ".536"
+       },
+       {
+        "wins": 2,
+        "losses": 2,
+        "type": "night",
+        "pct": ".500"
+       },
+       {
+        "wins": 17,
+        "losses": 14,
+        "type": "grass",
+        "pct": ".548"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 7,
+        "losses": 8,
+        "type": "home",
+        "pct": ".467"
+       },
+       {
+        "wins": 10,
+        "losses": 7,
+        "type": "away",
+        "pct": ".588"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 13,
+        "losses": 20,
+        "type": "xWinLoss",
+        "pct": ".394"
+       },
+       {
+        "wins": 13,
+        "losses": 20,
+        "type": "xWinLossSeason",
+        "pct": ".394"
+       }
+      ]
+     },
+     "runsAllowed": 186,
+     "runsScored": 151,
+     "divisionLeader": false,
+     "wins": 17,
+     "losses": 15,
+     "runDifferential": -35,
+     "winningPercentage": ".531"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 115,
+      "name": "Colorado Rockies",
+      "link": "/api/v1/teams/115",
+      "season": 2026,
+      "venue": {
+       "id": 19,
+       "name": "Coors Field",
+       "link": "/api/v1/venues/19"
+      },
+      "springVenue": {
+       "id": 4249,
+       "link": "/api/v1/venues/4249"
+      },
+      "teamCode": "col",
+      "fileCode": "col",
+      "abbreviation": "COL",
+      "teamName": "Rockies",
+      "locationName": "Denver",
+      "firstYearOfPlay": "1992",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 203,
+       "name": "National League West",
+       "link": "/api/v1/divisions/203"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Colorado",
+      "franchiseName": "Colorado",
+      "clubName": "Rockies",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L1",
+      "streakType": "losses",
+      "streakNumber": 1
+     },
+     "leagueRank": "6",
+     "springLeagueRank": "6",
+     "wildCardRank": "6",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "5.5",
+     "springLeagueGamesBack": "5.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 15,
+      "losses": 15,
+      "ties": 1,
+      "pct": ".500"
+     },
+     "lastUpdated": "2026-11-16T19:10:35Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 6,
+        "losses": 9,
+        "type": "home",
+        "pct": ".400"
+       },
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "away",
+        "pct": ".600"
+       },
+       {
+        "wins": 2,
+        "losses": 5,
+        "type": "left",
+        "pct": ".286"
+       },
+       {
+        "wins": 1,
+        "losses": 3,
+        "type": "leftHome",
+        "pct": ".250"
+       },
+       {
+        "wins": 1,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".333"
+       },
+       {
+        "wins": 5,
+        "losses": 6,
+        "type": "rightHome",
+        "pct": ".455"
+       },
+       {
+        "wins": 8,
+        "losses": 4,
+        "type": "rightAway",
+        "pct": ".667"
+       },
+       {
+        "wins": 13,
+        "losses": 10,
+        "type": "right",
+        "pct": ".565"
+       },
+       {
+        "wins": 4,
+        "losses": 6,
+        "type": "lastTen",
+        "pct": ".400"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 5,
+        "losses": 3,
+        "type": "oneRun",
+        "pct": ".625"
+       },
+       {
+        "wins": 12,
+        "losses": 14,
+        "type": "day",
+        "pct": ".462"
+       },
+       {
+        "wins": 3,
+        "losses": 1,
+        "type": "night",
+        "pct": ".750"
+       },
+       {
+        "wins": 14,
+        "losses": 15,
+        "type": "grass",
+        "pct": ".483"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 6,
+        "losses": 9,
+        "type": "home",
+        "pct": ".400"
+       },
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "away",
+        "pct": ".600"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 15,
+        "losses": 16,
+        "type": "xWinLoss",
+        "pct": ".484"
+       },
+       {
+        "wins": 15,
+        "losses": 16,
+        "type": "xWinLossSeason",
+        "pct": ".484"
+       }
+      ]
+     },
+     "runsAllowed": 209,
+     "runsScored": 202,
+     "divisionLeader": false,
+     "wins": 15,
+     "losses": 15,
+     "runDifferential": -7,
+     "winningPercentage": ".500"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 109,
+      "name": "Arizona Diamondbacks",
+      "link": "/api/v1/teams/109",
+      "season": 2026,
+      "venue": {
+       "id": 15,
+       "name": "Chase Field",
+       "link": "/api/v1/venues/15"
+      },
+      "springVenue": {
+       "id": 4249,
+       "link": "/api/v1/venues/4249"
+      },
+      "teamCode": "ari",
+      "fileCode": "ari",
+      "abbreviation": "AZ",
+      "teamName": "D-backs",
+      "locationName": "Phoenix",
+      "firstYearOfPlay": "1996",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 203,
+       "name": "National League West",
+       "link": "/api/v1/divisions/203"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Arizona",
+      "franchiseName": "Arizona",
+      "clubName": "Diamondbacks",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L2",
+      "streakType": "losses",
+      "streakNumber": 2
+     },
+     "leagueRank": "7",
+     "springLeagueRank": "7",
+     "wildCardRank": "7",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "5.5",
+     "springLeagueGamesBack": "5.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 15,
+      "losses": 15,
+      "ties": 1,
+      "pct": ".500"
+     },
+     "lastUpdated": "2026-11-16T19:13:05Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 7,
+        "losses": 9,
+        "type": "home",
+        "pct": ".438"
+       },
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "away",
+        "pct": ".571"
+       },
+       {
+        "wins": 4,
+        "losses": 3,
+        "type": "left",
+        "pct": ".571"
+       },
+       {
+        "wins": 2,
+        "losses": 3,
+        "type": "leftHome",
+        "pct": ".400"
+       },
+       {
+        "wins": 2,
+        "losses": 0,
+        "type": "leftAway",
+        "pct": "1.000"
+       },
+       {
+        "wins": 5,
+        "losses": 6,
+        "type": "rightHome",
+        "pct": ".455"
+       },
+       {
+        "wins": 6,
+        "losses": 6,
+        "type": "rightAway",
+        "pct": ".500"
+       },
+       {
+        "wins": 11,
+        "losses": 12,
+        "type": "right",
+        "pct": ".478"
+       },
+       {
+        "wins": 6,
+        "losses": 3,
+        "type": "lastTen",
+        "pct": ".667"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 4,
+        "losses": 1,
+        "type": "oneRun",
+        "pct": ".800"
+       },
+       {
+        "wins": 11,
+        "losses": 13,
+        "type": "day",
+        "pct": ".458"
+       },
+       {
+        "wins": 4,
+        "losses": 2,
+        "type": "night",
+        "pct": ".667"
+       },
+       {
+        "wins": 15,
+        "losses": 12,
+        "type": "grass",
+        "pct": ".556"
+       },
+       {
+        "wins": 0,
+        "losses": 2,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 7,
+        "losses": 9,
+        "type": "home",
+        "pct": ".438"
+       },
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "away",
+        "pct": ".571"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 13,
+        "losses": 18,
+        "type": "xWinLoss",
+        "pct": ".419"
+       },
+       {
+        "wins": 13,
+        "losses": 18,
+        "type": "xWinLossSeason",
+        "pct": ".419"
+       }
+      ]
+     },
+     "runsAllowed": 201,
+     "runsScored": 172,
+     "divisionLeader": false,
+     "wins": 15,
+     "losses": 15,
+     "runDifferential": -29,
+     "winningPercentage": ".500"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 135,
+      "name": "San Diego Padres",
+      "link": "/api/v1/teams/135",
+      "season": 2026,
+      "venue": {
+       "id": 2680,
+       "name": "Petco Park",
+       "link": "/api/v1/venues/2680"
+      },
+      "springVenue": {
+       "id": 2530,
+       "link": "/api/v1/venues/2530"
+      },
+      "teamCode": "sdn",
+      "fileCode": "sd",
+      "abbreviation": "SD",
+      "teamName": "Padres",
+      "locationName": "San Diego",
+      "firstYearOfPlay": "1968",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 203,
+       "name": "National League West",
+       "link": "/api/v1/divisions/203"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "San Diego",
+      "franchiseName": "San Diego",
+      "clubName": "Padres",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W1",
+      "streakType": "wins",
+      "streakNumber": 1
+     },
+     "leagueRank": "8",
+     "springLeagueRank": "8",
+     "wildCardRank": "8",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "5.5",
+     "springLeagueGamesBack": "5.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 15,
+      "losses": 15,
+      "ties": 1,
+      "pct": ".500"
+     },
+     "lastUpdated": "2026-11-30T21:02:25Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 6,
+        "losses": 9,
+        "type": "away",
+        "pct": ".400"
+       },
+       {
+        "wins": 4,
+        "losses": 4,
+        "type": "left",
+        "pct": ".500"
+       },
+       {
+        "wins": 2,
+        "losses": 2,
+        "type": "leftHome",
+        "pct": ".500"
+       },
+       {
+        "wins": 2,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".500"
+       },
+       {
+        "wins": 7,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".636"
+       },
+       {
+        "wins": 4,
+        "losses": 7,
+        "type": "rightAway",
+        "pct": ".364"
+       },
+       {
+        "wins": 11,
+        "losses": 11,
+        "type": "right",
+        "pct": ".500"
+       },
+       {
+        "wins": 5,
+        "losses": 4,
+        "type": "lastTen",
+        "pct": ".556"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "oneRun",
+        "pct": ".200"
+       },
+       {
+        "wins": 13,
+        "losses": 11,
+        "type": "day",
+        "pct": ".542"
+       },
+       {
+        "wins": 2,
+        "losses": 4,
+        "type": "night",
+        "pct": ".333"
+       },
+       {
+        "wins": 15,
+        "losses": 14,
+        "type": "grass",
+        "pct": ".517"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 6,
+        "losses": 9,
+        "type": "away",
+        "pct": ".400"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 16,
+        "losses": 15,
+        "type": "xWinLoss",
+        "pct": ".516"
+       },
+       {
+        "wins": 16,
+        "losses": 15,
+        "type": "xWinLossSeason",
+        "pct": ".516"
+       }
+      ]
+     },
+     "runsAllowed": 181,
+     "runsScored": 187,
+     "divisionLeader": false,
+     "wins": 15,
+     "losses": 15,
+     "runDifferential": 6,
+     "winningPercentage": ".500"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 145,
+      "name": "Chicago White Sox",
+      "link": "/api/v1/teams/145",
+      "season": 2026,
+      "venue": {
+       "id": 4,
+       "name": "Rate Field",
+       "link": "/api/v1/venues/4"
+      },
+      "springVenue": {
+       "id": 3809,
+       "link": "/api/v1/venues/3809"
+      },
+      "teamCode": "cha",
+      "fileCode": "cws",
+      "abbreviation": "CWS",
+      "teamName": "White Sox",
+      "locationName": "Chicago",
+      "firstYearOfPlay": "1901",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 202,
+       "name": "American League Central",
+       "link": "/api/v1/divisions/202"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Chi White Sox",
+      "franchiseName": "Chicago",
+      "clubName": "White Sox",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L5",
+      "streakType": "losses",
+      "streakNumber": 5
+     },
+     "leagueRank": "9",
+     "springLeagueRank": "9",
+     "wildCardRank": "9",
+     "gamesPlayed": 32,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "6.0",
+     "springLeagueGamesBack": "6.0",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 15,
+      "losses": 16,
+      "ties": 1,
+      "pct": ".484"
+     },
+     "lastUpdated": "2026-11-16T19:10:35Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 6,
+        "losses": 10,
+        "type": "away",
+        "pct": ".375"
+       },
+       {
+        "wins": 6,
+        "losses": 5,
+        "type": "left",
+        "pct": ".545"
+       },
+       {
+        "wins": 5,
+        "losses": 1,
+        "type": "leftHome",
+        "pct": ".833"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "leftAway",
+        "pct": ".200"
+       },
+       {
+        "wins": 4,
+        "losses": 5,
+        "type": "rightHome",
+        "pct": ".444"
+       },
+       {
+        "wins": 5,
+        "losses": 6,
+        "type": "rightAway",
+        "pct": ".455"
+       },
+       {
+        "wins": 9,
+        "losses": 11,
+        "type": "right",
+        "pct": ".450"
+       },
+       {
+        "wins": 3,
+        "losses": 7,
+        "type": "lastTen",
+        "pct": ".300"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 1,
+        "losses": 8,
+        "type": "oneRun",
+        "pct": ".111"
+       },
+       {
+        "wins": 14,
+        "losses": 11,
+        "type": "day",
+        "pct": ".560"
+       },
+       {
+        "wins": 1,
+        "losses": 5,
+        "type": "night",
+        "pct": ".167"
+       },
+       {
+        "wins": 13,
+        "losses": 16,
+        "type": "grass",
+        "pct": ".448"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 6,
+        "losses": 10,
+        "type": "away",
+        "pct": ".375"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 17,
+        "losses": 15,
+        "type": "xWinLoss",
+        "pct": ".531"
+       },
+       {
+        "wins": 17,
+        "losses": 15,
+        "type": "xWinLossSeason",
+        "pct": ".531"
+       }
+      ]
+     },
+     "runsAllowed": 159,
+     "runsScored": 172,
+     "divisionLeader": false,
+     "wins": 15,
+     "losses": 16,
+     "runDifferential": 13,
+     "winningPercentage": ".484"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 133,
+      "name": "Athletics",
+      "link": "/api/v1/teams/133",
+      "season": 2026,
+      "venue": {
+       "id": 2529,
+       "name": "Sutter Health Park",
+       "link": "/api/v1/venues/2529"
+      },
+      "springVenue": {
+       "id": 2507,
+       "link": "/api/v1/venues/2507"
+      },
+      "teamCode": "ath",
+      "fileCode": "ath",
+      "abbreviation": "ATH",
+      "teamName": "Athletics",
+      "locationName": "Sacramento",
+      "firstYearOfPlay": "1901",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Athletics",
+      "franchiseName": "Athletics",
+      "clubName": "Athletics",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W1",
+      "streakType": "wins",
+      "streakNumber": 1
+     },
+     "leagueRank": "10",
+     "springLeagueRank": "10",
+     "wildCardRank": "10",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "6.5",
+     "springLeagueGamesBack": "6.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 14,
+      "losses": 16,
+      "ties": 1,
+      "pct": ".467"
+     },
+     "lastUpdated": "2026-11-16T19:14:35Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 9,
+        "losses": 8,
+        "type": "home",
+        "pct": ".529"
+       },
+       {
+        "wins": 5,
+        "losses": 8,
+        "type": "away",
+        "pct": ".385"
+       },
+       {
+        "wins": 4,
+        "losses": 6,
+        "type": "left",
+        "pct": ".400"
+       },
+       {
+        "wins": 3,
+        "losses": 2,
+        "type": "leftHome",
+        "pct": ".600"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "leftAway",
+        "pct": ".200"
+       },
+       {
+        "wins": 6,
+        "losses": 6,
+        "type": "rightHome",
+        "pct": ".500"
+       },
+       {
+        "wins": 4,
+        "losses": 4,
+        "type": "rightAway",
+        "pct": ".500"
+       },
+       {
+        "wins": 10,
+        "losses": 10,
+        "type": "right",
+        "pct": ".500"
+       },
+       {
+        "wins": 5,
+        "losses": 4,
+        "type": "lastTen",
+        "pct": ".556"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "oneRun",
+        "pct": ".200"
+       },
+       {
+        "wins": 13,
+        "losses": 15,
+        "type": "day",
+        "pct": ".464"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "night",
+        "pct": ".500"
+       },
+       {
+        "wins": 14,
+        "losses": 15,
+        "type": "grass",
+        "pct": ".483"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 9,
+        "losses": 8,
+        "type": "home",
+        "pct": ".529"
+       },
+       {
+        "wins": 5,
+        "losses": 8,
+        "type": "away",
+        "pct": ".385"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 16,
+        "losses": 15,
+        "type": "xWinLoss",
+        "pct": ".516"
+       },
+       {
+        "wins": 16,
+        "losses": 15,
+        "type": "xWinLossSeason",
+        "pct": ".516"
+       }
+      ]
+     },
+     "runsAllowed": 188,
+     "runsScored": 198,
+     "divisionLeader": false,
+     "wins": 14,
+     "losses": 16,
+     "runDifferential": 10,
+     "winningPercentage": ".467"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 158,
+      "name": "Milwaukee Brewers",
+      "link": "/api/v1/teams/158",
+      "season": 2026,
+      "venue": {
+       "id": 32,
+       "name": "American Family Field",
+       "link": "/api/v1/venues/32"
+      },
+      "springVenue": {
+       "id": 2518,
+       "link": "/api/v1/venues/2518"
+      },
+      "teamCode": "mil",
+      "fileCode": "mil",
+      "abbreviation": "MIL",
+      "teamName": "Brewers",
+      "locationName": "Milwaukee",
+      "firstYearOfPlay": "1968",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 205,
+       "name": "National League Central",
+       "link": "/api/v1/divisions/205"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Milwaukee",
+      "franchiseName": "Milwaukee",
+      "clubName": "Brewers",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W2",
+      "streakType": "wins",
+      "streakNumber": 2
+     },
+     "leagueRank": "11",
+     "springLeagueRank": "11",
+     "wildCardRank": "11",
+     "gamesPlayed": 30,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "6.5",
+     "springLeagueGamesBack": "6.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 14,
+      "losses": 16,
+      "ties": 0,
+      "pct": ".467"
+     },
+     "lastUpdated": "2026-03-24T23:37:40Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 9,
+        "losses": 7,
+        "type": "home",
+        "pct": ".563"
+       },
+       {
+        "wins": 5,
+        "losses": 9,
+        "type": "away",
+        "pct": ".357"
+       },
+       {
+        "wins": 2,
+        "losses": 7,
+        "type": "left",
+        "pct": ".222"
+       },
+       {
+        "wins": 2,
+        "losses": 3,
+        "type": "leftHome",
+        "pct": ".400"
+       },
+       {
+        "wins": 0,
+        "losses": 4,
+        "type": "leftAway",
+        "pct": ".000"
+       },
+       {
+        "wins": 7,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".636"
+       },
+       {
+        "wins": 5,
+        "losses": 5,
+        "type": "rightAway",
+        "pct": ".500"
+       },
+       {
+        "wins": 12,
+        "losses": 9,
+        "type": "right",
+        "pct": ".571"
+       },
+       {
+        "wins": 5,
+        "losses": 5,
+        "type": "lastTen",
+        "pct": ".500"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "oneRun",
+        "pct": ".200"
+       },
+       {
+        "wins": 12,
+        "losses": 14,
+        "type": "day",
+        "pct": ".462"
+       },
+       {
+        "wins": 2,
+        "losses": 2,
+        "type": "night",
+        "pct": ".500"
+       },
+       {
+        "wins": 14,
+        "losses": 16,
+        "type": "grass",
+        "pct": ".467"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 9,
+        "losses": 7,
+        "type": "home",
+        "pct": ".563"
+       },
+       {
+        "wins": 5,
+        "losses": 9,
+        "type": "away",
+        "pct": ".357"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 17,
+        "losses": 13,
+        "type": "xWinLoss",
+        "pct": ".567"
+       },
+       {
+        "wins": 17,
+        "losses": 13,
+        "type": "xWinLossSeason",
+        "pct": ".567"
+       }
+      ]
+     },
+     "runsAllowed": 155,
+     "runsScored": 173,
+     "divisionLeader": false,
+     "wins": 14,
+     "losses": 16,
+     "runDifferential": 18,
+     "winningPercentage": ".467"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 113,
+      "name": "Cincinnati Reds",
+      "link": "/api/v1/teams/113",
+      "season": 2026,
+      "venue": {
+       "id": 2602,
+       "name": "Great American Ball Park",
+       "link": "/api/v1/venues/2602"
+      },
+      "springVenue": {
+       "id": 3834,
+       "link": "/api/v1/venues/3834"
+      },
+      "teamCode": "cin",
+      "fileCode": "cin",
+      "abbreviation": "CIN",
+      "teamName": "Reds",
+      "locationName": "Cincinnati",
+      "firstYearOfPlay": "1882",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 205,
+       "name": "National League Central",
+       "link": "/api/v1/divisions/205"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Cincinnati",
+      "franchiseName": "Cincinnati",
+      "clubName": "Reds",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L3",
+      "streakType": "losses",
+      "streakNumber": 3
+     },
+     "leagueRank": "12",
+     "springLeagueRank": "12",
+     "wildCardRank": "12",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "7.0",
+     "springLeagueGamesBack": "7.0",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 14,
+      "losses": 17,
+      "ties": 0,
+      "pct": ".452"
+     },
+     "lastUpdated": "2026-10-06T18:20:02Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 9,
+        "losses": 5,
+        "type": "home",
+        "pct": ".643"
+       },
+       {
+        "wins": 5,
+        "losses": 12,
+        "type": "away",
+        "pct": ".294"
+       },
+       {
+        "wins": 5,
+        "losses": 7,
+        "type": "left",
+        "pct": ".417"
+       },
+       {
+        "wins": 4,
+        "losses": 3,
+        "type": "leftHome",
+        "pct": ".571"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "leftAway",
+        "pct": ".200"
+       },
+       {
+        "wins": 5,
+        "losses": 2,
+        "type": "rightHome",
+        "pct": ".714"
+       },
+       {
+        "wins": 4,
+        "losses": 8,
+        "type": "rightAway",
+        "pct": ".333"
+       },
+       {
+        "wins": 9,
+        "losses": 10,
+        "type": "right",
+        "pct": ".474"
+       },
+       {
+        "wins": 2,
+        "losses": 8,
+        "type": "lastTen",
+        "pct": ".200"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 6,
+        "losses": 1,
+        "type": "oneRun",
+        "pct": ".857"
+       },
+       {
+        "wins": 11,
+        "losses": 14,
+        "type": "day",
+        "pct": ".440"
+       },
+       {
+        "wins": 3,
+        "losses": 3,
+        "type": "night",
+        "pct": ".500"
+       },
+       {
+        "wins": 13,
+        "losses": 17,
+        "type": "grass",
+        "pct": ".433"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 9,
+        "losses": 5,
+        "type": "home",
+        "pct": ".643"
+       },
+       {
+        "wins": 5,
+        "losses": 12,
+        "type": "away",
+        "pct": ".294"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 14,
+        "losses": 17,
+        "type": "xWinLoss",
+        "pct": ".452"
+       },
+       {
+        "wins": 14,
+        "losses": 17,
+        "type": "xWinLossSeason",
+        "pct": ".452"
+       }
+      ]
+     },
+     "runsAllowed": 209,
+     "runsScored": 182,
+     "divisionLeader": false,
+     "wins": 14,
+     "losses": 17,
+     "runDifferential": -27,
+     "winningPercentage": ".452"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 112,
+      "name": "Chicago Cubs",
+      "link": "/api/v1/teams/112",
+      "season": 2026,
+      "venue": {
+       "id": 17,
+       "name": "Wrigley Field",
+       "link": "/api/v1/venues/17"
+      },
+      "springVenue": {
+       "id": 4629,
+       "link": "/api/v1/venues/4629"
+      },
+      "teamCode": "chn",
+      "fileCode": "chc",
+      "abbreviation": "CHC",
+      "teamName": "Cubs",
+      "locationName": "Chicago",
+      "firstYearOfPlay": "1874",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 205,
+       "name": "National League Central",
+       "link": "/api/v1/divisions/205"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Chi Cubs",
+      "franchiseName": "Chicago",
+      "clubName": "Cubs",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L1",
+      "streakType": "losses",
+      "streakNumber": 1
+     },
+     "leagueRank": "13",
+     "springLeagueRank": "13",
+     "wildCardRank": "13",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "7.0",
+     "springLeagueGamesBack": "7.0",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 14,
+      "losses": 17,
+      "ties": 0,
+      "pct": ".452"
+     },
+     "lastUpdated": "2026-11-30T21:02:25Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 9,
+        "losses": 8,
+        "type": "home",
+        "pct": ".529"
+       },
+       {
+        "wins": 5,
+        "losses": 9,
+        "type": "away",
+        "pct": ".357"
+       },
+       {
+        "wins": 3,
+        "losses": 5,
+        "type": "left",
+        "pct": ".375"
+       },
+       {
+        "wins": 2,
+        "losses": 3,
+        "type": "leftHome",
+        "pct": ".400"
+       },
+       {
+        "wins": 1,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".333"
+       },
+       {
+        "wins": 7,
+        "losses": 5,
+        "type": "rightHome",
+        "pct": ".583"
+       },
+       {
+        "wins": 4,
+        "losses": 7,
+        "type": "rightAway",
+        "pct": ".364"
+       },
+       {
+        "wins": 11,
+        "losses": 12,
+        "type": "right",
+        "pct": ".478"
+       },
+       {
+        "wins": 5,
+        "losses": 5,
+        "type": "lastTen",
+        "pct": ".500"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 4,
+        "losses": 3,
+        "type": "oneRun",
+        "pct": ".571"
+       },
+       {
+        "wins": 11,
+        "losses": 14,
+        "type": "day",
+        "pct": ".440"
+       },
+       {
+        "wins": 3,
+        "losses": 3,
+        "type": "night",
+        "pct": ".500"
+       },
+       {
+        "wins": 5,
+        "losses": 9,
+        "type": "grass",
+        "pct": ".357"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 9,
+        "losses": 8,
+        "type": "home",
+        "pct": ".529"
+       },
+       {
+        "wins": 5,
+        "losses": 9,
+        "type": "away",
+        "pct": ".357"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 14,
+        "losses": 17,
+        "type": "xWinLoss",
+        "pct": ".452"
+       },
+       {
+        "wins": 14,
+        "losses": 17,
+        "type": "xWinLossSeason",
+        "pct": ".452"
+       }
+      ]
+     },
+     "runsAllowed": 183,
+     "runsScored": 168,
+     "divisionLeader": false,
+     "wins": 14,
+     "losses": 17,
+     "runDifferential": -15,
+     "winningPercentage": ".452"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 136,
+      "name": "Seattle Mariners",
+      "link": "/api/v1/teams/136",
+      "season": 2026,
+      "venue": {
+       "id": 680,
+       "name": "T-Mobile Park",
+       "link": "/api/v1/venues/680"
+      },
+      "springVenue": {
+       "id": 2530,
+       "link": "/api/v1/venues/2530"
+      },
+      "teamCode": "sea",
+      "fileCode": "sea",
+      "abbreviation": "SEA",
+      "teamName": "Mariners",
+      "locationName": "Seattle",
+      "firstYearOfPlay": "1977",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Seattle",
+      "franchiseName": "Seattle",
+      "clubName": "Mariners",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L1",
+      "streakType": "losses",
+      "streakNumber": 1
+     },
+     "leagueRank": "14",
+     "springLeagueRank": "14",
+     "wildCardRank": "14",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "9.5",
+     "springLeagueGamesBack": "9.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 11,
+      "losses": 19,
+      "ties": 1,
+      "pct": ".367"
+     },
+     "lastUpdated": "2026-03-23T21:49:02Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 5,
+        "losses": 11,
+        "type": "home",
+        "pct": ".313"
+       },
+       {
+        "wins": 6,
+        "losses": 8,
+        "type": "away",
+        "pct": ".429"
+       },
+       {
+        "wins": 5,
+        "losses": 6,
+        "type": "left",
+        "pct": ".455"
+       },
+       {
+        "wins": 4,
+        "losses": 2,
+        "type": "leftHome",
+        "pct": ".667"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "leftAway",
+        "pct": ".200"
+       },
+       {
+        "wins": 1,
+        "losses": 9,
+        "type": "rightHome",
+        "pct": ".100"
+       },
+       {
+        "wins": 5,
+        "losses": 4,
+        "type": "rightAway",
+        "pct": ".556"
+       },
+       {
+        "wins": 6,
+        "losses": 13,
+        "type": "right",
+        "pct": ".316"
+       },
+       {
+        "wins": 6,
+        "losses": 4,
+        "type": "lastTen",
+        "pct": ".600"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 2,
+        "losses": 2,
+        "type": "oneRun",
+        "pct": ".500"
+       },
+       {
+        "wins": 8,
+        "losses": 15,
+        "type": "day",
+        "pct": ".348"
+       },
+       {
+        "wins": 3,
+        "losses": 4,
+        "type": "night",
+        "pct": ".429"
+       },
+       {
+        "wins": 11,
+        "losses": 19,
+        "type": "grass",
+        "pct": ".367"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 5,
+        "losses": 11,
+        "type": "home",
+        "pct": ".313"
+       },
+       {
+        "wins": 6,
+        "losses": 8,
+        "type": "away",
+        "pct": ".429"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 12,
+        "losses": 19,
+        "type": "xWinLoss",
+        "pct": ".387"
+       },
+       {
+        "wins": 12,
+        "losses": 19,
+        "type": "xWinLossSeason",
+        "pct": ".387"
+       }
+      ]
+     },
+     "runsAllowed": 217,
+     "runsScored": 171,
+     "divisionLeader": false,
+     "wins": 11,
+     "losses": 19,
+     "runDifferential": -46,
+     "winningPercentage": ".367"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 114,
+       "name": "Cactus League",
+       "link": "/api/v1/league/114",
+       "abbreviation": "CL"
+      },
+      "allStarStatus": "N",
+      "id": 118,
+      "name": "Kansas City Royals",
+      "link": "/api/v1/teams/118",
+      "season": 2026,
+      "venue": {
+       "id": 7,
+       "name": "Kauffman Stadium",
+       "link": "/api/v1/venues/7"
+      },
+      "springVenue": {
+       "id": 2603,
+       "link": "/api/v1/venues/2603"
+      },
+      "teamCode": "kca",
+      "fileCode": "kc",
+      "abbreviation": "KC",
+      "teamName": "Royals",
+      "locationName": "Kansas City",
+      "firstYearOfPlay": "1968",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 202,
+       "name": "American League Central",
+       "link": "/api/v1/divisions/202"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Kansas City",
+      "franchiseName": "Kansas City",
+      "clubName": "Royals",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L2",
+      "streakType": "losses",
+      "streakNumber": 2
+     },
+     "leagueRank": "15",
+     "springLeagueRank": "15",
+     "wildCardRank": "15",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "11.5",
+     "springLeagueGamesBack": "11.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 9,
+      "losses": 21,
+      "ties": 1,
+      "pct": ".300"
+     },
+     "lastUpdated": "2026-11-16T19:13:20Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 5,
+        "losses": 8,
+        "type": "home",
+        "pct": ".385"
+       },
+       {
+        "wins": 4,
+        "losses": 13,
+        "type": "away",
+        "pct": ".235"
+       },
+       {
+        "wins": 5,
+        "losses": 8,
+        "type": "left",
+        "pct": ".385"
+       },
+       {
+        "wins": 4,
+        "losses": 3,
+        "type": "leftHome",
+        "pct": ".571"
+       },
+       {
+        "wins": 1,
+        "losses": 5,
+        "type": "leftAway",
+        "pct": ".167"
+       },
+       {
+        "wins": 1,
+        "losses": 5,
+        "type": "rightHome",
+        "pct": ".167"
+       },
+       {
+        "wins": 3,
+        "losses": 8,
+        "type": "rightAway",
+        "pct": ".273"
+       },
+       {
+        "wins": 4,
+        "losses": 13,
+        "type": "right",
+        "pct": ".235"
+       },
+       {
+        "wins": 2,
+        "losses": 8,
+        "type": "lastTen",
+        "pct": ".200"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 2,
+        "losses": 9,
+        "type": "oneRun",
+        "pct": ".182"
+       },
+       {
+        "wins": 8,
+        "losses": 12,
+        "type": "day",
+        "pct": ".400"
+       },
+       {
+        "wins": 1,
+        "losses": 9,
+        "type": "night",
+        "pct": ".100"
+       },
+       {
+        "wins": 9,
+        "losses": 18,
+        "type": "grass",
+        "pct": ".333"
+       },
+       {
+        "wins": 0,
+        "losses": 2,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 5,
+        "losses": 8,
+        "type": "home",
+        "pct": ".385"
+       },
+       {
+        "wins": 4,
+        "losses": 13,
+        "type": "away",
+        "pct": ".235"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 13,
+        "losses": 18,
+        "type": "xWinLoss",
+        "pct": ".419"
+       },
+       {
+        "wins": 13,
+        "losses": 18,
+        "type": "xWinLossSeason",
+        "pct": ".419"
+       }
+      ]
+     },
+     "runsAllowed": 189,
+     "runsScored": 157,
+     "divisionLeader": false,
+     "wins": 9,
+     "losses": 21,
+     "runDifferential": -32,
+     "winningPercentage": ".300"
+    }
+   ]
+  },
+  {
+   "standingsType": "springTraining",
+   "league": {
+    "id": 104,
+    "link": "/api/v1/league/104"
+   },
+   "sport": {
+    "id": 1,
+    "link": "/api/v1/sports/1"
+   },
+   "roundRobin": {
+    "status": "false"
+   },
+   "lastUpdated": "2026-11-19T22:27:40.836Z",
+   "teamRecords": [
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 144,
+      "name": "Atlanta Braves",
+      "link": "/api/v1/teams/144",
+      "season": 2026,
+      "venue": {
+       "id": 4705,
+       "name": "Truist Park",
+       "link": "/api/v1/venues/4705"
+      },
+      "springVenue": {
+       "id": 5380,
+       "link": "/api/v1/venues/5380"
+      },
+      "teamCode": "atl",
+      "fileCode": "atl",
+      "abbreviation": "ATL",
+      "teamName": "Braves",
+      "locationName": "Atlanta",
+      "firstYearOfPlay": "1871",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 204,
+       "name": "National League East",
+       "link": "/api/v1/divisions/204"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Atlanta",
+      "franchiseName": "Atlanta",
+      "clubName": "Braves",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W2",
+      "streakType": "wins",
+      "streakNumber": 2
+     },
+     "leagueRank": "1",
+     "springLeagueRank": "1",
+     "wildCardRank": "1",
+     "gamesPlayed": 30,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "-",
+     "springLeagueGamesBack": "-",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 21,
+      "losses": 7,
+      "ties": 2,
+      "pct": ".750"
+     },
+     "lastUpdated": "2026-11-16T19:11:20Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 13,
+        "losses": 1,
+        "type": "home",
+        "pct": ".929"
+       },
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "away",
+        "pct": ".571"
+       },
+       {
+        "wins": 7,
+        "losses": 0,
+        "type": "left",
+        "pct": "1.000"
+       },
+       {
+        "wins": 4,
+        "losses": 0,
+        "type": "leftHome",
+        "pct": "1.000"
+       },
+       {
+        "wins": 3,
+        "losses": 0,
+        "type": "leftAway",
+        "pct": "1.000"
+       },
+       {
+        "wins": 9,
+        "losses": 1,
+        "type": "rightHome",
+        "pct": ".900"
+       },
+       {
+        "wins": 5,
+        "losses": 6,
+        "type": "rightAway",
+        "pct": ".455"
+       },
+       {
+        "wins": 14,
+        "losses": 7,
+        "type": "right",
+        "pct": ".667"
+       },
+       {
+        "wins": 8,
+        "losses": 2,
+        "type": "lastTen",
+        "pct": ".800"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 5,
+        "losses": 2,
+        "type": "oneRun",
+        "pct": ".714"
+       },
+       {
+        "wins": 18,
+        "losses": 6,
+        "type": "day",
+        "pct": ".750"
+       },
+       {
+        "wins": 3,
+        "losses": 1,
+        "type": "night",
+        "pct": ".750"
+       },
+       {
+        "wins": 21,
+        "losses": 7,
+        "type": "grass",
+        "pct": ".750"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 13,
+        "losses": 1,
+        "type": "home",
+        "pct": ".929"
+       },
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "away",
+        "pct": ".571"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 20,
+        "losses": 10,
+        "type": "xWinLoss",
+        "pct": ".667"
+       },
+       {
+        "wins": 20,
+        "losses": 10,
+        "type": "xWinLossSeason",
+        "pct": ".667"
+       }
+      ]
+     },
+     "runsAllowed": 113,
+     "runsScored": 163,
+     "divisionLeader": false,
+     "wildCardLeader": true,
+     "wins": 21,
+     "losses": 7,
+     "runDifferential": 50,
+     "winningPercentage": ".750"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 138,
+      "name": "St. Louis Cardinals",
+      "link": "/api/v1/teams/138",
+      "season": 2026,
+      "venue": {
+       "id": 2889,
+       "name": "Busch Stadium",
+       "link": "/api/v1/venues/2889"
+      },
+      "springVenue": {
+       "id": 2520,
+       "link": "/api/v1/venues/2520"
+      },
+      "teamCode": "sln",
+      "fileCode": "stl",
+      "abbreviation": "STL",
+      "teamName": "Cardinals",
+      "locationName": "St. Louis",
+      "firstYearOfPlay": "1892",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 205,
+       "name": "National League Central",
+       "link": "/api/v1/divisions/205"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "St. Louis",
+      "franchiseName": "St. Louis",
+      "clubName": "Cardinals",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W5",
+      "streakType": "wins",
+      "streakNumber": 5
+     },
+     "leagueRank": "2",
+     "springLeagueRank": "2",
+     "wildCardRank": "2",
+     "gamesPlayed": 28,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "3.0",
+     "springLeagueGamesBack": "3.0",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 17,
+      "losses": 9,
+      "ties": 2,
+      "pct": ".654"
+     },
+     "lastUpdated": "2026-11-16T19:10:05Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 10,
+        "losses": 4,
+        "type": "home",
+        "pct": ".714"
+       },
+       {
+        "wins": 7,
+        "losses": 5,
+        "type": "away",
+        "pct": ".583"
+       },
+       {
+        "wins": 1,
+        "losses": 3,
+        "type": "left",
+        "pct": ".250"
+       },
+       {
+        "wins": 1,
+        "losses": 2,
+        "type": "leftHome",
+        "pct": ".333"
+       },
+       {
+        "wins": 0,
+        "losses": 1,
+        "type": "leftAway",
+        "pct": ".000"
+       },
+       {
+        "wins": 9,
+        "losses": 2,
+        "type": "rightHome",
+        "pct": ".818"
+       },
+       {
+        "wins": 7,
+        "losses": 4,
+        "type": "rightAway",
+        "pct": ".636"
+       },
+       {
+        "wins": 16,
+        "losses": 6,
+        "type": "right",
+        "pct": ".727"
+       },
+       {
+        "wins": 8,
+        "losses": 1,
+        "type": "lastTen",
+        "pct": ".889"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 7,
+        "losses": 2,
+        "type": "oneRun",
+        "pct": ".778"
+       },
+       {
+        "wins": 16,
+        "losses": 8,
+        "type": "day",
+        "pct": ".667"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "night",
+        "pct": ".500"
+       },
+       {
+        "wins": 17,
+        "losses": 9,
+        "type": "grass",
+        "pct": ".654"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 10,
+        "losses": 4,
+        "type": "home",
+        "pct": ".714"
+       },
+       {
+        "wins": 7,
+        "losses": 5,
+        "type": "away",
+        "pct": ".583"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 15,
+        "losses": 13,
+        "type": "xWinLoss",
+        "pct": ".536"
+       },
+       {
+        "wins": 15,
+        "losses": 13,
+        "type": "xWinLossSeason",
+        "pct": ".536"
+       }
+      ]
+     },
+     "runsAllowed": 106,
+     "runsScored": 119,
+     "divisionLeader": false,
+     "wildCardLeader": true,
+     "wins": 17,
+     "losses": 9,
+     "runDifferential": 13,
+     "winningPercentage": ".654"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 147,
+      "name": "New York Yankees",
+      "link": "/api/v1/teams/147",
+      "season": 2026,
+      "venue": {
+       "id": 3313,
+       "name": "Yankee Stadium",
+       "link": "/api/v1/venues/3313"
+      },
+      "springVenue": {
+       "id": 2523,
+       "link": "/api/v1/venues/2523"
+      },
+      "teamCode": "nya",
+      "fileCode": "nyy",
+      "abbreviation": "NYY",
+      "teamName": "Yankees",
+      "locationName": "Bronx",
+      "firstYearOfPlay": "1903",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 201,
+       "name": "American League East",
+       "link": "/api/v1/divisions/201"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "NY Yankees",
+      "franchiseName": "New York",
+      "clubName": "Yankees",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W1",
+      "streakType": "wins",
+      "streakNumber": 1
+     },
+     "leagueRank": "3",
+     "springLeagueRank": "3",
+     "wildCardRank": "3",
+     "gamesPlayed": 31,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "3.5",
+     "springLeagueGamesBack": "3.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 19,
+      "losses": 12,
+      "ties": 0,
+      "pct": ".613"
+     },
+     "lastUpdated": "2026-11-19T20:49:10Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 10,
+        "losses": 5,
+        "type": "home",
+        "pct": ".667"
+       },
+       {
+        "wins": 9,
+        "losses": 7,
+        "type": "away",
+        "pct": ".563"
+       },
+       {
+        "wins": 5,
+        "losses": 4,
+        "type": "left",
+        "pct": ".556"
+       },
+       {
+        "wins": 3,
+        "losses": 1,
+        "type": "leftHome",
+        "pct": ".750"
+       },
+       {
+        "wins": 2,
+        "losses": 3,
+        "type": "leftAway",
+        "pct": ".400"
+       },
+       {
+        "wins": 7,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".636"
+       },
+       {
+        "wins": 7,
+        "losses": 4,
+        "type": "rightAway",
+        "pct": ".636"
+       },
+       {
+        "wins": 14,
+        "losses": 8,
+        "type": "right",
+        "pct": ".636"
+       },
+       {
+        "wins": 6,
+        "losses": 4,
+        "type": "lastTen",
+        "pct": ".600"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 5,
+        "losses": 1,
+        "type": "oneRun",
+        "pct": ".833"
+       },
+       {
+        "wins": 15,
+        "losses": 10,
+        "type": "day",
+        "pct": ".600"
+       },
+       {
+        "wins": 4,
+        "losses": 2,
+        "type": "night",
+        "pct": ".667"
+       },
+       {
+        "wins": 18,
+        "losses": 11,
+        "type": "grass",
+        "pct": ".621"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 10,
+        "losses": 5,
+        "type": "home",
+        "pct": ".667"
+       },
+       {
+        "wins": 9,
+        "losses": 7,
+        "type": "away",
+        "pct": ".563"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 17,
+        "losses": 14,
+        "type": "xWinLoss",
+        "pct": ".548"
+       },
+       {
+        "wins": 18,
+        "losses": 14,
+        "type": "xWinLossSeason",
+        "pct": ".563"
+       }
+      ]
+     },
+     "runsAllowed": 137,
+     "runsScored": 153,
+     "divisionLeader": false,
+     "wildCardLeader": true,
+     "wins": 19,
+     "losses": 12,
+     "runDifferential": 16,
+     "winningPercentage": ".613"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 134,
+      "name": "Pittsburgh Pirates",
+      "link": "/api/v1/teams/134",
+      "season": 2026,
+      "venue": {
+       "id": 31,
+       "name": "PNC Park",
+       "link": "/api/v1/venues/31"
+      },
+      "springVenue": {
+       "id": 2526,
+       "link": "/api/v1/venues/2526"
+      },
+      "teamCode": "pit",
+      "fileCode": "pit",
+      "abbreviation": "PIT",
+      "teamName": "Pirates",
+      "locationName": "Pittsburgh",
+      "firstYearOfPlay": "1882",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 205,
+       "name": "National League Central",
+       "link": "/api/v1/divisions/205"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Pittsburgh",
+      "franchiseName": "Pittsburgh",
+      "clubName": "Pirates",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L2",
+      "streakType": "losses",
+      "streakNumber": 2
+     },
+     "leagueRank": "4",
+     "springLeagueRank": "4",
+     "wildCardRank": "4",
+     "gamesPlayed": 30,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "5.0",
+     "springLeagueGamesBack": "5.0",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 17,
+      "losses": 13,
+      "ties": 0,
+      "pct": ".567"
+     },
+     "lastUpdated": "2026-11-19T21:16:55Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 8,
+        "losses": 7,
+        "type": "away",
+        "pct": ".533"
+       },
+       {
+        "wins": 4,
+        "losses": 4,
+        "type": "left",
+        "pct": ".500"
+       },
+       {
+        "wins": 2,
+        "losses": 1,
+        "type": "leftHome",
+        "pct": ".667"
+       },
+       {
+        "wins": 2,
+        "losses": 3,
+        "type": "leftAway",
+        "pct": ".400"
+       },
+       {
+        "wins": 7,
+        "losses": 5,
+        "type": "rightHome",
+        "pct": ".583"
+       },
+       {
+        "wins": 6,
+        "losses": 4,
+        "type": "rightAway",
+        "pct": ".600"
+       },
+       {
+        "wins": 13,
+        "losses": 9,
+        "type": "right",
+        "pct": ".591"
+       },
+       {
+        "wins": 3,
+        "losses": 7,
+        "type": "lastTen",
+        "pct": ".300"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "oneRun",
+        "pct": ".500"
+       },
+       {
+        "wins": 13,
+        "losses": 11,
+        "type": "day",
+        "pct": ".542"
+       },
+       {
+        "wins": 4,
+        "losses": 2,
+        "type": "night",
+        "pct": ".667"
+       },
+       {
+        "wins": 17,
+        "losses": 13,
+        "type": "grass",
+        "pct": ".567"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 8,
+        "losses": 7,
+        "type": "away",
+        "pct": ".533"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 15,
+        "losses": 15,
+        "type": "xWinLoss",
+        "pct": ".500"
+       },
+       {
+        "wins": 15,
+        "losses": 15,
+        "type": "xWinLossSeason",
+        "pct": ".500"
+       }
+      ]
+     },
+     "runsAllowed": 142,
+     "runsScored": 143,
+     "divisionLeader": false,
+     "wins": 17,
+     "losses": 13,
+     "runDifferential": 1,
+     "winningPercentage": ".567"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 120,
+      "name": "Washington Nationals",
+      "link": "/api/v1/teams/120",
+      "season": 2026,
+      "venue": {
+       "id": 3309,
+       "name": "Nationals Park",
+       "link": "/api/v1/venues/3309"
+      },
+      "springVenue": {
+       "id": 5000,
+       "link": "/api/v1/venues/5000"
+      },
+      "teamCode": "was",
+      "fileCode": "was",
+      "abbreviation": "WSH",
+      "teamName": "Nationals",
+      "locationName": "Washington",
+      "firstYearOfPlay": "1968",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 204,
+       "name": "National League East",
+       "link": "/api/v1/divisions/204"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Washington",
+      "franchiseName": "Washington",
+      "clubName": "Nationals",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L2",
+      "streakType": "losses",
+      "streakNumber": 2
+     },
+     "leagueRank": "5",
+     "springLeagueRank": "5",
+     "wildCardRank": "5",
+     "gamesPlayed": 28,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "5.5",
+     "springLeagueGamesBack": "5.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 14,
+      "losses": 11,
+      "ties": 3,
+      "pct": ".560"
+     },
+     "lastUpdated": "2026-11-16T19:12:15Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 8,
+        "losses": 4,
+        "type": "home",
+        "pct": ".667"
+       },
+       {
+        "wins": 6,
+        "losses": 7,
+        "type": "away",
+        "pct": ".462"
+       },
+       {
+        "wins": 3,
+        "losses": 3,
+        "type": "left",
+        "pct": ".500"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "leftHome",
+        "pct": ".500"
+       },
+       {
+        "wins": 2,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".500"
+       },
+       {
+        "wins": 7,
+        "losses": 3,
+        "type": "rightHome",
+        "pct": ".700"
+       },
+       {
+        "wins": 4,
+        "losses": 5,
+        "type": "rightAway",
+        "pct": ".444"
+       },
+       {
+        "wins": 11,
+        "losses": 8,
+        "type": "right",
+        "pct": ".579"
+       },
+       {
+        "wins": 3,
+        "losses": 7,
+        "type": "lastTen",
+        "pct": ".300"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 4,
+        "losses": 1,
+        "type": "oneRun",
+        "pct": ".800"
+       },
+       {
+        "wins": 10,
+        "losses": 8,
+        "type": "day",
+        "pct": ".556"
+       },
+       {
+        "wins": 4,
+        "losses": 3,
+        "type": "night",
+        "pct": ".571"
+       },
+       {
+        "wins": 14,
+        "losses": 11,
+        "type": "grass",
+        "pct": ".560"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 8,
+        "losses": 4,
+        "type": "home",
+        "pct": ".667"
+       },
+       {
+        "wins": 6,
+        "losses": 7,
+        "type": "away",
+        "pct": ".462"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 14,
+        "losses": 14,
+        "type": "xWinLoss",
+        "pct": ".500"
+       },
+       {
+        "wins": 14,
+        "losses": 15,
+        "type": "xWinLossSeason",
+        "pct": ".483"
+       }
+      ]
+     },
+     "runsAllowed": 106,
+     "runsScored": 102,
+     "divisionLeader": false,
+     "wins": 14,
+     "losses": 11,
+     "runDifferential": -4,
+     "winningPercentage": ".560"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 110,
+      "name": "Baltimore Orioles",
+      "link": "/api/v1/teams/110",
+      "season": 2026,
+      "venue": {
+       "id": 2,
+       "name": "Oriole Park at Camden Yards",
+       "link": "/api/v1/venues/2"
+      },
+      "springVenue": {
+       "id": 2508,
+       "link": "/api/v1/venues/2508"
+      },
+      "teamCode": "bal",
+      "fileCode": "bal",
+      "abbreviation": "BAL",
+      "teamName": "Orioles",
+      "locationName": "Baltimore",
+      "firstYearOfPlay": "1901",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 201,
+       "name": "American League East",
+       "link": "/api/v1/divisions/201"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Baltimore",
+      "franchiseName": "Baltimore",
+      "clubName": "Orioles",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W3",
+      "streakType": "wins",
+      "streakNumber": 3
+     },
+     "leagueRank": "6",
+     "springLeagueRank": "6",
+     "wildCardRank": "6",
+     "gamesPlayed": 29,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "7.0",
+     "springLeagueGamesBack": "7.0",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 13,
+      "losses": 13,
+      "ties": 3,
+      "pct": ".500"
+     },
+     "lastUpdated": "2026-11-19T21:16:55Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "home",
+        "pct": ".571"
+       },
+       {
+        "wins": 5,
+        "losses": 7,
+        "type": "away",
+        "pct": ".417"
+       },
+       {
+        "wins": 4,
+        "losses": 3,
+        "type": "left",
+        "pct": ".571"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "leftHome",
+        "pct": ".500"
+       },
+       {
+        "wins": 3,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".600"
+       },
+       {
+        "wins": 7,
+        "losses": 5,
+        "type": "rightHome",
+        "pct": ".583"
+       },
+       {
+        "wins": 2,
+        "losses": 5,
+        "type": "rightAway",
+        "pct": ".286"
+       },
+       {
+        "wins": 9,
+        "losses": 10,
+        "type": "right",
+        "pct": ".474"
+       },
+       {
+        "wins": 5,
+        "losses": 4,
+        "type": "lastTen",
+        "pct": ".556"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 6,
+        "losses": 3,
+        "type": "oneRun",
+        "pct": ".667"
+       },
+       {
+        "wins": 12,
+        "losses": 12,
+        "type": "day",
+        "pct": ".500"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "night",
+        "pct": ".500"
+       },
+       {
+        "wins": 13,
+        "losses": 13,
+        "type": "grass",
+        "pct": ".500"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "home",
+        "pct": ".571"
+       },
+       {
+        "wins": 5,
+        "losses": 7,
+        "type": "away",
+        "pct": ".417"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 14,
+        "losses": 15,
+        "type": "xWinLoss",
+        "pct": ".483"
+       },
+       {
+        "wins": 15,
+        "losses": 16,
+        "type": "xWinLossSeason",
+        "pct": ".484"
+       }
+      ]
+     },
+     "runsAllowed": 134,
+     "runsScored": 125,
+     "divisionLeader": false,
+     "wins": 13,
+     "losses": 13,
+     "runDifferential": -9,
+     "winningPercentage": ".500"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 121,
+      "name": "New York Mets",
+      "link": "/api/v1/teams/121",
+      "season": 2026,
+      "venue": {
+       "id": 3289,
+       "name": "Citi Field",
+       "link": "/api/v1/venues/3289"
+      },
+      "springVenue": {
+       "id": 2856,
+       "link": "/api/v1/venues/2856"
+      },
+      "teamCode": "nyn",
+      "fileCode": "nym",
+      "abbreviation": "NYM",
+      "teamName": "Mets",
+      "locationName": "Flushing",
+      "firstYearOfPlay": "1962",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 204,
+       "name": "National League East",
+       "link": "/api/v1/divisions/204"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "NY Mets",
+      "franchiseName": "New York",
+      "clubName": "Mets",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L4",
+      "streakType": "losses",
+      "streakNumber": 4
+     },
+     "leagueRank": "7",
+     "springLeagueRank": "7",
+     "wildCardRank": "7",
+     "gamesPlayed": 27,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "7.5",
+     "springLeagueGamesBack": "7.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 12,
+      "losses": 13,
+      "ties": 2,
+      "pct": ".480"
+     },
+     "lastUpdated": "2026-11-16T19:09:55Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 5,
+        "losses": 7,
+        "type": "home",
+        "pct": ".417"
+       },
+       {
+        "wins": 7,
+        "losses": 6,
+        "type": "away",
+        "pct": ".538"
+       },
+       {
+        "wins": 3,
+        "losses": 3,
+        "type": "left",
+        "pct": ".500"
+       },
+       {
+        "wins": 2,
+        "losses": 3,
+        "type": "leftHome",
+        "pct": ".400"
+       },
+       {
+        "wins": 1,
+        "losses": 0,
+        "type": "leftAway",
+        "pct": "1.000"
+       },
+       {
+        "wins": 3,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".429"
+       },
+       {
+        "wins": 6,
+        "losses": 6,
+        "type": "rightAway",
+        "pct": ".500"
+       },
+       {
+        "wins": 9,
+        "losses": 10,
+        "type": "right",
+        "pct": ".474"
+       },
+       {
+        "wins": 2,
+        "losses": 7,
+        "type": "lastTen",
+        "pct": ".222"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 3,
+        "losses": 5,
+        "type": "oneRun",
+        "pct": ".375"
+       },
+       {
+        "wins": 9,
+        "losses": 9,
+        "type": "day",
+        "pct": ".500"
+       },
+       {
+        "wins": 3,
+        "losses": 4,
+        "type": "night",
+        "pct": ".429"
+       },
+       {
+        "wins": 12,
+        "losses": 13,
+        "type": "grass",
+        "pct": ".480"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 5,
+        "losses": 7,
+        "type": "home",
+        "pct": ".417"
+       },
+       {
+        "wins": 7,
+        "losses": 6,
+        "type": "away",
+        "pct": ".538"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 16,
+        "losses": 11,
+        "type": "xWinLoss",
+        "pct": ".593"
+       },
+       {
+        "wins": 16,
+        "losses": 11,
+        "type": "xWinLossSeason",
+        "pct": ".593"
+       }
+      ]
+     },
+     "runsAllowed": 99,
+     "runsScored": 122,
+     "divisionLeader": false,
+     "wins": 12,
+     "losses": 13,
+     "runDifferential": 23,
+     "winningPercentage": ".480"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 141,
+      "name": "Toronto Blue Jays",
+      "link": "/api/v1/teams/141",
+      "season": 2026,
+      "venue": {
+       "id": 14,
+       "name": "Rogers Centre",
+       "link": "/api/v1/venues/14"
+      },
+      "springVenue": {
+       "id": 2536,
+       "link": "/api/v1/venues/2536"
+      },
+      "teamCode": "tor",
+      "fileCode": "tor",
+      "abbreviation": "TOR",
+      "teamName": "Blue Jays",
+      "locationName": "Toronto",
+      "firstYearOfPlay": "1977",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 201,
+       "name": "American League East",
+       "link": "/api/v1/divisions/201"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Toronto",
+      "franchiseName": "Toronto",
+      "clubName": "Blue Jays",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W1",
+      "streakType": "wins",
+      "streakNumber": 1
+     },
+     "leagueRank": "8",
+     "springLeagueRank": "8",
+     "wildCardRank": "8",
+     "gamesPlayed": 28,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "8.0",
+     "springLeagueGamesBack": "8.0",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 12,
+      "losses": 14,
+      "ties": 2,
+      "pct": ".462"
+     },
+     "lastUpdated": "2026-11-19T22:27:40Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "home",
+        "pct": ".571"
+       },
+       {
+        "wins": 4,
+        "losses": 8,
+        "type": "away",
+        "pct": ".333"
+       },
+       {
+        "wins": 3,
+        "losses": 5,
+        "type": "left",
+        "pct": ".375"
+       },
+       {
+        "wins": 3,
+        "losses": 2,
+        "type": "leftHome",
+        "pct": ".600"
+       },
+       {
+        "wins": 0,
+        "losses": 3,
+        "type": "leftAway",
+        "pct": ".000"
+       },
+       {
+        "wins": 5,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".556"
+       },
+       {
+        "wins": 4,
+        "losses": 5,
+        "type": "rightAway",
+        "pct": ".444"
+       },
+       {
+        "wins": 9,
+        "losses": 9,
+        "type": "right",
+        "pct": ".500"
+       },
+       {
+        "wins": 5,
+        "losses": 5,
+        "type": "lastTen",
+        "pct": ".500"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 4,
+        "losses": 7,
+        "type": "oneRun",
+        "pct": ".364"
+       },
+       {
+        "wins": 12,
+        "losses": 13,
+        "type": "day",
+        "pct": ".480"
+       },
+       {
+        "wins": 0,
+        "losses": 1,
+        "type": "night",
+        "pct": ".000"
+       },
+       {
+        "wins": 12,
+        "losses": 14,
+        "type": "grass",
+        "pct": ".462"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "home",
+        "pct": ".571"
+       },
+       {
+        "wins": 4,
+        "losses": 8,
+        "type": "away",
+        "pct": ".333"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 15,
+        "losses": 13,
+        "type": "xWinLoss",
+        "pct": ".536"
+       },
+       {
+        "wins": 15,
+        "losses": 13,
+        "type": "xWinLossSeason",
+        "pct": ".536"
+       }
+      ]
+     },
+     "runsAllowed": 121,
+     "runsScored": 136,
+     "divisionLeader": false,
+     "wins": 12,
+     "losses": 14,
+     "runDifferential": 15,
+     "winningPercentage": ".462"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 146,
+      "name": "Miami Marlins",
+      "link": "/api/v1/teams/146",
+      "season": 2026,
+      "venue": {
+       "id": 4169,
+       "name": "loanDepot park",
+       "link": "/api/v1/venues/4169"
+      },
+      "springVenue": {
+       "id": 2520,
+       "link": "/api/v1/venues/2520"
+      },
+      "teamCode": "mia",
+      "fileCode": "mia",
+      "abbreviation": "MIA",
+      "teamName": "Marlins",
+      "locationName": "Miami",
+      "firstYearOfPlay": "1991",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 204,
+       "name": "National League East",
+       "link": "/api/v1/divisions/204"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Miami",
+      "franchiseName": "Miami",
+      "clubName": "Marlins",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W1",
+      "streakType": "wins",
+      "streakNumber": 1
+     },
+     "leagueRank": "9",
+     "springLeagueRank": "9",
+     "wildCardRank": "9",
+     "gamesPlayed": 27,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "8.0",
+     "springLeagueGamesBack": "8.0",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 11,
+      "losses": 13,
+      "ties": 3,
+      "pct": ".458"
+     },
+     "lastUpdated": "2026-11-16T19:09:55Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 5,
+        "losses": 6,
+        "type": "home",
+        "pct": ".455"
+       },
+       {
+        "wins": 6,
+        "losses": 7,
+        "type": "away",
+        "pct": ".462"
+       },
+       {
+        "wins": 5,
+        "losses": 4,
+        "type": "left",
+        "pct": ".556"
+       },
+       {
+        "wins": 3,
+        "losses": 2,
+        "type": "leftHome",
+        "pct": ".600"
+       },
+       {
+        "wins": 2,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".500"
+       },
+       {
+        "wins": 2,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".333"
+       },
+       {
+        "wins": 4,
+        "losses": 5,
+        "type": "rightAway",
+        "pct": ".444"
+       },
+       {
+        "wins": 6,
+        "losses": 9,
+        "type": "right",
+        "pct": ".400"
+       },
+       {
+        "wins": 5,
+        "losses": 3,
+        "type": "lastTen",
+        "pct": ".625"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 5,
+        "losses": 5,
+        "type": "oneRun",
+        "pct": ".500"
+       },
+       {
+        "wins": 7,
+        "losses": 12,
+        "type": "day",
+        "pct": ".368"
+       },
+       {
+        "wins": 4,
+        "losses": 1,
+        "type": "night",
+        "pct": ".800"
+       },
+       {
+        "wins": 11,
+        "losses": 13,
+        "type": "grass",
+        "pct": ".458"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 5,
+        "losses": 6,
+        "type": "home",
+        "pct": ".455"
+       },
+       {
+        "wins": 6,
+        "losses": 7,
+        "type": "away",
+        "pct": ".462"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 11,
+        "losses": 16,
+        "type": "xWinLoss",
+        "pct": ".407"
+       },
+       {
+        "wins": 11,
+        "losses": 17,
+        "type": "xWinLossSeason",
+        "pct": ".393"
+       }
+      ]
+     },
+     "runsAllowed": 119,
+     "runsScored": 93,
+     "divisionLeader": false,
+     "wins": 11,
+     "losses": 13,
+     "runDifferential": -26,
+     "winningPercentage": ".458"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 111,
+      "name": "Boston Red Sox",
+      "link": "/api/v1/teams/111",
+      "season": 2026,
+      "venue": {
+       "id": 3,
+       "name": "Fenway Park",
+       "link": "/api/v1/venues/3"
+      },
+      "springVenue": {
+       "id": 4309,
+       "link": "/api/v1/venues/4309"
+      },
+      "teamCode": "bos",
+      "fileCode": "bos",
+      "abbreviation": "BOS",
+      "teamName": "Red Sox",
+      "locationName": "Boston",
+      "firstYearOfPlay": "1901",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 201,
+       "name": "American League East",
+       "link": "/api/v1/divisions/201"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Boston",
+      "franchiseName": "Boston",
+      "clubName": "Red Sox",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L2",
+      "streakType": "losses",
+      "streakNumber": 2
+     },
+     "leagueRank": "10",
+     "springLeagueRank": "10",
+     "wildCardRank": "10",
+     "gamesPlayed": 29,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "8.5",
+     "springLeagueGamesBack": "8.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 13,
+      "losses": 16,
+      "ties": 0,
+      "pct": ".448"
+     },
+     "lastUpdated": "2026-08-25T21:14:15Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 4,
+        "losses": 10,
+        "type": "away",
+        "pct": ".286"
+       },
+       {
+        "wins": 2,
+        "losses": 4,
+        "type": "left",
+        "pct": ".333"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "leftHome",
+        "pct": ".500"
+       },
+       {
+        "wins": 1,
+        "losses": 3,
+        "type": "leftAway",
+        "pct": ".250"
+       },
+       {
+        "wins": 8,
+        "losses": 5,
+        "type": "rightHome",
+        "pct": ".615"
+       },
+       {
+        "wins": 3,
+        "losses": 7,
+        "type": "rightAway",
+        "pct": ".300"
+       },
+       {
+        "wins": 11,
+        "losses": 12,
+        "type": "right",
+        "pct": ".478"
+       },
+       {
+        "wins": 4,
+        "losses": 6,
+        "type": "lastTen",
+        "pct": ".400"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 4,
+        "losses": 3,
+        "type": "oneRun",
+        "pct": ".571"
+       },
+       {
+        "wins": 12,
+        "losses": 15,
+        "type": "day",
+        "pct": ".444"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "night",
+        "pct": ".500"
+       },
+       {
+        "wins": 13,
+        "losses": 16,
+        "type": "grass",
+        "pct": ".448"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 9,
+        "losses": 6,
+        "type": "home",
+        "pct": ".600"
+       },
+       {
+        "wins": 4,
+        "losses": 10,
+        "type": "away",
+        "pct": ".286"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 11,
+        "losses": 18,
+        "type": "xWinLoss",
+        "pct": ".379"
+       },
+       {
+        "wins": 12,
+        "losses": 18,
+        "type": "xWinLossSeason",
+        "pct": ".400"
+       }
+      ]
+     },
+     "runsAllowed": 182,
+     "runsScored": 141,
+     "divisionLeader": false,
+     "wins": 13,
+     "losses": 16,
+     "runDifferential": -41,
+     "winningPercentage": ".448"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 117,
+      "name": "Houston Astros",
+      "link": "/api/v1/teams/117",
+      "season": 2026,
+      "venue": {
+       "id": 2392,
+       "name": "Daikin Park",
+       "link": "/api/v1/venues/2392"
+      },
+      "springVenue": {
+       "id": 5000,
+       "link": "/api/v1/venues/5000"
+      },
+      "teamCode": "hou",
+      "fileCode": "hou",
+      "abbreviation": "HOU",
+      "teamName": "Astros",
+      "locationName": "Houston",
+      "firstYearOfPlay": "1962",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 200,
+       "name": "American League West",
+       "link": "/api/v1/divisions/200"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Houston",
+      "franchiseName": "Houston",
+      "clubName": "Astros",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L1",
+      "streakType": "losses",
+      "streakNumber": 1
+     },
+     "leagueRank": "11",
+     "springLeagueRank": "11",
+     "wildCardRank": "11",
+     "gamesPlayed": 28,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "8.5",
+     "springLeagueGamesBack": "8.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 11,
+      "losses": 14,
+      "ties": 3,
+      "pct": ".440"
+     },
+     "lastUpdated": "2026-11-16T19:08:55Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 6,
+        "losses": 7,
+        "type": "home",
+        "pct": ".462"
+       },
+       {
+        "wins": 5,
+        "losses": 7,
+        "type": "away",
+        "pct": ".417"
+       },
+       {
+        "wins": 0,
+        "losses": 3,
+        "type": "left",
+        "pct": ".000"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "leftHome",
+        "pct": ".000"
+       },
+       {
+        "wins": 0,
+        "losses": 3,
+        "type": "leftAway",
+        "pct": ".000"
+       },
+       {
+        "wins": 6,
+        "losses": 7,
+        "type": "rightHome",
+        "pct": ".462"
+       },
+       {
+        "wins": 5,
+        "losses": 4,
+        "type": "rightAway",
+        "pct": ".556"
+       },
+       {
+        "wins": 11,
+        "losses": 11,
+        "type": "right",
+        "pct": ".500"
+       },
+       {
+        "wins": 4,
+        "losses": 6,
+        "type": "lastTen",
+        "pct": ".400"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 3,
+        "losses": 6,
+        "type": "oneRun",
+        "pct": ".333"
+       },
+       {
+        "wins": 10,
+        "losses": 10,
+        "type": "day",
+        "pct": ".500"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "night",
+        "pct": ".200"
+       },
+       {
+        "wins": 11,
+        "losses": 14,
+        "type": "grass",
+        "pct": ".440"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 6,
+        "losses": 7,
+        "type": "home",
+        "pct": ".462"
+       },
+       {
+        "wins": 5,
+        "losses": 7,
+        "type": "away",
+        "pct": ".417"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 15,
+        "losses": 13,
+        "type": "xWinLoss",
+        "pct": ".536"
+       },
+       {
+        "wins": 15,
+        "losses": 13,
+        "type": "xWinLossSeason",
+        "pct": ".536"
+       }
+      ]
+     },
+     "runsAllowed": 104,
+     "runsScored": 111,
+     "divisionLeader": false,
+     "wins": 11,
+     "losses": 14,
+     "runDifferential": 7,
+     "winningPercentage": ".440"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 116,
+      "name": "Detroit Tigers",
+      "link": "/api/v1/teams/116",
+      "season": 2026,
+      "venue": {
+       "id": 2394,
+       "name": "Comerica Park",
+       "link": "/api/v1/venues/2394"
+      },
+      "springVenue": {
+       "id": 2511,
+       "link": "/api/v1/venues/2511"
+      },
+      "teamCode": "det",
+      "fileCode": "det",
+      "abbreviation": "DET",
+      "teamName": "Tigers",
+      "locationName": "Detroit",
+      "firstYearOfPlay": "1901",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 202,
+       "name": "American League Central",
+       "link": "/api/v1/divisions/202"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Detroit",
+      "franchiseName": "Detroit",
+      "clubName": "Tigers",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W1",
+      "streakType": "wins",
+      "streakNumber": 1
+     },
+     "leagueRank": "12",
+     "springLeagueRank": "12",
+     "wildCardRank": "12",
+     "gamesPlayed": 28,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "9.0",
+     "springLeagueGamesBack": "9.0",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 9,
+      "losses": 13,
+      "ties": 6,
+      "pct": ".409"
+     },
+     "lastUpdated": "2026-11-16T19:06:30Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 4,
+        "losses": 5,
+        "type": "home",
+        "pct": ".444"
+       },
+       {
+        "wins": 5,
+        "losses": 8,
+        "type": "away",
+        "pct": ".385"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "left",
+        "pct": ".500"
+       },
+       {
+        "wins": 1,
+        "losses": 1,
+        "type": "leftHome",
+        "pct": ".500"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "leftAway",
+        "pct": ".000"
+       },
+       {
+        "wins": 3,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".429"
+       },
+       {
+        "wins": 5,
+        "losses": 8,
+        "type": "rightAway",
+        "pct": ".385"
+       },
+       {
+        "wins": 8,
+        "losses": 12,
+        "type": "right",
+        "pct": ".400"
+       },
+       {
+        "wins": 5,
+        "losses": 3,
+        "type": "lastTen",
+        "pct": ".625"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 0,
+        "losses": 4,
+        "type": "oneRun",
+        "pct": ".000"
+       },
+       {
+        "wins": 9,
+        "losses": 10,
+        "type": "day",
+        "pct": ".474"
+       },
+       {
+        "wins": 0,
+        "losses": 3,
+        "type": "night",
+        "pct": ".000"
+       },
+       {
+        "wins": 9,
+        "losses": 13,
+        "type": "grass",
+        "pct": ".409"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 4,
+        "losses": 5,
+        "type": "home",
+        "pct": ".444"
+       },
+       {
+        "wins": 5,
+        "losses": 8,
+        "type": "away",
+        "pct": ".385"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 15,
+        "losses": 13,
+        "type": "xWinLoss",
+        "pct": ".536"
+       },
+       {
+        "wins": 15,
+        "losses": 13,
+        "type": "xWinLossSeason",
+        "pct": ".536"
+       }
+      ]
+     },
+     "runsAllowed": 133,
+     "runsScored": 144,
+     "divisionLeader": false,
+     "wins": 9,
+     "losses": 13,
+     "runDifferential": 11,
+     "winningPercentage": ".409"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 139,
+      "name": "Tampa Bay Rays",
+      "link": "/api/v1/teams/139",
+      "season": 2026,
+      "venue": {
+       "id": 12,
+       "name": "Tropicana Field",
+       "link": "/api/v1/venues/12"
+      },
+      "springVenue": {
+       "id": 2534,
+       "link": "/api/v1/venues/2534"
+      },
+      "teamCode": "tba",
+      "fileCode": "tb",
+      "abbreviation": "TB",
+      "teamName": "Rays",
+      "locationName": "St. Petersburg",
+      "firstYearOfPlay": "1996",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 201,
+       "name": "American League East",
+       "link": "/api/v1/divisions/201"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Tampa Bay",
+      "franchiseName": "Tampa Bay",
+      "clubName": "Rays",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L1",
+      "streakType": "losses",
+      "streakNumber": 1
+     },
+     "leagueRank": "13",
+     "springLeagueRank": "13",
+     "wildCardRank": "13",
+     "gamesPlayed": 30,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "10.5",
+     "springLeagueGamesBack": "10.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 11,
+      "losses": 18,
+      "ties": 1,
+      "pct": ".379"
+     },
+     "lastUpdated": "2026-11-16T19:11:50Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 8,
+        "losses": 5,
+        "type": "home",
+        "pct": ".615"
+       },
+       {
+        "wins": 3,
+        "losses": 13,
+        "type": "away",
+        "pct": ".188"
+       },
+       {
+        "wins": 4,
+        "losses": 4,
+        "type": "left",
+        "pct": ".500"
+       },
+       {
+        "wins": 3,
+        "losses": 0,
+        "type": "leftHome",
+        "pct": "1.000"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "leftAway",
+        "pct": ".200"
+       },
+       {
+        "wins": 5,
+        "losses": 5,
+        "type": "rightHome",
+        "pct": ".500"
+       },
+       {
+        "wins": 2,
+        "losses": 9,
+        "type": "rightAway",
+        "pct": ".182"
+       },
+       {
+        "wins": 7,
+        "losses": 14,
+        "type": "right",
+        "pct": ".333"
+       },
+       {
+        "wins": 5,
+        "losses": 5,
+        "type": "lastTen",
+        "pct": ".500"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 4,
+        "losses": 6,
+        "type": "oneRun",
+        "pct": ".400"
+       },
+       {
+        "wins": 11,
+        "losses": 17,
+        "type": "day",
+        "pct": ".393"
+       },
+       {
+        "wins": 0,
+        "losses": 1,
+        "type": "night",
+        "pct": ".000"
+       },
+       {
+        "wins": 11,
+        "losses": 18,
+        "type": "grass",
+        "pct": ".379"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 8,
+        "losses": 5,
+        "type": "home",
+        "pct": ".615"
+       },
+       {
+        "wins": 3,
+        "losses": 13,
+        "type": "away",
+        "pct": ".188"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 12,
+        "losses": 18,
+        "type": "xWinLoss",
+        "pct": ".400"
+       },
+       {
+        "wins": 12,
+        "losses": 18,
+        "type": "xWinLossSeason",
+        "pct": ".400"
+       }
+      ]
+     },
+     "runsAllowed": 142,
+     "runsScored": 114,
+     "divisionLeader": false,
+     "wins": 11,
+     "losses": 18,
+     "runDifferential": -28,
+     "winningPercentage": ".379"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 142,
+      "name": "Minnesota Twins",
+      "link": "/api/v1/teams/142",
+      "season": 2026,
+      "venue": {
+       "id": 3312,
+       "name": "Target Field",
+       "link": "/api/v1/venues/3312"
+      },
+      "springVenue": {
+       "id": 2862,
+       "link": "/api/v1/venues/2862"
+      },
+      "teamCode": "min",
+      "fileCode": "min",
+      "abbreviation": "MIN",
+      "teamName": "Twins",
+      "locationName": "Minneapolis",
+      "firstYearOfPlay": "1901",
+      "league": {
+       "id": 103,
+       "name": "American League",
+       "link": "/api/v1/league/103"
+      },
+      "division": {
+       "id": 202,
+       "name": "American League Central",
+       "link": "/api/v1/divisions/202"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Minnesota",
+      "franchiseName": "Minnesota",
+      "clubName": "Twins",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "W3",
+      "streakType": "wins",
+      "streakNumber": 3
+     },
+     "leagueRank": "14",
+     "springLeagueRank": "14",
+     "wildCardRank": "14",
+     "gamesPlayed": 30,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "10.5",
+     "springLeagueGamesBack": "10.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 11,
+      "losses": 18,
+      "ties": 1,
+      "pct": ".379"
+     },
+     "lastUpdated": "2026-08-25T21:14:15Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 6,
+        "losses": 8,
+        "type": "home",
+        "pct": ".429"
+       },
+       {
+        "wins": 5,
+        "losses": 10,
+        "type": "away",
+        "pct": ".333"
+       },
+       {
+        "wins": 5,
+        "losses": 3,
+        "type": "left",
+        "pct": ".625"
+       },
+       {
+        "wins": 2,
+        "losses": 1,
+        "type": "leftHome",
+        "pct": ".667"
+       },
+       {
+        "wins": 3,
+        "losses": 2,
+        "type": "leftAway",
+        "pct": ".600"
+       },
+       {
+        "wins": 4,
+        "losses": 7,
+        "type": "rightHome",
+        "pct": ".364"
+       },
+       {
+        "wins": 2,
+        "losses": 8,
+        "type": "rightAway",
+        "pct": ".200"
+       },
+       {
+        "wins": 6,
+        "losses": 15,
+        "type": "right",
+        "pct": ".286"
+       },
+       {
+        "wins": 4,
+        "losses": 6,
+        "type": "lastTen",
+        "pct": ".400"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 3,
+        "losses": 4,
+        "type": "oneRun",
+        "pct": ".429"
+       },
+       {
+        "wins": 11,
+        "losses": 16,
+        "type": "day",
+        "pct": ".407"
+       },
+       {
+        "wins": 0,
+        "losses": 2,
+        "type": "night",
+        "pct": ".000"
+       },
+       {
+        "wins": 11,
+        "losses": 18,
+        "type": "grass",
+        "pct": ".379"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 6,
+        "losses": 8,
+        "type": "home",
+        "pct": ".429"
+       },
+       {
+        "wins": 5,
+        "losses": 10,
+        "type": "away",
+        "pct": ".333"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 13,
+        "losses": 17,
+        "type": "xWinLoss",
+        "pct": ".433"
+       },
+       {
+        "wins": 13,
+        "losses": 17,
+        "type": "xWinLossSeason",
+        "pct": ".433"
+       }
+      ]
+     },
+     "runsAllowed": 160,
+     "runsScored": 143,
+     "divisionLeader": false,
+     "wins": 11,
+     "losses": 18,
+     "runDifferential": -17,
+     "winningPercentage": ".379"
+    },
+    {
+     "team": {
+      "springLeague": {
+       "id": 115,
+       "name": "Grapefruit League",
+       "link": "/api/v1/league/115",
+       "abbreviation": "GL"
+      },
+      "allStarStatus": "N",
+      "id": 143,
+      "name": "Philadelphia Phillies",
+      "link": "/api/v1/teams/143",
+      "season": 2026,
+      "venue": {
+       "id": 2681,
+       "name": "Citizens Bank Park",
+       "link": "/api/v1/venues/2681"
+      },
+      "springVenue": {
+       "id": 2700,
+       "link": "/api/v1/venues/2700"
+      },
+      "teamCode": "phi",
+      "fileCode": "phi",
+      "abbreviation": "PHI",
+      "teamName": "Phillies",
+      "locationName": "Philadelphia",
+      "firstYearOfPlay": "1883",
+      "league": {
+       "id": 104,
+       "name": "National League",
+       "link": "/api/v1/league/104"
+      },
+      "division": {
+       "id": 204,
+       "name": "National League East",
+       "link": "/api/v1/divisions/204"
+      },
+      "sport": {
+       "id": 1,
+       "link": "/api/v1/sports/1",
+       "name": "Major League Baseball"
+      },
+      "shortName": "Philadelphia",
+      "franchiseName": "Philadelphia",
+      "clubName": "Phillies",
+      "active": true
+     },
+     "streak": {
+      "streakCode": "L3",
+      "streakType": "losses",
+      "streakNumber": 3
+     },
+     "leagueRank": "15",
+     "springLeagueRank": "15",
+     "wildCardRank": "15",
+     "gamesPlayed": 29,
+     "gamesBack": "-",
+     "wildCardGamesBack": "-",
+     "leagueGamesBack": "10.5",
+     "springLeagueGamesBack": "10.5",
+     "sportGamesBack": "-",
+     "divisionGamesBack": "-",
+     "conferenceGamesBack": "-",
+     "leagueRecord": {
+      "wins": 10,
+      "losses": 17,
+      "ties": 2,
+      "pct": ".370"
+     },
+     "lastUpdated": "2026-11-19T22:27:40Z",
+     "records": {
+      "splitRecords": [
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "home",
+        "pct": ".571"
+       },
+       {
+        "wins": 2,
+        "losses": 11,
+        "type": "away",
+        "pct": ".154"
+       },
+       {
+        "wins": 5,
+        "losses": 6,
+        "type": "left",
+        "pct": ".455"
+       },
+       {
+        "wins": 4,
+        "losses": 2,
+        "type": "leftHome",
+        "pct": ".667"
+       },
+       {
+        "wins": 1,
+        "losses": 4,
+        "type": "leftAway",
+        "pct": ".200"
+       },
+       {
+        "wins": 4,
+        "losses": 4,
+        "type": "rightHome",
+        "pct": ".500"
+       },
+       {
+        "wins": 1,
+        "losses": 7,
+        "type": "rightAway",
+        "pct": ".125"
+       },
+       {
+        "wins": 5,
+        "losses": 11,
+        "type": "right",
+        "pct": ".313"
+       },
+       {
+        "wins": 3,
+        "losses": 6,
+        "type": "lastTen",
+        "pct": ".333"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "extraInning",
+        "pct": ".000"
+       },
+       {
+        "wins": 0,
+        "losses": 5,
+        "type": "oneRun",
+        "pct": ".000"
+       },
+       {
+        "wins": 10,
+        "losses": 17,
+        "type": "day",
+        "pct": ".370"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "night",
+        "pct": ".000"
+       },
+       {
+        "wins": 10,
+        "losses": 17,
+        "type": "grass",
+        "pct": ".370"
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "type": "turf",
+        "pct": ".000"
+       }
+      ],
+      "divisionRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 203,
+         "name": "National League West",
+         "link": "/api/v1/divisions/203"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 204,
+         "name": "National League East",
+         "link": "/api/v1/divisions/204"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "division": {
+         "id": 205,
+         "name": "National League Central",
+         "link": "/api/v1/divisions/205"
+        }
+       }
+      ],
+      "overallRecords": [
+       {
+        "wins": 8,
+        "losses": 6,
+        "type": "home",
+        "pct": ".571"
+       },
+       {
+        "wins": 2,
+        "losses": 11,
+        "type": "away",
+        "pct": ".154"
+       }
+      ],
+      "leagueRecords": [
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 114,
+         "name": "Cactus League",
+         "link": "/api/v1/league/114"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 115,
+         "name": "Grapefruit League",
+         "link": "/api/v1/league/115"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "link": "/api/v1/league/103"
+        }
+       },
+       {
+        "wins": 0,
+        "losses": 0,
+        "pct": ".000",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "link": "/api/v1/league/104"
+        }
+       }
+      ],
+      "expectedRecords": [
+       {
+        "wins": 13,
+        "losses": 16,
+        "type": "xWinLoss",
+        "pct": ".448"
+       },
+       {
+        "wins": 13,
+        "losses": 16,
+        "type": "xWinLossSeason",
+        "pct": ".448"
+       }
+      ]
+     },
+     "runsAllowed": 149,
+     "runsScored": 136,
+     "divisionLeader": false,
+     "wins": 10,
+     "losses": 17,
+     "runDifferential": -13,
+     "winningPercentage": ".370"
+    }
+   ]
+  }
+ ]
+}

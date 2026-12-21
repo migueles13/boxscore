@@ -1,0 +1,1696 @@
+{
+ "records": [
+  {
+   "division": {
+    "id": 201
+   },
+   "teamRecords": [
+    {
+     "team": {
+      "id": 147
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": true
+    },
+    {
+     "team": {
+      "id": 110
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 139
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 141
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 111
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    }
+   ]
+  },
+  {
+   "division": {
+    "id": 202
+   },
+   "teamRecords": [
+    {
+     "team": {
+      "id": 116
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": true
+    },
+    {
+     "team": {
+      "id": 145
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 118
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 114
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 142
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    }
+   ]
+  },
+  {
+   "division": {
+    "id": 200
+   },
+   "teamRecords": [
+    {
+     "team": {
+      "id": 133
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": true
+    },
+    {
+     "team": {
+      "id": 140
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 108
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 136
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 200
+        }
+       },
+       {
+        "division": {
+         "id": 201
+        }
+       },
+       {
+        "division": {
+         "id": 202
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    }
+   ]
+  },
+  {
+   "division": {
+    "id": 204
+   },
+   "teamRecords": [
+    {
+     "team": {
+      "id": 120
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": true
+    },
+    {
+     "team": {
+      "id": 144
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 143
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 121
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 146
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    }
+   ]
+  },
+  {
+   "division": {
+    "id": 205
+   },
+   "teamRecords": [
+    {
+     "team": {
+      "id": 113
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": true
+    },
+    {
+     "team": {
+      "id": 138
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 158
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 134
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 112
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 117
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    }
+   ]
+  },
+  {
+   "division": {
+    "id": 203
+   },
+   "teamRecords": [
+    {
+     "team": {
+      "id": 137
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 119
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 109
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 135
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    },
+    {
+     "team": {
+      "id": 115
+     },
+     "records": {
+      "splitRecords": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ],
+      "divisionRecords": [
+       {
+        "division": {
+         "id": 203
+        }
+       },
+       {
+        "division": {
+         "id": 204
+        }
+       },
+       {
+        "division": {
+         "id": 205
+        }
+       }
+      ],
+      "overallRecords": [
+       {},
+       {}
+      ],
+      "leagueRecords": [
+       {},
+       {}
+      ],
+      "expectedRecords": [
+       {},
+       {}
+      ]
+     },
+     "divisionChamp": false
+    }
+   ]
+  }
+ ]
+}

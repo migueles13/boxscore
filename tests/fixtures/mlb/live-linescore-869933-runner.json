@@ -1,0 +1,160 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "currentInning": 1,
+ "currentInningOrdinal": "1st",
+ "inningState": "Top",
+ "inningHalf": "Top",
+ "isTopInning": true,
+ "scheduledInnings": 9,
+ "innings": [
+  {
+   "num": 1,
+   "ordinalNum": "1st",
+   "home": {
+    "hits": 0,
+    "errors": 0,
+    "leftOnBase": 0
+   },
+   "away": {
+    "hits": 1,
+    "errors": 0,
+    "leftOnBase": 0
+   }
+  }
+ ],
+ "teams": {
+  "home": {
+   "runs": 0,
+   "hits": 0,
+   "errors": 0,
+   "leftOnBase": 0
+  },
+  "away": {
+   "runs": 0,
+   "hits": 1,
+   "errors": 0,
+   "leftOnBase": 0
+  }
+ },
+ "defense": {
+  "pitcher": {
+   "id": 801461,
+   "fullName": "Leam Mendez",
+   "link": "/api/v1/people/801461",
+   "nameSlug": "leam-mendez-801461"
+  },
+  "catcher": {
+   "id": 645305,
+   "fullName": "Ali Sánchez",
+   "link": "/api/v1/people/645305",
+   "nameSlug": "ali-sanchez-645305"
+  },
+  "first": {
+   "id": 592660,
+   "fullName": "Rangel Ravelo",
+   "link": "/api/v1/people/592660",
+   "nameSlug": "rangel-ravelo-592660"
+  },
+  "second": {
+   "id": 545121,
+   "fullName": "Ildemaro Vargas",
+   "link": "/api/v1/people/545121",
+   "nameSlug": "ildemaro-vargas-545121"
+  },
+  "third": {
+   "id": 660634,
+   "fullName": "Yonny Hernández",
+   "link": "/api/v1/people/660634",
+   "nameSlug": "yonny-hernandez-660634"
+  },
+  "shortstop": {
+   "id": 665846,
+   "fullName": "Jesús Bastidas",
+   "link": "/api/v1/people/665846",
+   "nameSlug": "jesus-bastidas-665846"
+  },
+  "left": {
+   "id": 682818,
+   "fullName": "Yohendrick Piñango",
+   "link": "/api/v1/people/682818",
+   "nameSlug": "yohendrick-pinango-682818"
+  },
+  "center": {
+   "id": 682668,
+   "fullName": "Luisangel Acuña",
+   "link": "/api/v1/people/682668",
+   "nameSlug": "luisangel-acuna-682668"
+  },
+  "right": {
+   "id": 694214,
+   "fullName": "Samuel Zavala",
+   "link": "/api/v1/people/694214",
+   "nameSlug": "samuel-zavala-694214"
+  },
+  "batter": {
+   "id": 545121,
+   "fullName": "Ildemaro Vargas",
+   "link": "/api/v1/people/545121",
+   "nameSlug": "ildemaro-vargas-545121"
+  },
+  "onDeck": {
+   "id": 682668,
+   "fullName": "Luisangel Acuña",
+   "link": "/api/v1/people/682668",
+   "nameSlug": "luisangel-acuna-682668"
+  },
+  "inHole": {
+   "id": 592660,
+   "fullName": "Rangel Ravelo",
+   "link": "/api/v1/people/592660",
+   "nameSlug": "rangel-ravelo-592660"
+  },
+  "battingOrder": 1,
+  "team": {
+   "id": 693,
+   "name": "Cardenales de Lara",
+   "link": "/api/v1/teams/693"
+  }
+ },
+ "offense": {
+  "batter": {
+   "id": 491676,
+   "fullName": "Gorkys Hernández",
+   "link": "/api/v1/people/491676",
+   "nameSlug": "gorkys-hernandez-491676"
+  },
+  "onDeck": {
+   "id": 625506,
+   "fullName": "Aldrem Corredor",
+   "link": "/api/v1/people/625506",
+   "nameSlug": "aldrem-corredor-625506"
+  },
+  "inHole": {
+   "id": 630034,
+   "fullName": "David Rodríguez",
+   "link": "/api/v1/people/630034",
+   "nameSlug": "david-rodriguez-630034"
+  },
+  "first": {
+   "id": 600951,
+   "fullName": "Leobaldo Piña",
+   "link": "/api/v1/people/600951",
+   "nameSlug": "leobaldo-pina-600951"
+  },
+  "pitcher": {
+   "id": 682620,
+   "fullName": "Richard Gallardo",
+   "link": "/api/v1/people/682620",
+   "nameSlug": "richard-gallardo-682620"
+  },
+  "battingOrder": 3,
+  "team": {
+   "id": 699,
+   "name": "Tigres de Aragua",
+   "link": "/api/v1/teams/699"
+  }
+ },
+ "balls": 1,
+ "strikes": 0,
+ "outs": 1
+}

@@ -1,0 +1,1515 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>British Baseball Federation</title>
+	<atom:link href="https://britishbaseball.org.uk/feed/" rel="self" type="application/rss+xml" />
+	<link>https://britishbaseball.org.uk/</link>
+	<description>The National Governing Body for British Baseball</description>
+	<lastBuildDate>Sat, 28 Nov 2026 07:43:45 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://britishbaseball.org.uk/wp-content/uploads/2025/01/cropped-BBF_logo_transparent-bleed-150x150.png</url>
+	<title>British Baseball Federation</title>
+	<link>https://britishbaseball.org.uk/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Great Britain falls to Czechia to end WBSC Premier12 Qualifier</title>
+		<link>https://britishbaseball.org.uk/gbr-cze-p12q-2026/</link>
+		
+		<dc:creator><![CDATA[Chris Knoblock]]></dc:creator>
+		<pubDate>Sat, 28 Nov 2026 07:43:16 +0000</pubDate>
+				<category><![CDATA[2026 Premier12 Qualifier]]></category>
+		<category><![CDATA[GB]]></category>
+		<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Uncategorized]]></category>
+		<category><![CDATA[GBR]]></category>
+		<category><![CDATA[GBR Baseball]]></category>
+		<category><![CDATA[Premier12]]></category>
+		<category><![CDATA[Premier12 Qualifier]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4727</guid>
+
+					<description><![CDATA[<p>The loss eliminates Great Britain from Premier12 contention, and leaves the 2027 Baseball European Championships and the subsequent Final Qualification Event as their only path to the LA28 Olympic Games</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-cze-p12q-2026/">Great Britain falls to Czechia to end WBSC Premier12 Qualifier</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="m-auto mb-6 w-full max-w-3xl scoreboard-card">
+	<!-- Scoreboard Header -->
+	<div class="scoreboard-header bg-gb-blue-500">
+		<span class="inline-flex items-center gap-2">
+			<svg class="h-4 w-4 text-bbf-red" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path></svg>
+			29 November 2026		</span>
+		<span class="rounded bg-bbf-red px-2 py-0.5 text-[10px] font-black tracking-widest text-white">FINAL</span>
+	</div>
+
+	<!-- Scoreboard Table Headers -->
+	<div class="grid grid-cols-12 gap-2 border-b border-slate-100 bg-slate-50/50 px-5 py-2 text-center text-xs font-bold uppercase tracking-wider text-slate-500">
+		<div class="col-span-6 text-left">Teams</div>
+		<div class="col-span-2">Runs</div>
+		<div class="col-span-2">Hits</div>
+		<div class="col-span-2">Errors</div>
+	</div>
+
+	<!-- Scoreboard Rows -->
+	<div class="divide-y divide-slate-100 bg-white">
+		<!-- Away Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2025/08/gb-1.png" alt="Great Britain" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Great Britain</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">1</div>
+				<div class="scoreboard-stat-val">9</div>
+				<div class="scoreboard-stat-val">2</div>
+			</div>
+		</div>
+
+		<!-- Home Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2025/08/czechia.png" alt="Czechia" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Czechia</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">6</div>
+				<div class="scoreboard-stat-val">10</div>
+				<div class="scoreboard-stat-val">1</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Scoreboard Footer Link Details -->
+			<div class="scoreboard-footer">
+									        
+				<a href="https://www.wbsc.org/en/events/2026-wbsc-premier12-2027-zhongshan-qualifier/schedule-and-results/box-score/203887" class="scoreboard-link">
+					Box Score
+					<svg class="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+				</a>
+					</div>
+	</div>
+
+
+
+<p class="has-text-align-center wp-block-paragraph"><em>Photo: WBSC</em></p>
+
+
+
+<p class="wp-block-paragraph">Great Britain took an early lead but Czechia came back and scored six unanswered runs to defeat GBR 6-1 at the <a href="https://www.wbsc.org/en/events/2026-wbsc-premier12-2027-zhongshan-qualifier/home">WBSC Premier12 Qualifier presented by RAXUS</a>. The loss eliminates Great Britain from Premier12 contention, and leaves the <a href="https://www.wbsceurope.org/en/events/2027-baseball-european-championship/info">2027 Baseball European Championships</a> and the subsequent Final Qualification Event as their <a href="https://www.wbsc.org/en/news/road-to-la28-set-as-olympic-baseball-and-softball-qualification-system-confirmed">only path to the LA28 Olympic Games</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Elijah Clayton</strong> doubled down the left field line on the second pitch of the game and <strong>David Mendham</strong>, Britain’s leading hitter, brought him home four pitches later with a single to right to give <strong>Andrew Campbell</strong> a lead before he threw his first pitch. After a scoreless Czech first, <strong>Ethan Hindle</strong> tallied a leadoff single of his own in the second, but was stranded on base, and Czechia tied the game at one in the bottom half of the frame. A leadoff single by <strong>Willis Cresswell</strong> in the third also proved fruitless, and he was replaced by <strong>Matt Ward</strong> behind the plate in the bottom half of the inning. A pair of Czech baserunners saw manager <strong>Brad Marcelino</strong> summon <strong>Miles Langhorne</strong> with one out, and he escaped the inning with the bases loaded and no damage done.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Max Viera</strong> continued the leadoff success with a walk in the fourth. Czechia went to their bullpen with one out, and Hindle was hit by new pitcher Vojech Ventruba. After <strong>Charlie Collins</strong> was robbed by a nice catch in left by Michal Sindelka, <strong>Michael Flaherty</strong> was hit by another Ventruba pitch to load the base for Ward, but a fly out ended the inning and left the bases loaded. Czechia took the lead in their half of fourth on a throwing error and an RBI single but <strong>Alex Webb &#8211;</strong> in relief of Langhorne – was able to escape without further damage, and Great Britain trailing 3-1.</p>
+
+
+
+<p class="wp-block-paragraph">Czechia got the first two outs of the fifth but a walk to Mendham saw a call to the bullpen, with Ryan Johnson entering from the designated hitter’s spot for the Czech side. He was greeted by a Viera double to put the tying run at second, and <strong>Samuel Akoto-Parker</strong> walked to load the bases for Hindle, but a pop-up ended the inning with the bases loaded again.</p>
+
+
+
+<p class="wp-block-paragraph">Webb was relieved by <strong>Joseph King</strong> in the fifth after hitting a batter, with King finishing off the frame unharmed, and Collins led off the sixth with a single, with a Czech error putting Flaherty at first as the tying run. Ward’s sacrifice bunt moved both runners into scoring position for Great Britain, but pinch hitter <strong>Quinn Allen</strong> and <strong>Royce Clayton Jr.</strong> were unable to bring them around.</p>
+
+
+
+<p class="wp-block-paragraph">King worked a scoreless sixth and Great Britain applied pressure once again in the seventh. Mendham led off with a single, and Akoto-Parker added a base hit of his own with one out, but Hindle flew out and Collins lined back to the pitcher to end the threat. Czechia responded by extending their lead in the home half with a two-run single, and King’s night ended after a one-out throwing error extended the inning. <strong>Donovan Benoit</strong> entered and induced a ground ball, but another run came home to score as Great Britain were unable to turn the double play before he was able to end the inning. Czechia led 6-12 through seven.</p>
+
+
+
+<p class="wp-block-paragraph">Ward walked with one out in the eighth and Elijah Clayton followed with a free pass with two down, but both were stranded aboard, and Benoit worked around a walk in the home half to keep the deficit at five.</p>
+
+
+
+<p class="wp-block-paragraph">Viera started the ninth with a walk, the seventh time Great Britain led off the inning with a baserunner, and Akoto-Parker singled to put runners on the corners, but a strikeout and a double play ended the game, stranding a final runner aboard. Great Britain left 16 runners on base in the defeat.</p>
+
+
+
+<p class="wp-block-paragraph">Matt Ward made his Senior debut as a player for Great Britain, though he was a member of the coaching staff at the 2026 World Baseball Classic. Mendham, in his debut tournament for Great Britain, led the tournament with a .538 batting average, and a .571 on-base percentage, tallying a tournament-leading 7 hits.</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain’s Senior Team will next play in Pool B at the 2027 Baseball European Championships in Regensburg and Munich, Germany from 4-12 September 2027. The top two teams from the Euros will advance to the Final Qualification Event for LA28, to be played before March 2028. Great Britain’s only remaining opportunity to qualify for the next Olympic games is through the Final Qualification Event.</p>
+
+
+
+<p class="wp-block-paragraph">For the latest news and notes from Great Britain Baseball, make sure to follow ‘Great Britain Baseball’ on Facebook, gb_baseball on X (formerly Twitter) and Instagram, TikTok at @gbbaseball, and on the British Baseball Federation Website, britishbaseball.org.uk.</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-cze-p12q-2026/">Great Britain falls to Czechia to end WBSC Premier12 Qualifier</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Great Britain shuts out China to set up final day showdown at WBSC Premier12 Qualifier</title>
+		<link>https://britishbaseball.org.uk/gbr-chn-p12q-recap/</link>
+		
+		<dc:creator><![CDATA[Chris Knoblock]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 13:42:20 +0000</pubDate>
+				<category><![CDATA[2026 Premier12 Qualifier]]></category>
+		<category><![CDATA[GB]]></category>
+		<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Uncategorized]]></category>
+		<category><![CDATA[Great Britain Baseball]]></category>
+		<category><![CDATA[Premier12]]></category>
+		<category><![CDATA[Premier12 Qualifier]]></category>
+		<category><![CDATA[Senior Team]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4724</guid>
+
+					<description><![CDATA[<p>Photo: WBSC Nick Wells, Cam Moore and Ryan Long were spectacular as Great Britain&#8217;s pitching combined for a one-hit shutout to defeat host China 1-0 at the WBSC Premier12 Qualifier presented by RAXUS. The win keeps Great Britain’s hopes alive for a spot in both next year’s Premier12 tournament as well as the LA28 Olympic<a href="https://britishbaseball.org.uk/gbr-chn-p12q-recap/">Continue reading <span class="sr-only">"Great Britain shuts out China to set up final day showdown at WBSC Premier12 Qualifier"</span></a></p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-chn-p12q-recap/">Great Britain shuts out China to set up final day showdown at WBSC Premier12 Qualifier</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="m-auto mb-6 w-full max-w-3xl scoreboard-card">
+	<!-- Scoreboard Header -->
+	<div class="scoreboard-header bg-gb-blue-500">
+		<span class="inline-flex items-center gap-2">
+			<svg class="h-4 w-4 text-bbf-red" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path></svg>
+			27 November 2026		</span>
+		<span class="rounded bg-bbf-red px-2 py-0.5 text-[10px] font-black tracking-widest text-white">FINAL</span>
+	</div>
+
+	<!-- Scoreboard Table Headers -->
+	<div class="grid grid-cols-12 gap-2 border-b border-slate-100 bg-slate-50/50 px-5 py-2 text-center text-xs font-bold uppercase tracking-wider text-slate-500">
+		<div class="col-span-6 text-left">Teams</div>
+		<div class="col-span-2">Runs</div>
+		<div class="col-span-2">Hits</div>
+		<div class="col-span-2">Errors</div>
+	</div>
+
+	<!-- Scoreboard Rows -->
+	<div class="divide-y divide-slate-100 bg-white">
+		<!-- Away Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2026/11/Circle_Flag_of_the_Peoples_Republic_of_China.svg_-scaled.webp" alt="China" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">China</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">0</div>
+				<div class="scoreboard-stat-val">1</div>
+				<div class="scoreboard-stat-val">1</div>
+			</div>
+		</div>
+
+		<!-- Home Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2025/08/gb-1.png" alt="Great Britain" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Great Britain</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">1</div>
+				<div class="scoreboard-stat-val">9</div>
+				<div class="scoreboard-stat-val">1</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Scoreboard Footer Link Details -->
+			<div class="scoreboard-footer">
+									        
+				<a href="https://www.wbsc.org/en/events/2026-wbsc-premier12-2027-zhongshan-qualifier/schedule-and-results/box-score/203886" class="scoreboard-link">
+					Box Score
+					<svg class="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+				</a>
+					</div>
+	</div>
+
+
+
+<p class="has-text-align-center wp-block-paragraph"><em>Photo: WBSC</em></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Nick Wells, Cam Moore and Ryan Long</strong> were spectacular as Great Britain&#8217;s pitching combined for a one-hit shutout to defeat host China 1-0 at the <a href="https://www.wbsc.org/en/events/2026-wbsc-premier12-2027-zhongshan-qualifier/home">WBSC Premier12 Qualifier presented by RAXUS</a>. The win keeps Great Britain’s hopes alive for a spot in both next year’s <a href="https://www.wbsc.org/en/organisation/wbsc-events/premier12">Premier12 tournament</a> as well as the <a href="https://la28.org/en/games-plan/olympics/baseball.html">LA28 Olympic Games</a> and sets up a crucial final day in Zhongshan tomorrow.</p>
+
+
+
+<p class="wp-block-paragraph">Nick Wells got the nod for Great Britain, his first start for GBR since last September in Rotterdam, and received solid defence from first pitch, something he would take advantage of. After allowing a single in the first inning, Wells settled in, retiring the next 13 batters in order – with seven via ground ball – and kept China off the scoreboard through five.</p>
+
+
+
+<p class="wp-block-paragraph">In the home half of the third, the British offense gave Wells the 1-0 advantage. <strong>Max Viera</strong>’sone-out double scored the speedy <strong>Elijah Clayton</strong> for the first – and only &#8211; British run of the day.</p>
+
+
+
+<p class="wp-block-paragraph">Manager <strong>Brad Marcelino</strong> made the call to the bullpen in the sixth, summoning <strong>Cam Moore</strong> for his Senior debut. Moore retired the side in order, and his offense threatened for more in the home half. <strong>David Mendham</strong> singled to lead off the inning and <strong>Michael Flaherty</strong> followed with a ground-rule double to put runners in scoring position, and <strong>Samuel Akoto-Parker</strong> walked to load the bases, but the British side were unable to score. The Brits would again get baserunners on in the seventh but left a pair aboard, stranding nine baserunners on base during the contest.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Ryan Long</strong> continued Great Britain’s excellent pitching, retiring the side in order in the seventh and getting the first two outs in the eighth before an error ended the streak at 21 straight batters retired. Long promptly picked the baserunner off and, after a quiet home half of the eighth, struck out the side in order in the ninth to pick up the save and Great Britain’s first-ever Senior win over China. Long struck out seven of the nine batters he retired.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Ethan Hindle</strong> and <strong>Charlie Collins</strong> also picked up hit for the Brits, who have outhit their opponents 19 – 12 through the first two contests of the Premier12 Qualifier.</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain will finish the tournament against European rivals Czechia on 28 November, with first pitch coming at 4:00 GMT (12:00 in China / 23:00 EST). A Great Britain win, combined with a Nicaragua win over China in tomorrow’s Premier12 Qualifier finale, will send both Nicaragua and Great Britain to the Premier12 next November. A win by China will send the tournament to a three-way tiebreaker determined by Team Quality Balance, with official results determined by the WBSC.</p>
+
+
+
+<p class="wp-block-paragraph">All games at the Premier12 Qualifier can be streamed live on YouTube and DAZN for FREE as well as on Gametime.Sport</p>
+
+
+
+<p class="wp-block-paragraph">For the latest news and notes from GB Baseball at the Premier12 Qualifier and more, make sure to follow Great Britain Baseball on Facebook, gb_baseball on X (formerly Twitter) and Instagram, TikTok at @gbbaseball, and on the British Baseball Federation Website, britishbaseball.org.uk.</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-chn-p12q-recap/">Great Britain shuts out China to set up final day showdown at WBSC Premier12 Qualifier</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Great Britain drops WBSC Premier12 Qualifier Opener to Nicaragua</title>
+		<link>https://britishbaseball.org.uk/gbr-nca-p12q-recap/</link>
+		
+		<dc:creator><![CDATA[Chris Knoblock]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 07:21:10 +0000</pubDate>
+				<category><![CDATA[2026 Premier12 Qualifier]]></category>
+		<category><![CDATA[GB]]></category>
+		<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[GBR]]></category>
+		<category><![CDATA[GBR Baseball]]></category>
+		<category><![CDATA[Great Britain Baseball]]></category>
+		<category><![CDATA[Premier12]]></category>
+		<category><![CDATA[Premier12 Qualifier]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4722</guid>
+
+					<description><![CDATA[<p>David Mendham had three hits and Samuel Akoto-Parker drove in a pair of runs but Great Britain dropped game 1 of the WBSC Premier12 Qualifier 6-3 to Nicaragua</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-nca-p12q-recap/">Great Britain drops WBSC Premier12 Qualifier Opener to Nicaragua</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="m-auto mb-6 w-full max-w-3xl scoreboard-card">
+	<!-- Scoreboard Header -->
+	<div class="scoreboard-header bg-gb-blue-500">
+		<span class="inline-flex items-center gap-2">
+			<svg class="h-4 w-4 text-bbf-red" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path></svg>
+			26 November 2026		</span>
+		<span class="rounded bg-bbf-red px-2 py-0.5 text-[10px] font-black tracking-widest text-white">FINAL</span>
+	</div>
+
+	<!-- Scoreboard Table Headers -->
+	<div class="grid grid-cols-12 gap-2 border-b border-slate-100 bg-slate-50/50 px-5 py-2 text-center text-xs font-bold uppercase tracking-wider text-slate-500">
+		<div class="col-span-6 text-left">Teams</div>
+		<div class="col-span-2">Runs</div>
+		<div class="col-span-2">Hits</div>
+		<div class="col-span-2">Errors</div>
+	</div>
+
+	<!-- Scoreboard Rows -->
+	<div class="divide-y divide-slate-100 bg-white">
+		<!-- Away Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2026/11/images.png" alt="Nicaragua" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Nicaragua</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">6</div>
+				<div class="scoreboard-stat-val">11</div>
+				<div class="scoreboard-stat-val">0</div>
+			</div>
+		</div>
+
+		<!-- Home Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2025/08/gb-1.png" alt="Great Britain" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Great Britain</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">3</div>
+				<div class="scoreboard-stat-val">10</div>
+				<div class="scoreboard-stat-val">2</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Scoreboard Footer Link Details -->
+			<div class="scoreboard-footer">
+									        
+				<a href="https://www.wbsc.org/en/events/2026-wbsc-premier12-2027-zhongshan-qualifier/schedule-and-results/box-score/203883" class="scoreboard-link">
+					Box Score
+					<svg class="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+				</a>
+					</div>
+	</div>
+
+
+
+<p class="has-text-align-center wp-block-paragraph"><em>Photo: WBSC</em></p>
+
+
+
+<p class="wp-block-paragraph">Great Britain dropped the opening game of the <a href="https://www.wbsc.org/en/events/2026-wbsc-premier12-2027-zhongshan-qualifier/home">WBSC Premier12 Qualifier presented by RAXUS</a> on Thursday, 26 November 6-3 to Nicaragua. <strong>David Mendham</strong> had three hits and <strong>Samuel Akoto-Parker</strong> drove in a pair of runs, both in their Great Britain debut.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Zac Colletti (0-1) </strong>got the start for Great Britain and quickly got the first two outs for GBR before the Nicaraguan offense struck for three consecutive hits and a pair of runs to take the lead, but the Brits responded. <strong>Royce Clayton Jr</strong> walked to lead off the home half of the first, followed by an <strong>Ethan Hindle</strong> single to put a pair of runners on. Both runners advanced into scoring position on a passed ball and Mendham’s one-out bloop single was enough for Clayton Jr. to scamper home. Nicaraguan starter Angel Obando was able to escape without any further damage, and after one, Great Britain trailed 2-1.</p>
+
+
+
+<p class="wp-block-paragraph">Both Colletti and Obando settled in, trading zeros through the next four frames with each working out of trouble with two aboard in the fifth. Colletti started the sixth by hitting Omar Mendoza and gave way to <strong>Zach Cameron</strong> following a sacrifice bunt. Cameron struck out the first batter he faced but allowed a pair of two-out hits &#8211; combined with a passed ball – and Nicaragua had a 4-1 advantage.</p>
+
+
+
+<p class="wp-block-paragraph">The Brits battled back. Mendham led off the bottom of the sixth with a double down the right field line, and <strong>Elijah Clayton</strong> reached on an infield single after a one-out pitching change to put runners on the corners for Akoto-Parker<strong>,</strong> who laced a double to left to score both baserunners and cut the deficit to one. <strong>Alex Webb,</strong> Great Britain’s longest tenured player, took the mound and worked a perfect inning, and Nicaragua’s Keny Cruz worked around Mendham’s third hit of the day to keep the score 4-3 NCA through seven.</p>
+
+
+
+<p class="wp-block-paragraph">In the eighth, <strong>Miles Langhorne</strong> stranded two runners in scoring position in relief of Webb, and Elijah Clayton singled up the middle to put the tying run aboard in the home half. A Nicaraguan pitching change with one out then saw Clayton picked off, followed by a <strong>Willis Cresswell</strong> walk and a <strong>Quinn Allen</strong> single, but Nicaragua went back to the bullpen with two on and two out to get the final out.</p>
+
+
+
+<p class="wp-block-paragraph">Nicaragua would get some insurance in the ninth, with a pair of hits and a pair of GBR throwing errors, and Great Britain would be retired in order in the home half to end the contest. Great Britain stranded 13 runners on base in the defeat.</p>
+
+
+
+<p class="wp-block-paragraph">Elijah Clayton<strong>,</strong> Royce Clayton Jr<strong>,</strong> Hindle<strong>,</strong> Mendham<strong>,</strong> and Akoto-Parker all made their senior debut for Great Britain.</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain will play hosts China, on 27 November at 10:30 GMT (18:30 China/05:30 EST) before finishing the tournament against European rivals Czechia on 28 November, with first pitch coming at 4:00 GMT (12:00 in China / 23:00 EST). All games at the Premier12 Qualifier can be streamed live on Youtube and DAZN for Free as well as on Gametime.Sport</p>
+
+
+
+<p class="wp-block-paragraph">For the latest news and notes from GB Baseball at the Premier12 Qualifier and more, make sure to follow Great Britain Baseball on Facebook, gb_baseball on X (formerly Twitter) and Instagram, TikTok at @gbbaseball, and on the British Baseball Federation Website, britishbaseball.org.uk.</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-nca-p12q-recap/">Great Britain drops WBSC Premier12 Qualifier Opener to Nicaragua</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Great Britain Announces Roster and Staff for Premier12 Qualifier in China</title>
+		<link>https://britishbaseball.org.uk/gbr-roster-staff-premier12-qualifier-2026/</link>
+		
+		<dc:creator><![CDATA[Chris Knoblock]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[2026 Premier12 Qualifier]]></category>
+		<category><![CDATA[GB]]></category>
+		<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Great Britain Baseball]]></category>
+		<category><![CDATA[Premier12]]></category>
+		<category><![CDATA[Premier12 Qualifier]]></category>
+		<category><![CDATA[Senior Team]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4716</guid>
+
+					<description><![CDATA[<p>The team will compete in Zhongshan, China from 26-19 November 2026, with the top two teams advancing to the main Premier12 tournament next year.</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-roster-staff-premier12-qualifier-2026/">Great Britain Announces Roster and Staff for Premier12 Qualifier in China</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="has-text-align-center wp-block-paragraph"><em>Photo: Paul Stodart</em></p>
+
+
+
+<p class="has-text-align-left wp-block-paragraph">The British Baseball Federation and Great Britain Baseball Manager Bradley Marcelino have today announced the players selected for the<a href="https://www.wbsc.org/en/events/2026-wbsc-premier12-2027-zhongshan-qualifier/home"> 2026 WBSC Premier12 Qualifier presented by RAXUS</a>. The team will compete in Zhongshan, China from 26-28 November 2026, with the top two teams advancing to the main <a href="https://www.wbsc.org/en/events/2027-iv-wbsc-premier12/home">Premier12</a> tournament next year.</p>
+
+
+
+<p class="wp-block-paragraph">The Premier12 Qualifier serves as the first step on Great Britain’s qualification journey for the <a href="https://www.wbsc.org/en/events/baseball-olympic-games-2028/home">LA28 Olympic Games</a>. The highest-placed team from Asia, along with the highest-placed team from either Oceania or Europe at next year’s Premier12 will join the United States (hosts), Venezuela and the Dominican Republic (World Baseball Classic) in Los Angeles in July 2028, along with a final spot determined at the Final Qualifying Tournament, which will be contested by the top two teams from each continental championship in 2027.</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain’s Senior National Team last competed at the <a href="https://www.mlb.com/world-baseball-classic">World Baseball Classic</a> in March. Playing in Pool B in Houston, GBR defeated Brazil in their fourth and final game of the tournament to secure an automatic place in the next edition of the Classic. The Senior National Team finished in sixth place at last year’s 2025 European Baseball Championship in Rotterdam, with the then-20<sup>th</sup> place WBSC/SHARP World Ranking following that competition qualifying the programme for the Premier12 Qualifier.</p>
+
+
+
+<p class="wp-block-paragraph">The following players will represent Great Britain at the 2026 WBSC Premier12 Qualifier:</p>
+
+
+
+<ul style="font-style:normal;font-weight:700" class="wp-block-list">
+<li><strong>Samuel Akoto-Parker</strong></li>
+
+
+
+<li><strong>Quinn Allen</strong></li>
+
+
+
+<li><strong>Donovan Benoit</strong></li>
+
+
+
+<li><strong>Zach Cameron</strong></li>
+
+
+
+<li><strong>Andrew Campbell</strong></li>
+
+
+
+<li><strong>Elijah Clayton</strong></li>
+
+
+
+<li><strong>Royce Clayton Jr.</strong></li>
+
+
+
+<li><strong>Zac Colletti</strong></li>
+
+
+
+<li><strong>Charlie Collins</strong></li>
+
+
+
+<li><strong>Willis Cresswell</strong></li>
+
+
+
+<li><strong>Kennard Dawson</strong></li>
+
+
+
+<li><strong>Louis Dean</strong></li>
+
+
+
+<li><strong>Michael Flaherty</strong></li>
+
+
+
+<li><strong>Louis Giles</strong></li>
+
+
+
+<li><strong>Ethan Hindle</strong></li>
+
+
+
+<li><strong>Joseph King</strong></li>
+
+
+
+<li><strong>Miles Langhorne</strong></li>
+
+
+
+<li><strong>Ryan Long</strong></li>
+
+
+
+<li><strong>David Mendham</strong></li>
+
+
+
+<li><strong>Cameron Moore</strong></li>
+
+
+
+<li><strong>Gavin Rigby</strong></li>
+
+
+
+<li><strong>Max Viera</strong></li>
+
+
+
+<li><strong>Graydon Vyse</strong></li>
+
+
+
+<li><strong>Matt Ward</strong></li>
+
+
+
+<li><strong>Alex Webb</strong></li>
+
+
+
+<li><strong>Nick Wells</strong></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The Coaching &amp; Support Staff consists of:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Manager – <strong>Bradley Marcelino</strong></li>
+
+
+
+<li>Bench Coach – <strong>TS Reed</strong></li>
+
+
+
+<li>Pitching Coach – <strong>Freddie Mosier</strong></li>
+
+
+
+<li>Hitting Coach – <strong>Nick Ward</strong></li>
+
+
+
+<li>First Base Coach – <strong>Dallas Reed</strong></li>
+
+
+
+<li>Third Base Coach – <strong>Ray Chang</strong></li>
+
+
+
+<li>Athletic Trainer – <strong>Paul Porter</strong></li>
+
+
+
+<li>Team Operations Manager &amp; Team Photographer – <strong>Paul Stodart</strong></li>
+
+
+
+<li>Advanced Scout – <strong>Lee MacPhail</strong></li>
+
+
+
+<li>Head of Delegation – <strong>Alan Dean</strong></li>
+
+
+
+<li>Visual Media – <strong>Andy Brown</strong></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Manager Bradley Marcelino commented, “We’re excited about the group we’ve put together. It’s a good mix of experience, athleticism and guys who are proud to represent Great Britain. We know this tournament is going to test us, and that’s exactly what we want. Our focus is on competing one pitch at a time. We’re going to China with one goal: earn our place in next year’s Premier12.”</p>
+
+
+
+<p class="wp-block-paragraph">Performance Director Gary Anderson added, “The Premier12 Qualifier is an exciting opportunity to continue Great Britian Baseball’s trajectory and build on the positive results from the World Baseball Classic and the U23 Baseball World Cup. With the Premier12 a key milestone in Olympic qualification, the qualifying tournament is a critical test for our athletes and staff and I look forward to watching them compete.”</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain will face Nicaragua to open the tournament at 4:00 GMT (12:00 in China / 23:00 on 25 November EST) on 26 November followed by a matchup with the hosts on 27 November at 10:30 GMT (18:30 China/05:30 EST), and will finish against European rivals Czechia on 28 November, with first pitch coming at 4:00 GMT (12:00 in China / 23:00 on 27 November EST). All games at the Premier12 Qualifier can be streamed live on <a href="https://www.youtube.com/@WBSC/streams">YouTube</a> and DAZN for FREE as well as on <a href="https://www.gametime.sport">Gametime.Sport</a>.</p>
+
+
+
+<ul class="wp-block-list">
+<li>WATCH: <a href="https://www.youtube.com/watch?v=3FJx8jDRp4M">Great Britain vs. Nicaragua on YouTube</a> &#8211; 26 Nov. 04:00 GMT</li>
+
+
+
+<li>WATCH: <a href="https://www.youtube.com/watch?v=AAsF6MzA3SI">Great Britain vs. China on YouTube</a> &#8211; 27 Nov 10:30 GMT</li>
+
+
+
+<li>WATCH: <a href="https://i.ytimg.com/vi/mJo62OJOXKg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLBWRe9dQYkV_2Vc46xjwHdyNi78Fg">Great Britain vs. Czechia on YouTube</a> &#8211; 28 Nov. 04:00 GMT</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">For the latest news and notes from GB Baseball at the Premier12 Qualifier and more, make sure to follow Great Britain Baseball on <a href="https://www.facebook.com/greatbritainbaseball">Facebook</a>, gb_baseball on <a href="https://x.com/gb_baseball" data-type="link" data-id="x.com/gb_baseball">X (formerly Twitter)</a> and <a href="https://instagram.com/gb_baseball">Instagram</a>, TikTok at <a href="https://tiktok.com/@gbbaseball" data-type="link" data-id="tiktok.com/@gbbaseball">@gbbaseball</a>, and on the British Baseball Federation Website, britishbaseball.org.uk.</p>
+
+
+
+<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="1024" height="640" src="https://britishbaseball.org.uk/wp-content/uploads/2026/11/Roster-Staff-P12Q_1.1-1024x640.png" alt="" class="wp-image-4730" srcset="https://britishbaseball.org.uk/wp-content/uploads/2026/11/Roster-Staff-P12Q_1.1-1024x640.png 1024w, https://britishbaseball.org.uk/wp-content/uploads/2026/11/Roster-Staff-P12Q_1.1-300x188.png 300w, https://britishbaseball.org.uk/wp-content/uploads/2026/11/Roster-Staff-P12Q_1.1-768x480.png 768w, https://britishbaseball.org.uk/wp-content/uploads/2026/11/Roster-Staff-P12Q_1.1-1536x960.png 1536w, https://britishbaseball.org.uk/wp-content/uploads/2026/11/Roster-Staff-P12Q_1.1-2048x1280.png 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-roster-staff-premier12-qualifier-2026/">Great Britain Announces Roster and Staff for Premier12 Qualifier in China</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>New leadership and future direction headline BBF AGM and Congress</title>
+		<link>https://britishbaseball.org.uk/new-leadership-and-future-direction-headline-bbf-agm-and-congress/</link>
+		
+		<dc:creator><![CDATA[BBF]]></dc:creator>
+		<pubDate>Tue, 24 Nov 2026 18:59:28 +0000</pubDate>
+				<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4706</guid>
+
+					<description><![CDATA[<p>The British Baseball Federation Annual General Meeting and Congress took place this past weekend in Leicester, with thirty-eight member clubs and one life member in attendance. Saturday’s Congress included presentations and Q&#38;A sessions with GB Baseball, BBF Officials, the Senior League Committee and Youth and Development. There was much discussion over the weekend about the<a href="https://britishbaseball.org.uk/new-leadership-and-future-direction-headline-bbf-agm-and-congress/">Continue reading <span class="sr-only">"New leadership and future direction headline BBF AGM and Congress"</span></a></p>
+<p>The post <a href="https://britishbaseball.org.uk/new-leadership-and-future-direction-headline-bbf-agm-and-congress/">New leadership and future direction headline BBF AGM and Congress</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">The British Baseball Federation Annual General Meeting and Congress took place this past weekend in Leicester, with thirty-eight member clubs and one life member in attendance.</p>
+
+
+
+<p class="wp-block-paragraph">Saturday’s Congress included presentations and Q&amp;A sessions with GB Baseball, BBF Officials, the Senior League Committee and Youth and Development.</p>
+
+
+
+<p class="wp-block-paragraph">There was much discussion over the weekend about the future of the national governing body, with One Organisation potentially taking responsibility for running baseball and softball in the UK in 2027. The One Org Integration Committee, made up of members of BSUK, BBF and BSF, gave a presentation on the progress of talks, as well as fielding questions from BBF members.</p>
+
+
+
+<p class="wp-block-paragraph">Sunday’s AGM included fifteen motions for discussion (results below), as well as elections for seven Board positions.</p>
+
+
+
+<p class="wp-block-paragraph">Mark Harrison (Secretary), Elizabeth Carrol (Treasurer), Mark Bonney (Development Official), Glenn Taylor (Youth Affiliated League Commissioner), Dave Becker (Officials Commissioner) and Bob Rowe (Coaches Commissioner) were all voted in by the membership, with Alex Musil taking over as President from Richard Evans, who stood down after his two-year tenure.</p>
+
+
+
+<p class="wp-block-paragraph"><em>“I&#8217;m excited to join the BBF Board alongside a number of new volunteers who will no doubt bring new perspectives to our governing body,”</em> said Alex Musil. <em>“We have a lot of work ahead as we collaborate on the OneOrg plan and follow through on the critical motions passed at the AGM. I&#8217;d like to thank our outgoing President, Richard Evans, and Development Official, Lee Manning, for their service and dedication to the entire British baseball community as board members.”</em></p>
+
+
+
+<p class="wp-block-paragraph">Life membership was also awarded to Doris Hocking, who was instrumental in the creation of both the Women’s Baseball League and the GB Women’s Baseball Team.</p>
+
+
+
+<p class="wp-block-paragraph">The new Board will now focus on strengthening and growing British baseball on behalf of its members as we work towards One Organisation.</p>
+
+
+
+<h3 class="wp-block-heading">2026 AGM <strong>Motion &amp; Nomination Results</strong></h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Constitutional Amendments and Motions<br></strong>NB:- The order was changed from the list in the AGM Agenda to allow for the Acting Treasurer to deal with his issues first which was agreed, the motion numbers are left the same but this list represents the order of the motions as they were voted on.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Votes in the Room at the beginning – 102</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 11 Revise the BBFs Financial Governance Framework (Updated)</strong></p>
+
+
+
+<p class="wp-block-paragraph">Proposer: LYBL &amp; Croydon<br>Result – This motion was withdrawn by LYBL</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 12 &#8211; BBF Audit Obligations</strong><br>Proposer: LYBL &amp; Croydon<br><br>Vote:<br>In Favour: 94<br>Against: 5<br>Abstain: 3<br><br>Result: PASSED – An Audit will be undertaken of the accounts by the new board.</p>
+
+
+
+<p class="wp-block-paragraph"><strong><em>Baseball Softball Gwalia left the room and did not return – Votes in the room reduced to 101.</em></strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 1: Constitutional Corrections, Housekeeping &amp; Consolidation</strong><br>Proposer: BBF BOARD<br><br>Vote<br>In Favour: 101<br>Against: 0<br>Abstain: 0<br><br>Result: PASSED<br></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 2: Creation of a Women’s Commissioner &amp; Commercial Officer</strong><br>Proposer: BBF BOARD</p>
+
+
+
+<p class="wp-block-paragraph">Vote:<br>In Favour: 39<br>Against: 30<br>Abstain: 31<br>Not Voted: 1<br><br>Result: PASSED</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 3: Consistent Titles for Officers &amp; Commissioners</strong><br>Proposer: BBF BOARD</p>
+
+
+
+<p class="wp-block-paragraph">Discussion: None<br>Vote:<br>In Favour: 100<br>Against: 0<br>Abstain: 1</p>
+
+
+
+<p class="wp-block-paragraph">Result: PASSED</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 4 Staggered Election Cycle for Board Officials</strong><br>Proposer: BBF Board<br><br>Vote:<br>In Favour: 76<br>Against: 25<br>Abstain: 0</p>
+
+
+
+<p class="wp-block-paragraph">Result: PASSED</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 5 Election of Unopposed Board Officials En Bloc</strong><br>Proposer: BBF Board<br><br>Vote:<br>In Favour: 43<br>Against: 49<br>Abstain: 8<br>Not Voted: 1</p>
+
+
+
+<p class="wp-block-paragraph">Result: FAILED</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 6 Secure Electronic Voting at General Meetings</strong><br>Proposer: BBF Board</p>
+
+
+
+<p class="wp-block-paragraph">Vote:&nbsp;<br>In Favour: 100&nbsp;<br>Against: 0<br>Abstain: 1<br><br>Result: PASSED</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Result Motion 7 Online Extraordinary General Meetings</strong><br>Proposer: BBF Board<br><br>Vote:<br>In Favour: 90<br>Against: 0<br>Abstain: 11<br><br>Result: PASSED</p>
+
+
+
+<p class="wp-block-paragraph"><strong><em>Brighton LEFT the room and all votes following exclude them removing 5 votes from the room. – Votes in Room now 96</em></strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 8 Protection Following an Unsuccessful Motion of Removal</strong><br>Proposer: BBF Board</p>
+
+
+
+<p class="wp-block-paragraph">Vote:<br>In Favour: 25<br>Against: 70<br>Abstain: 1</p>
+
+
+
+<p class="wp-block-paragraph">Result: FAILED</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 9 One Org Discussions</strong><br>Proposer: BBF Board</p>
+
+
+
+<p class="wp-block-paragraph">Vote:<br>In Favour: 86<br>Against: 5<br>Abstain: 5</p>
+
+
+
+<p class="wp-block-paragraph">Result: PASSED<br></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 13 – Vote on One Org Proposals</strong><br>Proposer: Greenwich, Birmingham, London Archers, London Mets</p>
+
+
+
+<p class="wp-block-paragraph">Vote:<br>In Favour: 96<br>Against: 0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>Abstain: 0<br><br>Result &#8211; PASSED</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 10 Procedure for Member &#8211; Requisitioned EGM’s</strong><br>Proposer: London Mets &amp; Bristol Baseball Club</p>
+
+
+
+<p class="wp-block-paragraph">Motion Withdrawn</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Motion 14 – Board Member Limit per Club</strong><br>Proposer: Greenwich, Birmingham, London Archers, London Mets</p>
+
+
+
+<p class="wp-block-paragraph">Vote:<br>In Favour: 85<br>Against: 0<br>Abstain: 11</p>
+
+
+
+<p class="wp-block-paragraph">Result : PASSED<br><br><strong>Motion 15 – Board Conflict of Interest</strong><br>Proposer: Greenwich, Birmingham, London Archers, London Mets</p>
+
+
+
+<p class="wp-block-paragraph">Vote:<br>In Favour: 75<br>Against: 19<br>Abstain: 2</p>
+
+
+
+<p class="wp-block-paragraph">Result Passed</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Board Elections</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>President:</strong></p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Candidate</strong></td><td><strong>Votes</strong></td></tr><tr><td>Alex Musli</td><td><strong>75</strong></td></tr><tr><td>Decline Candidate</td><td><strong>9</strong></td></tr><tr><td>Abstain</td><td><strong>11</strong></td></tr><tr><td>Did not Vote&nbsp;</td><td><strong>1</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>Alex Musli is Elected to the Position of BBF President.</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Secretary:</strong></p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Candidate</strong></td><td><strong>Votes</strong></td></tr><tr><td>Mark Harrison</td><td><strong>94</strong></td></tr><tr><td>Decline Candidate</td><td><strong>1</strong></td></tr><tr><td>Abstain</td><td><strong>1</strong></td></tr><tr><td>Did not Vote&nbsp;</td><td><strong>0</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>Mark Harrison is Elected to the Position of BBF Secretary.</strong><strong></strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Treasurer:</strong></p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Candidate</strong></td><td><strong>Votes</strong></td></tr><tr><td>Elizabeth Carroll</td><td><strong>78</strong></td></tr><tr><td>Decline Candidate</td><td><strong>9</strong></td></tr><tr><td>Abstain</td><td><strong>8</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>Elizabeth Carroll is Elected to the Position of BBF Treasurer</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Development Commissioner:</strong></p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Candidate</strong></td><td><strong>Votes</strong></td></tr><tr><td>Mark Bonney</td><td><strong>70</strong></td></tr><tr><td>Decline Candidate</td><td><strong>23</strong></td></tr><tr><td>Abstain</td><td><strong>3</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>Mark Bonney is Elected to the Position of BBF Development Commissioner</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Youth Commissioner:</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Only clubs with Youth Teams get votes.</strong></p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Candidate</strong></td><td><strong>Votes</strong></td></tr><tr><td>Glenn Taylor</td><td><strong>22</strong></td></tr><tr><td>Decline Candidate</td><td><strong>10</strong></td></tr><tr><td>Abstain</td><td><strong>5</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>Glenn Taylor is Elected to the Position of BBF Youth Commissioner</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>97 Votes present in the room after this point</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Official Commissioner:</strong></p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Candidate</strong></td><td><strong>Votes</strong></td></tr><tr><td>David Becker</td><td><strong>64</strong></td></tr><tr><td>David Mazzocco</td><td><strong>26</strong></td></tr><tr><td>Decline Candidate</td><td><strong>1</strong></td></tr><tr><td>Abstain</td><td><strong>6</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>David Becker is Elected to the Position of BBF Officials Commissioner</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Coaches Commissioner:</strong></p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Candidate</strong></td><td><strong>Votes</strong></td></tr><tr><td>Bob Rowe</td><td><strong>94</strong></td></tr><tr><td>Decline Candidate</td><td><strong>0</strong></td></tr><tr><td>Abstain</td><td><strong>3</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>Bob Rowe is Elected to the Position of BBF Coaches Commissioner</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Proposal of Life Membership – Amanda “Doris” Hocking</strong></p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Candidate</strong></td><td><strong>Votes</strong></td></tr><tr><td>Doris Hocking</td><td><strong>78</strong></td></tr><tr><td>Decline Candidate</td><td><strong>8</strong></td></tr><tr><td>Abstain</td><td><strong>10</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>Doris Hocking hereby receives life membership of the BBF.</strong></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+<p>The post <a href="https://britishbaseball.org.uk/new-leadership-and-future-direction-headline-bbf-agm-and-congress/">New leadership and future direction headline BBF AGM and Congress</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Great Britain Baseball Places Eighth At WBSC U23 Baseball World Cup; Best World Cup Finish in Programme’s Modern History</title>
+		<link>https://britishbaseball.org.uk/great-britain-baseball-u23-2026-world-cup-recap/</link>
+		
+		<dc:creator><![CDATA[Chris Knoblock]]></dc:creator>
+		<pubDate>Fri, 20 Nov 2026 18:50:37 +0000</pubDate>
+				<category><![CDATA[GB]]></category>
+		<category><![CDATA[GB 23U]]></category>
+		<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[GBR Baseball]]></category>
+		<category><![CDATA[Great Britain Baseball]]></category>
+		<category><![CDATA[U23]]></category>
+		<category><![CDATA[World Cup]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4693</guid>
+
+					<description><![CDATA[<p>Great Britain Baseball’s U23 team achieved the programme’s best World Cup finish in the modern era, and the second-best World Cup finish since winning the 1938 World Championship with an eighth place at the 2026 WBSC U23 Baseball World Cup presented by RAXUS in Nicaragua.</p>
+<p>The post <a href="https://britishbaseball.org.uk/great-britain-baseball-u23-2026-world-cup-recap/">Great Britain Baseball Places Eighth At WBSC U23 Baseball World Cup; Best World Cup Finish in Programme’s Modern History</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Great Britain Baseball’s U23 team achieved the programme’s best World Cup finish in the modern era, and the second-best World Cup finish since winning the 1938 World Championship with an eighth place at the <a href="https://www.wbsc.org/en/events/2026-vi-wbsc-u-23-baseball-world-cup/home">2026 WBSC U23 Baseball World Cup presented by RAXUS</a> in Nicaragua.</p>
+
+
+
+<p class="wp-block-paragraph">Playing in Group B, Great Britain’s first contest saw the reigning European Champions take the world-ranked number one team, <a href="https://britishbaseball.org.uk/great-britain-japan-u23-open-world-cup-26/">Japan, to extra innings</a> before dropping their second game to the <a href="https://britishbaseball.org.uk/venezuela-gbr-u23-wc-2026/">eventual tournament winners Venezuela</a>. However, Great Britain bounced back from the early defeats with <a href="https://britishbaseball.org.uk/gbr-rsa-2026-u23-wc/">a win over South Africa</a>, and, following a tough <a href="https://britishbaseball.org.uk/gbr-kor-u23-world-cup-2026/">defeat to South Korea</a>, achieved the programme’s <a href="https://britishbaseball.org.uk/u23-world-cup-gbr-cub-2026/">first-ever win over Cuba</a> in a 6-4, eight inning thriller.</p>
+
+
+
+<p class="wp-block-paragraph">Advancing to the placement round, Great Britain continued to make history, <a href="https://britishbaseball.org.uk/gbr-panama-u23-2026/">defeating Panama for the first time</a>, before finishing the tournament with hard-fought games against <a href="https://britishbaseball.org.uk/great-britain-u23s-fallgbr-nca-placement-u23-2026wc/">Nicaragua</a> and European rivals <a href="https://britishbaseball.org.uk/gbr-cze-u23-world-cup-2026/">Czechia</a>. Great Britain finished the tournament 3-5 overall, and &#8211; thanks to their victory over Panama &#8211; takes home the eighth spot in the final standings.</p>
+
+
+
+<p class="wp-block-paragraph">The eighth-place finish comes just two years after Great Britain finish 11<sup>th</sup> in their debut U23 Baseball World Cup and marks the best finish by a Great Britain Baseball team in a World Cup or equivalent event in the modern era. It is the second-best finish in a World Cup for Great Britain behind 1938, when Great Britain’s Senior team defeated the United States four games to one for what is now considered the first Baseball World Championship.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Jake Lambdin</strong>, Great Britain’s U23 Captain for the last three years, was named the Most Outstanding Defensive Player of the tournament while <strong>Jackson Kraemer</strong> led the Great Britain offense with a .565 batting average, good for fifth overall. <strong>Zac Sohosky</strong> registered 12 strikeouts across 8.2 innings of work, the seventh best amongst all tournament pitchers.</p>
+
+
+
+<p class="wp-block-paragraph">“I look back on our world cup campaign with an overwhelming sense pride,” said Manager <strong>Jonathon Cramman</strong>. “The entire delegation worked diligently everyday and fought like crazy for every scrap of value. A big thank you to <strong>Paul Stodart</strong>, <strong>Conor Brooks</strong>, my players, my staff and <strong>Andy Brown</strong> for helping create more U23 history.”</p>
+
+
+
+<p class="wp-block-paragraph">“The success of the U23s in Nicaragua continues the positive trajectory that the programme has been on for the last five years and has helped achieve the highest-ever WBSC World Ranking for Great Britain Baseball at 17,” added Performance Director <strong>Gary</strong> <strong>Anderson</strong>. “The athletes and staff should be very proud of their hard work in a challenging environment. As high-level competitions like the U23 World Cup become more commonplace, it is very encouraging to see that the that Great Britain can not only compete, but succeed at an elite level.”</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain’s next international competition takes place next week as the Senior National Team will take part in the <a href="https://www.wbsc.org/en/events/2026-wbsc-premier12-2027-zhongshan-qualifier/home">WBSC Premier12 Qualifier presented by RAXUS in Zhongshan, China</a>. Serving as the first stage of Great Britain’s path to the <a href="https://la28.org/en/games-plan/olympics/baseball.html">LA 2028 Olympic Games</a>, the top two teams from the qualifier between China, Nicaragua, Czechia and GBR will advance to the Premier12 tournament in November 2027.</p>
+
+
+
+<p class="wp-block-paragraph">The Premier12 will serve as the Olympic qualifier for the highest-placed team from Asia, along with the highest-placed team from either Oceania or Europe, with the United States (hosts), Venezuela and the Dominican Republic (World Baseball Classic) having punched their spots already. The final LA 2028 Olympic spot will be determined at a Final Qualifying Tournament, to take place no later than March 2028 and featuring the top two teams from the 2027 European Championship, among others.</p>
+
+
+
+<p class="wp-block-paragraph">For the latest news and notes from GB Baseball at the 2026 U23 Baseball World Cup and more, make sure to follow Great Britain Baseball on Facebook, gb_baseball on X (formerly Twitter) and Instagram, TikTok at @gbbaseball, and on the British Baseball Federation Website, britishbaseball.org.uk.</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="819" height="1024" src="https://britishbaseball.org.uk/wp-content/uploads/2026/11/world-cup-819x1024.jpg" alt="" class="wp-image-4698" srcset="https://britishbaseball.org.uk/wp-content/uploads/2026/11/world-cup-819x1024.jpg 819w, https://britishbaseball.org.uk/wp-content/uploads/2026/11/world-cup-240x300.jpg 240w, https://britishbaseball.org.uk/wp-content/uploads/2026/11/world-cup-768x960.jpg 768w, https://britishbaseball.org.uk/wp-content/uploads/2026/11/world-cup-1229x1536.jpg 1229w, https://britishbaseball.org.uk/wp-content/uploads/2026/11/world-cup-1638x2048.jpg 1638w, https://britishbaseball.org.uk/wp-content/uploads/2026/11/world-cup-scaled.jpg 2048w" sizes="(max-width: 819px) 100vw, 819px" /></figure>
+<p>The post <a href="https://britishbaseball.org.uk/great-britain-baseball-u23-2026-world-cup-recap/">Great Britain Baseball Places Eighth At WBSC U23 Baseball World Cup; Best World Cup Finish in Programme’s Modern History</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Great Britain drops back and forth battle to Czechia to finish historic U23 World Cup run</title>
+		<link>https://britishbaseball.org.uk/gbr-cze-u23-world-cup-2026/</link>
+		
+		<dc:creator><![CDATA[Chris Knoblock]]></dc:creator>
+		<pubDate>Sun, 15 Nov 2026 02:49:15 +0000</pubDate>
+				<category><![CDATA[GB]]></category>
+		<category><![CDATA[GB 23U]]></category>
+		<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[GBR Baseball]]></category>
+		<category><![CDATA[Great Britain Baseball]]></category>
+		<category><![CDATA[U23]]></category>
+		<category><![CDATA[World Cup]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4681</guid>
+
+					<description><![CDATA[<p>Great Britain concluded their run at the U23 World Cup with a 5-4 defeat at the hands of rivals Czechia - but finished with their best ever placement at a World Cup event.</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-cze-u23-world-cup-2026/">Great Britain drops back and forth battle to Czechia to finish historic U23 World Cup run</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="m-auto mb-6 w-full max-w-3xl scoreboard-card">
+	<!-- Scoreboard Header -->
+	<div class="scoreboard-header bg-gb-blue-500">
+		<span class="inline-flex items-center gap-2">
+			<svg class="h-4 w-4 text-bbf-red" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path></svg>
+					</span>
+		<span class="rounded bg-bbf-red px-2 py-0.5 text-[10px] font-black tracking-widest text-white">FINAL</span>
+	</div>
+
+	<!-- Scoreboard Table Headers -->
+	<div class="grid grid-cols-12 gap-2 border-b border-slate-100 bg-slate-50/50 px-5 py-2 text-center text-xs font-bold uppercase tracking-wider text-slate-500">
+		<div class="col-span-6 text-left">Teams</div>
+		<div class="col-span-2">Runs</div>
+		<div class="col-span-2">Hits</div>
+		<div class="col-span-2">Errors</div>
+	</div>
+
+	<!-- Scoreboard Rows -->
+	<div class="divide-y divide-slate-100 bg-white">
+		<!-- Away Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2025/08/czechia.png" alt="Czechia" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Czechia</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">5</div>
+				<div class="scoreboard-stat-val">6</div>
+				<div class="scoreboard-stat-val">0</div>
+			</div>
+		</div>
+
+		<!-- Home Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2025/08/gb-1.png" alt="Great Britain" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Great Britain</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">4</div>
+				<div class="scoreboard-stat-val">5</div>
+				<div class="scoreboard-stat-val">3</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Scoreboard Footer Link Details -->
+			<div class="scoreboard-footer">
+									        
+				<a href="https://www.wbsc.org/en/events/2026-vi-wbsc-u-23-baseball-world-cup/schedule-and-results/box-score/202466" class="scoreboard-link">
+					Box Score
+					<svg class="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+				</a>
+					</div>
+	</div>
+
+
+
+<p class="has-text-align-center wp-block-paragraph"><em>Photo: Paul Stodart</em></p>
+
+
+
+<p class="wp-block-paragraph">Great Britain concluded their run at the <a href="https://www.wbsc.org/en/events/2026-vi-wbsc-u-23-baseball-world-cup/home">2026 WBSC U23 Baseball World Cup presented by RAXUS</a> with a back and forth 5-4 defeat at the hands of rivals Czechia. The European Championship rematch from August 2025 saw Great Britain pitching strike out 12, while captain <strong>Jake Lambdin</strong> and <strong>Jackson Kraemer</strong> both homered in the loss.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Zac Sohosky</strong> got his second start of the tournament for Great Britain, and after working out of trouble in the first, his captain gave him the lead. Lambdinhammered the first pitch he saw to lead off the first with a home run and GBR led 1-0.</p>
+
+
+
+<p class="wp-block-paragraph">Sohosky struck out the side in the second but ran into trouble in the third. While tallying 6 strikeouts through the first seven outs, the lefty laboured in the third, allowing three runs – aided by a pair of errors – before giving way to <strong>Andrew Campbell</strong> with the bases loaded. He induced a grounder to <strong>Cole LeClair</strong> that ended the inning, but Great Britain trailed, 3-1.</p>
+
+
+
+<p class="wp-block-paragraph">GBR battled back in the home half. <strong>Will Cresswell</strong> singled and <strong>Andrew Johnston</strong> walked, before Lambdin replaced Cresswell on the basepaths thanks to a fielder’s choice. <strong>Charlie Collins</strong> singled and <strong>Sean Bejammin</strong>’s fly to centre scored Johnston to narrow the deficit. Czechia went to their bullpen and escaped without further damage, and the score after three innings was 3-2 to the Czechs.</p>
+
+
+
+<p class="wp-block-paragraph">Campbell returned to the mound in the fourth and worked around an error for a 1-2-3 inning, and Great Britain took the lead once again. A leadoff walk to LeClair brought Jackson Kraemer to the plate, and he blasted a pitch over the left field wall to give the Brits a 4-3 advantage.</p>
+
+
+
+<p class="wp-block-paragraph">A video review assisted in a clean inning for Campbell and Czechia returned the favour to send the game to the sixth, when the Czech side took the lead again. A leadoff single and a one out, two-run home run by Matouš Bubeník put Czechia up 5-4. A scoreless sixth for Great Britain followed by reliever <strong>Zac Colletti</strong> hurling one of his own set GBR up for another come-from-behind victory, and Johnston led off the frame with a walk to put the tying run aboard.With <strong>Will Kraemer</strong> running at first, Lambdin walked, and Czechia called on Ondřej Vostatek from the bullpen with the winning run at first. Vostatek induced a double play off the bat of <strong>Charlie Collins</strong>, who would reach, and Benjamin’s singled to short to put runners back at first and second, but <strong>Walker Selley</strong> struck out on the ninth pitch of his at-bat to end the game.</p>
+
+
+
+<p class="wp-block-paragraph">The eighth-place finish is the best finish by any Great Britain team at a World Cup event in the modern era, and the second-best ever finish behind Great Britain’s World Championship in 1938 in what is now regarded as the first-ever Baseball World Cup. The U23 World Cup in Nicaragua will conclude tomorrow.</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain’s next international competition takes place in just over 10 days’ time as the Senior National Team will take part in the <a href="https://www.wbsc.org/en/events/2026-wbsc-premier12-2027-zhongshan-qualifier/home">WBSC Premier12 Qualifier presented by RAXUS in Zhongshan</a>, China. Serving as the first stage of Great Britain’s path to the LA 2028 Olympic Games, the top two teams from the qualifier between China, Nicaragua, Czechia and GBR will advance to the Premier12 in November 2027.</p>
+
+
+
+<p class="wp-block-paragraph">The Premier12 will serve as the Olympic qualifier for the highest-placed team from Asia, along with the highest-placed team from either Oceania or Europe, with the United States (hosts), Venezuela and the Dominican Republic (World Baseball Classic) having punched their spots already. The final LA 2028 Olympic spot will be determined at a Final Qualifying Tournament, the details of which are yet be announced.</p>
+
+
+
+<p class="wp-block-paragraph">For the latest news and notes from the Premier12 Qualifier and beyond, make sure to follow Great Britain Baseball on Facebook, gb_baseball on X (formerly Twitter) and Instagram, TikTok at @gbbaseball, and on the British Baseball Federation Website, britishbaseball.org.uk.</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-cze-u23-world-cup-2026/">Great Britain drops back and forth battle to Czechia to finish historic U23 World Cup run</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Great Britain U23s fall to Nicaragua in Placement Round</title>
+		<link>https://britishbaseball.org.uk/great-britain-u23s-fallgbr-nca-placement-u23-2026wc/</link>
+		
+		<dc:creator><![CDATA[Chris Knoblock]]></dc:creator>
+		<pubDate>Sat, 14 Nov 2026 02:27:50 +0000</pubDate>
+				<category><![CDATA[GB]]></category>
+		<category><![CDATA[GB 23U]]></category>
+		<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[GBR]]></category>
+		<category><![CDATA[GBR Baseball]]></category>
+		<category><![CDATA[Great Britain Baseball]]></category>
+		<category><![CDATA[U23]]></category>
+		<category><![CDATA[World Cup]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4675</guid>
+
+					<description><![CDATA[<p>Photo: WBSC In a hard-fought battle against host nation Nicaragua, Great Britain’s U23 side fell 1-0 at the WBSC U23 Baseball World Cup presented by RAXUS. After a scoreless first, Nicaragua opened the scoring in the second. A throwing error led to the hosts’ first tally of the day, but GBR starter Quinn Allen was<a href="https://britishbaseball.org.uk/great-britain-u23s-fallgbr-nca-placement-u23-2026wc/">Continue reading <span class="sr-only">"Great Britain U23s fall to Nicaragua in Placement Round"</span></a></p>
+<p>The post <a href="https://britishbaseball.org.uk/great-britain-u23s-fallgbr-nca-placement-u23-2026wc/">Great Britain U23s fall to Nicaragua in Placement Round</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="m-auto mb-6 w-full max-w-3xl scoreboard-card">
+	<!-- Scoreboard Header -->
+	<div class="scoreboard-header bg-gb-blue-500">
+		<span class="inline-flex items-center gap-2">
+			<svg class="h-4 w-4 text-bbf-red" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path></svg>
+			14 November 2026		</span>
+		<span class="rounded bg-bbf-red px-2 py-0.5 text-[10px] font-black tracking-widest text-white">FINAL</span>
+	</div>
+
+	<!-- Scoreboard Table Headers -->
+	<div class="grid grid-cols-12 gap-2 border-b border-slate-100 bg-slate-50/50 px-5 py-2 text-center text-xs font-bold uppercase tracking-wider text-slate-500">
+		<div class="col-span-6 text-left">Teams</div>
+		<div class="col-span-2">Runs</div>
+		<div class="col-span-2">Hits</div>
+		<div class="col-span-2">Errors</div>
+	</div>
+
+	<!-- Scoreboard Rows -->
+	<div class="divide-y divide-slate-100 bg-white">
+		<!-- Away Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2026/11/images.png" alt="Nicaragua" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Nicaragua</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">1</div>
+				<div class="scoreboard-stat-val">1</div>
+				<div class="scoreboard-stat-val">0</div>
+			</div>
+		</div>
+
+		<!-- Home Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2025/08/gb-1.png" alt="Great Britain" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Great Britain</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">0</div>
+				<div class="scoreboard-stat-val">3</div>
+				<div class="scoreboard-stat-val">1</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Scoreboard Footer Link Details -->
+			<div class="scoreboard-footer">
+									        
+				<a href="https://www.wbsc.org/en/events/2026-vi-wbsc-u-23-baseball-world-cup/schedule-and-results/box-score/202460" class="scoreboard-link">
+					Box Score
+					<svg class="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+				</a>
+					</div>
+	</div>
+
+
+
+<p class="has-text-align-center wp-block-paragraph"><em>Photo: WBSC</em></p>
+
+
+
+<p class="wp-block-paragraph">In a hard-fought battle against host nation Nicaragua, Great Britain’s U23 side fell 1-0 at the WBSC U23 Baseball World Cup presented by RAXUS.</p>
+
+
+
+<p class="wp-block-paragraph">After a scoreless first, Nicaragua opened the scoring in the second. A throwing error led to the hosts’ first tally of the day, but GBR starter <strong>Quinn Allen</strong> was able to retire the side and keep the deficit at one. Great Britain were unable to score in the second, and <strong>Tommy Flaherty</strong> took over on the mound in the third, with a <strong>Cole Leclair</strong> double play erasing a walk.</p>
+
+
+
+<p class="wp-block-paragraph">GBR would get their first hits of the game in the home half of the third. A one-out single by <strong>Jackson Kraemer</strong>, who was replaced by <strong>Royce Clayton Jr.</strong> following a fielder’s choice, and a <strong>Jake Lambdin</strong> single put two runners on, but Great Britain literally ran into trouble. On a stolen base by of Lambdin, Clayton broke for home, and Nicaragua’s Nelson Lopez threw home to beat him, ending the inning and keeping the home side off the board.</p>
+
+
+
+<p class="wp-block-paragraph">Another Leclair double play got Flaherty out of trouble in the fourth, and Nicaraguan starter Samuel Guadamuz retired the side in order to send the game to the fifth, with Flaherty spinning a perfect frame of his own. Nicaragua went to the bullpen, and new pitcher Francisco Robleto hit Leclair to start the inning. He stole second with one out, but was stranded there as the fifth came to a close.</p>
+
+
+
+<p class="wp-block-paragraph">In the sixth, Flaherty gave way to <strong>Zac Colletti</strong> with one out and a runner at second, and while another would reach, Colletti was able to slam the door. Great Britain faced new Nicaraguan pitcher Derek Loaisiga, who retired the Brits in order to end the frame and send the game to the seventh, where Colletti worked around a lone baserunner to keep the deficit at one. Facing Nestor Castellon, <strong>Tucker Stockman</strong> worked a one-out walk. Pinch runner <strong>Will Kraemer</strong> was picked off first – confirmed by video review – and with two down LeClair reached on an infield hit. With the tying run at first, <strong>Walker Selley</strong></p>
+
+
+
+<p class="wp-block-paragraph">Great Britain is now 3-1 in the Placement Round (with the results against other Placement Round teams carried over from the Opening Round) and will have the best placement of any Great Britain World Cup team of the modern era.</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain wraps up play from the U23 Baseball worlds Cup with a rematch of the 2025 U23 European Championship game against Czechia at Estadio Rigoberto López Pérez, León. First pitch will take place at 00:00 GMT on 15 November (18:00 on 14 November in Nicaragua). The 2026 WBSC U23 Baseball World Cup can be watched on gametime.sport or for FREE on DAZN in the UK. &nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">For the latest news and notes from the 2026 WBSC U23 Baseball World Cup, the Premier12 Qualifier and more, make sure to follow Great Britain Baseball on Facebook, gb_baseball on X (formerly Twitter) and Instagram, TikTok at @gbbaseball, and on the British Baseball Federation Website, britishbaseball.org.uk.</p>
+<p>The post <a href="https://britishbaseball.org.uk/great-britain-u23s-fallgbr-nca-placement-u23-2026wc/">Great Britain U23s fall to Nicaragua in Placement Round</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Offense powers Great Britain past Panama to open U23 World Cup Placement Round</title>
+		<link>https://britishbaseball.org.uk/gbr-panama-u23-2026/</link>
+		
+		<dc:creator><![CDATA[Chris Knoblock]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 21:49:26 +0000</pubDate>
+				<category><![CDATA[GB]]></category>
+		<category><![CDATA[GB 23U]]></category>
+		<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[GBR]]></category>
+		<category><![CDATA[GBR Baseball]]></category>
+		<category><![CDATA[Great Britain Baseball]]></category>
+		<category><![CDATA[U23]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4670</guid>
+
+					<description><![CDATA[<p>Great Britain scored a tournament-high 11 runs, including five in the fifth inning, and both Charlie Collins and Jake Lambdin homered as Great Britain opened the Placement Round with a resounding 11-7 win over Panama at the 2026 WBSC U23 Baseball World Cup</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-panama-u23-2026/">Offense powers Great Britain past Panama to open U23 World Cup Placement Round</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="m-auto mb-6 w-full max-w-3xl scoreboard-card">
+	<!-- Scoreboard Header -->
+	<div class="scoreboard-header bg-gb-blue-500">
+		<span class="inline-flex items-center gap-2">
+			<svg class="h-4 w-4 text-bbf-red" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path></svg>
+			12 November 2026		</span>
+		<span class="rounded bg-bbf-red px-2 py-0.5 text-[10px] font-black tracking-widest text-white">FINAL</span>
+	</div>
+
+	<!-- Scoreboard Table Headers -->
+	<div class="grid grid-cols-12 gap-2 border-b border-slate-100 bg-slate-50/50 px-5 py-2 text-center text-xs font-bold uppercase tracking-wider text-slate-500">
+		<div class="col-span-6 text-left">Teams</div>
+		<div class="col-span-2">Runs</div>
+		<div class="col-span-2">Hits</div>
+		<div class="col-span-2">Errors</div>
+	</div>
+
+	<!-- Scoreboard Rows -->
+	<div class="divide-y divide-slate-100 bg-white">
+		<!-- Away Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2026/11/Flag_of_Panama.svg_.webp" alt="Panama" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Panama</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">7</div>
+				<div class="scoreboard-stat-val">9</div>
+				<div class="scoreboard-stat-val">1</div>
+			</div>
+		</div>
+
+		<!-- Home Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2025/09/gb-footer.png" alt="Great Britain" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Great Britain</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">11</div>
+				<div class="scoreboard-stat-val">11</div>
+				<div class="scoreboard-stat-val">2</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Scoreboard Footer Link Details -->
+			<div class="scoreboard-footer">
+									        
+				<a href="https://www.wbsc.org/en/events/2026-vi-wbsc-u-23-baseball-world-cup/schedule-and-results/box-score/212202" class="scoreboard-link">
+					Box Score
+					<svg class="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+				</a>
+					</div>
+	</div>
+
+
+
+<p class="has-text-align-center wp-block-paragraph"><em>Photo: WBSC</em></p>
+
+
+
+<p class="has-text-align-left wp-block-paragraph">Great Britain scored a tournament-high 11 runs, including five in the fifth inning, and both <strong>Charlie Collins</strong> and <strong>Jake Lambdin</strong> homered as Great Britain opened the Placement Round with a resounding 11-7 win over Panama at the 2026 WBSC U23 Baseball World Cup presented by RAXUS. With the win, and the victories carried over from the Opening Round, Great Britain takes a 3-0 record into their final two contests of the tournament, ensuring a best-ever World Cup finish for the programme.</p>
+
+
+
+<p class="wp-block-paragraph">Panama got on the scoreboard first with help from a GB miscue. With two out and runners on second and third, a grounder to <strong>Cole LeClair</strong> was mishandled allowing both runners to score. GBR starter <strong>Ollie Duthie</strong> came right back to get the final out, but Great Britain trailed in the first. <strong>Collins</strong> would cut the lead in half with a long home run over the scoreboard in right with one out, his second long ball of the tournament, and <strong>Sean Benjamin</strong> followed with a single. <strong>Tucker Stockman</strong> walked to put two runners on, but Panamanian starter Ismael Velasco stranded them aboard. After the first, Panama led 2-1.</p>
+
+
+
+<p class="wp-block-paragraph">Duthie worked around a leadoff double to retire Panama in the second, and <strong>Quinn Allen</strong> walked to start off the home half of the inning. <strong>Jackson Kraemer</strong> bunted him to second, and <strong>Royce Clayton Jr.</strong> beat out a grounder to put a pair of runners on for <strong>Lambdin</strong>. The captain lofted and fourth pitch he saw into the first row of seats in right, and Great Britain led 4-2. Panama went to the bullpen and got out of the inning, but Great Britain had their first advantage of the game.</p>
+
+
+
+<p class="wp-block-paragraph">Panama stranded a pair of runners on in the third, and GBR extended their lead in the home half. A pair of walks to Stockman and Allen put runners on the corners for Kraemer, who singled to left for Great Britain’s 5<sup>th</sup> run of the day. Clayton followed with a single of his own to score Allen, and Great Britain had doubled their lead to four.</p>
+
+
+
+<p class="wp-block-paragraph">In the fourth, Duthie allowed a pair of baserunners before giving way to <strong>Cam Moore</strong> with two out. Moore walked the first batter he saw, then hit Ryan Burrows to force in a run, before Eduardo Tait singled on a ball down the line to first. Manager <strong>Jonathon Cramman</strong> summoned <strong>Miles Langhorne</strong> from the British bullpen, but another infield hit scored the fifth Panamanian run before <strong>Walker Selley</strong> handled a grounder at first to end the inning with Great Britain leading, 6-5.</p>
+
+
+
+<p class="wp-block-paragraph">Benjamin singled with one out in the bottom half of the fourth and with two out, LeClair walked and Selley reached on an infield hit to load the bases, but Panama escaped without any damage done and tied the game in the fifth. With two out and the bases loaded, pinch hitter Arod McKenzie singled home Edwin Hildago to knot the score at six as the game moved to the home half of the fifth.</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain struck back. A leadoff single by Kraemer followed by a Clayton double gave GBR the 7-6 advantage, and Panama went to their bullpen again. Lambdin would reach on a fielder’s choice – with Clayton safe at third on a late tag – and Collins laid down a bunt to score him for run number eight. Lambdin would score on a wild pitch followed by a passed ball, and both Benjamin and Stockman walked before another pitching change. LeClair greeted the new Panamanian arm with patience, working a walk himself, before Selley put a single back up the middle to score two more. Allen walked, Jackson Kraemer was hit by a pitch, and another pitching change took place, before Clayton was retired to end the frame. Five British runs had crossed the plate and Great Britain led, 11-6.</p>
+
+
+
+<p class="wp-block-paragraph">Langhorne returned to the mound and retired the Panamanian side in order = the first clean inning of the day – and Panama returned the favour to send the game to the seventh. Panama would load the bases to open the seventh and scored their seventh run of the day on an RBI groundout, but Langhorn struck out Yeremy Lezcano and Burrows to end the game and give Great Britain their second consecutive win over a North American opponent.</p>
+
+
+
+<p class="wp-block-paragraph">Stockman and Allen each walked three times in the contest, with 9 total free passes issued to Great Britain on the day. Jackson Kraemer and Benjamin also each stole a base, continuing Great Britain’s perfect record on the tournament.</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain continues placement round play against host Nicaragua at Estadio Rigoberto López Pérez, León, with first pitch taking place at 00:00 GMT on 14 November (18:00 on 13 November in Nicaragua). The 2026 WBSC U23 Baseball World Cup can be watched on gametime.sport or for FREE on DAZN in the UK.</p>
+
+
+
+<p class="wp-block-paragraph">For the latest news and notes from the 2026 WBSC U23 Baseball World Cup and more, make sure to follow Great Britain Baseball on Facebook, gb_baseball on X (formerly Twitter) and Instagram, TikTok at @gbbaseball, and on the British Baseball Federation Website, britishbaseball.org.uk.</p>
+<p>The post <a href="https://britishbaseball.org.uk/gbr-panama-u23-2026/">Offense powers Great Britain past Panama to open U23 World Cup Placement Round</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Great Britain secures 2nd win of 2026 U23 World Cup with Extra Inning Victory over Cuba</title>
+		<link>https://britishbaseball.org.uk/u23-world-cup-gbr-cub-2026/</link>
+		
+		<dc:creator><![CDATA[Chris Knoblock]]></dc:creator>
+		<pubDate>Tue, 10 Nov 2026 20:09:43 +0000</pubDate>
+				<category><![CDATA[GB]]></category>
+		<category><![CDATA[GB 23U]]></category>
+		<category><![CDATA[Home Page]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[GBR Baseball]]></category>
+		<category><![CDATA[U23]]></category>
+		<category><![CDATA[World Cup]]></category>
+		<guid isPermaLink="false">https://britishbaseball.org.uk/?p=4662</guid>
+
+					<description><![CDATA[<p>Great Britain secured their second win of the U23 Baseball World Cup 6-4 in the programme’s first-ever victory over Cuba. </p>
+<p>The post <a href="https://britishbaseball.org.uk/u23-world-cup-gbr-cub-2026/">Great Britain secures 2nd win of 2026 U23 World Cup with Extra Inning Victory over Cuba</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="m-auto mb-6 w-full max-w-3xl scoreboard-card">
+	<!-- Scoreboard Header -->
+	<div class="scoreboard-header bg-gb-blue-500">
+		<span class="inline-flex items-center gap-2">
+			<svg class="h-4 w-4 text-bbf-red" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path></svg>
+			10 November 2026		</span>
+		<span class="rounded bg-bbf-red px-2 py-0.5 text-[10px] font-black tracking-widest text-white">FINAL</span>
+	</div>
+
+	<!-- Scoreboard Table Headers -->
+	<div class="grid grid-cols-12 gap-2 border-b border-slate-100 bg-slate-50/50 px-5 py-2 text-center text-xs font-bold uppercase tracking-wider text-slate-500">
+		<div class="col-span-6 text-left">Teams</div>
+		<div class="col-span-2">Runs</div>
+		<div class="col-span-2">Hits</div>
+		<div class="col-span-2">Errors</div>
+	</div>
+
+	<!-- Scoreboard Rows -->
+	<div class="divide-y divide-slate-100 bg-white">
+		<!-- Away Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2025/08/gb-1.png" alt="Great Britain" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Great Britain</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">6</div>
+				<div class="scoreboard-stat-val">11</div>
+				<div class="scoreboard-stat-val">2</div>
+			</div>
+		</div>
+
+		<!-- Home Team Row -->
+		<div class="scoreboard-body group">
+			<div class="scoreboard-team-row">
+									<img decoding="async" src="https://britishbaseball.org.uk/wp-content/uploads/2026/11/CUBA.png" alt="Cuba" class="scoreboard-team-logo">
+								<span class="scoreboard-team-name text-sm sm:text-lg">Cuba</span>
+			</div>
+			<div class="scoreboard-stats-grid">
+				<div class="scoreboard-stat-val is-runs">4</div>
+				<div class="scoreboard-stat-val">6</div>
+				<div class="scoreboard-stat-val">2</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Scoreboard Footer Link Details -->
+			<div class="scoreboard-footer">
+									        
+				<a href="https://www.wbsc.org/en/events/2026-vi-wbsc-u-23-baseball-world-cup/schedule-and-results/box-score/202337" class="scoreboard-link">
+					Box Score
+					<svg class="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+				</a>
+					</div>
+	</div>
+
+
+
+<p class="has-text-align-center wp-block-paragraph"><em>Photo: WBSC</em></p>
+
+
+
+<p class="wp-block-paragraph">Great Britain secured their second win of the 2026 WBSC U23 Baseball World Cup presented by RAXUS with a hard-fought victory in extra innings over Cuba, 6-4. The win secures a fourth-place finish in Pool B for GBR, and the programme’s first-ever victory over Cuba.</p>
+
+
+
+<p class="wp-block-paragraph">Both teams traded perfect first innings, with the first base runner of the day coming with two outs in the top of the second when <strong>Jackson Kraemer</strong> walked. Kraemer stole second and reached third on a botched pickoff attempt by Cuban starter Jose Bermudez, and was followed by <strong>Quinn Allen</strong>, who worked a free pass of his own in a 14-pitch at-bat. With runners on the corners, Bermudez induced a groundout on the first pitch to <strong>Ollie Hogan</strong> to strand them both and end the frame.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Andrew Campbell</strong>, getting his first start for Great Britain, continued to deal with another perfect frame, and <strong>Jake Lambdin</strong> singled with one out in the third to give GBR their first hit of the contest. <strong>Charlie Collins</strong> was hit by Bermudez and <strong>Sean Benjamin</strong> reached on an error to load the bases for <strong>Tucker Stockman</strong>, whose first hit of the tournament brough home Lambdin for the first run of the contest. <strong>Cole LeClair</strong>’sblooper to centre scored Collins, but Bermudez – who finished the inning having thrown 77 pitches – managed to strike out the next two Brits to end the inning.</p>
+
+
+
+<p class="wp-block-paragraph">Campbell cruised through another perfect inning, adding a defensive gem as well, and <strong>Royce Clayton Jr</strong>. added to GBR’s lead in the fourth. With one out, Clayton blooped a ball to shallow centre, but Cuban outfielder Juan Perez caught a spike in the grass and fell allowing the ball to get over his head. Clayton sped around the bases for an inside-the-park home run and GBR led 3-0. Collins would walk and steal second – with a pitching change in between – Cuba would retire the side without further damage.</p>
+
+
+
+<p class="wp-block-paragraph">Campbell breezed through the fourth throwing just five pitches – and just 36 through four full frames – and Great Britain pressed the advantage. Stockman and Leclair whacked back-to-back singles, Kraemer was hit by a pitch to load the bases, and <strong>Quinn Allen</strong> tapped a ball back to the pitcher that couldn’t be fielded cleanly to extend the lead to 4-0, all without an out recorded<strong>.</strong> A pitching change for Cuba yielded results, however, and the side was retired without any further British runs.</p>
+
+
+
+<p class="wp-block-paragraph">Cuba’s first baserunner, and first hit, came to lead off home half of the fifth, and their first run followed shortly after on an RBI double by Hanyelo Videt, but he was stranded at second on a brilliant diving catch by Jackson Kraemer in centre to end the threat.</p>
+
+
+
+<p class="wp-block-paragraph">A quite sixth inning came and went for Great Britain and in the home half, Cuba reversed their fortunes. A leadoff single and a throwing error by Campbell put a runner at second, and a groundout followed by a Rafael de Jesus Alvarez RBI single brought home Cuba’s second run of the day. Another single spelled the end of the day for Campbell and manager <strong>Jonathon Cramman</strong> summoned <strong>Gavin Rigby</strong> from the British bullpen. Rigby walked the lone batter he faced before giving way to <strong>Zac Sohosky</strong>, GBR’s starter in the opener against Japan. The lefty registered a strikeout, but a bouncing ball up the middle off the bat of Frank Gonzalez tied the game at four. Videt reached on an error by Leclair to reload the bases, but he atoned by snagging a liner off the bat of Andrys Aguero to end the inning.</p>
+
+
+
+<p class="wp-block-paragraph">The Brits mounted a new campaign. Jackson Kraemer walked to lead off the seventh, prompting a pitching change for Cuba. Allen bunted him over to second, and pinch hitter <strong>Will Cresswell</strong> flew out to left for the second out, when Clayton beat the throw on a slow roller (confirmed by video review) to third to put runners on the corners and instigate another Cuban pitching change. GBR would be unable to convert, however, and the game moved to the bottom of the seventh.</p>
+
+
+
+<p class="wp-block-paragraph">Sohosky returned to the mound for Great Britain in the bottom of the seventh and dialled up the intensity, striking out the first two batters and inducing a grounder to Leclair to retire the side and extend the contest.</p>
+
+
+
+<p class="wp-block-paragraph">The game moved into extra innings with the tiebreak rule in effect – runners on first and second to start each inning, the previous two batters in the lineup – and Collins led off with a sacrifice bunt to move them both into scoring position. Cuba countered by intentionally walking Benjamin to load the bases, but Stockman singled through the left side to give GBR the lead again. Leclair followed by hammering a ball to right field to score Clayton, but Benjamin was thrown out at the plate for the second out and Cuba retired Jackson Kraemer to end the inning.</p>
+
+
+
+<p class="wp-block-paragraph">In the home half and with the tiebreak runners on first and second, Sohosky’s command betrayed him as he walked Leonardo Alarcon to load the bases. A calming visit by manager Cramman later, Sohosky struck out Yassel Izaguirre and induced a shallow fly out in foul ground to Collins for out number two, before a stellar play by Clayton sealed the victory for the British side.</p>
+
+
+
+<p class="wp-block-paragraph">Great Britain will now have a day off before opening play in the placement round and will await the remainder of today’s results to find out their opponents and game times starting on 12 November. The 2026 WBSC U23 Baseball World Cup can be watched on gametime.sport or for FREE on DAZN in the UK.</p>
+
+
+
+<p class="wp-block-paragraph">For the latest news and notes from the 2026 WBSC U23 Baseball World Cup and more, make sure to follow Great Britain Baseball on Facebook, gb_baseball on X (formerly Twitter) and Instagram, TikTok at @gbbaseball, and on the British Baseball Federation Website, britishbaseball.org.uk.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+<p>The post <a href="https://britishbaseball.org.uk/u23-world-cup-gbr-cub-2026/">Great Britain secures 2nd win of 2026 U23 World Cup with Extra Inning Victory over Cuba</a> appeared first on <a href="https://britishbaseball.org.uk">British Baseball Federation</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

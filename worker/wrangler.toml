@@ -1,0 +1,10 @@
+# Boxscore's source gateway (see src/index.ts). Free plan: 100,000 requests a day.
+name = "boxscore-proxy"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[vars]
+# The GitHub Pages site and local development (vite dev / preview).
+ALLOWED_ORIGINS = "https://migueles13.github.io,http://localhost:5173,http://localhost:4173"

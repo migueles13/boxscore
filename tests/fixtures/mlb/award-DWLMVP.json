@@ -1,0 +1,202 @@
+{
+ "awards": [
+  {
+   "id": "DWLMVP",
+   "season": "2025",
+   "team": {
+    "id": 668
+   },
+   "player": {
+    "id": 650559,
+    "nameFirstLast": "Bryan De La Cruz"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2024",
+   "team": {
+    "id": 667
+   },
+   "player": {
+    "id": 573669,
+    "nameFirstLast": "Aderlin Rodríguez"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2022",
+   "team": {
+    "id": 672
+   },
+   "player": {
+    "id": 677595,
+    "nameFirstLast": "Ronny Mauricio"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2021",
+   "team": {
+    "id": 672
+   },
+   "player": {
+    "id": 491624,
+    "nameFirstLast": "César Valdez"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2020",
+   "team": {
+    "id": 670
+   },
+   "player": {
+    "id": 608597,
+    "nameFirstLast": "Ronald Guzmán"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2019",
+   "team": {
+    "id": 668
+   },
+   "player": {
+    "id": 598284,
+    "nameFirstLast": "Peter O'Brien"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2018",
+   "team": {
+    "id": 668
+   },
+   "player": {
+    "id": 518170,
+    "nameFirstLast": "Jordany Valdespin"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2017",
+   "team": {
+    "id": 671
+   },
+   "player": {
+    "id": 614173,
+    "nameFirstLast": "Franchy Cordero"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2016",
+   "team": {
+    "id": 671
+   },
+   "player": {
+    "id": 607287,
+    "nameFirstLast": "Ruben Sosa"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2015",
+   "team": {
+    "id": 669
+   },
+   "player": {
+    "id": 643603,
+    "nameFirstLast": "Tyler White"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2014",
+   "team": {
+    "id": 669
+   },
+   "player": {
+    "id": 456496,
+    "nameFirstLast": "Marcos Mateo"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2013",
+   "team": {
+    "id": 671
+   },
+   "player": {
+    "id": 570256,
+    "nameFirstLast": "Gregory Polanco"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2012",
+   "team": {
+    "id": 667
+   },
+   "player": {
+    "id": 425659,
+    "nameFirstLast": "Hector Luna"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2011",
+   "team": {
+    "id": 667
+   },
+   "player": {
+    "id": 435078,
+    "nameFirstLast": "Joaquin Arias"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2010",
+   "team": {
+    "id": 670
+   },
+   "player": {
+    "id": 464433,
+    "nameFirstLast": "Juan Francisco"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2009",
+   "team": {
+    "id": 670
+   },
+   "player": {
+    "id": 464433,
+    "nameFirstLast": "Juan Francisco"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2008",
+   "team": {
+    "id": 667
+   },
+   "player": {
+    "id": 429806,
+    "nameFirstLast": "Victor Diaz"
+   }
+  },
+  {
+   "id": "DWLMVP",
+   "season": "2007",
+   "team": {
+    "id": 670
+   },
+   "player": {
+    "id": 430910,
+    "nameFirstLast": "Brayan Peña"
+   }
+  }
+ ]
+}

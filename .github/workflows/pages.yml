@@ -1,0 +1,87 @@
+# Builds the site and its data files and publishes them on GitHub Pages:
+# on every push to main, every 30 minutes (news), and by hand.
+name: Build and publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Tests
+        if: github.event_name != 'schedule'
+        run: npm run typecheck && npm test
+
+      # News stories, translations and the NPB register, kept between runs.
+      - name: Restore data state
+        uses: actions/cache/restore@v4
+        with:
+          path: .data-state
+          key: data-state-${{ github.run_id }}
+          restore-keys: data-state-
+
+      - name: Translation model (Spanish, offline)
+        uses: actions/cache@v4
+        with:
+          path: .models
+          key: opus-mt-es-en-v1
+
+      - name: Data files
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+          MODELS_DIR: .models
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          npm run data:build
+          node .data-build/build-data.mjs register
+          node .data-build/build-data.mjs news
+
+      - name: Save data state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .data-state
+          key: data-state-${{ github.run_id }}
+
+      - name: Build the site
+        env:
+          VITE_PROXY_URL: ${{ vars.PROXY_URL }}
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

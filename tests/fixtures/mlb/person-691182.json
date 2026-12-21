@@ -1,0 +1,188 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "people": [
+  {
+   "id": 691182,
+   "fullName": "Adael Amador",
+   "link": "/api/v1/people/691182",
+   "firstName": "Adael",
+   "lastName": "Amador",
+   "primaryNumber": "23",
+   "birthDate": "2003-04-11",
+   "currentAge": 23,
+   "birthCity": "Santo Domingo",
+   "birthCountry": "Dominican Republic",
+   "height": "5' 11\"",
+   "weight": 209,
+   "active": true,
+   "currentTeam": {
+    "id": 667,
+    "name": "Aguilas Cibaenas",
+    "link": "/api/v1/teams/667",
+    "parentOrgId": 115
+   },
+   "primaryPosition": {
+    "code": "4",
+    "name": "Second Base",
+    "type": "Infielder",
+    "abbreviation": "2B"
+   },
+   "useName": "Adael",
+   "useLastName": "Amador",
+   "middleName": "Alexander",
+   "boxscoreName": "Amador",
+   "gender": "M",
+   "nameMatrilineal": "Santiago",
+   "isPlayer": true,
+   "isVerified": true,
+   "pronunciation": "ODD-eye-ell AH-mah-door",
+   "awards": [
+    {
+     "id": "CALPOWH",
+     "name": "CAL Player of the Week",
+     "date": "2022-05-01",
+     "season": "2022",
+     "team": {
+      "id": 259,
+      "link": "/api/v1/teams/259",
+      "teamName": "Fresno"
+     },
+     "player": {
+      "id": 691182,
+      "link": "/api/v1/people/691182",
+      "primaryPosition": {
+       "code": "6",
+       "name": "Shortstop",
+       "type": "Infielder",
+       "abbreviation": "SS"
+      }
+     }
+    },
+    {
+     "id": "MILBORGAS",
+     "name": "MiLB.com Organization All-Star",
+     "date": "2022-10-28",
+     "season": "2022",
+     "team": {
+      "id": 115,
+      "link": "/api/v1/teams/115",
+      "teamName": "Colorado"
+     },
+     "player": {
+      "id": 691182,
+      "link": "/api/v1/people/691182",
+      "primaryPosition": {
+       "code": "6",
+       "name": "Shortstop",
+       "type": "Infielder",
+       "abbreviation": "SS"
+      }
+     }
+    },
+    {
+     "id": "CALPSAS",
+     "name": "CAL Post-Season All-Star",
+     "date": "2022-11-10",
+     "season": "2022",
+     "team": {
+      "id": 259,
+      "link": "/api/v1/teams/259",
+      "teamName": "Fresno"
+     },
+     "player": {
+      "id": 691182,
+      "link": "/api/v1/people/691182",
+      "primaryPosition": {
+       "code": "6",
+       "name": "Shortstop",
+       "type": "Infielder",
+       "abbreviation": "SS"
+      }
+     }
+    },
+    {
+     "id": "NWLPSAS",
+     "name": "NWL Post-Season All-Star",
+     "date": "2023-09-20",
+     "season": "2023",
+     "team": {
+      "id": 486,
+      "link": "/api/v1/teams/486",
+      "teamName": "Spokane"
+     },
+     "player": {
+      "id": 691182,
+      "link": "/api/v1/people/691182",
+      "primaryPosition": {
+       "code": "6",
+       "name": "Shortstop",
+       "type": "Infielder",
+       "abbreviation": "SS"
+      }
+     }
+    },
+    {
+     "id": "NWLPROSPECT",
+     "name": "NWL Top MLB Prospect",
+     "date": "2023-09-20",
+     "season": "2023",
+     "team": {
+      "id": 486,
+      "link": "/api/v1/teams/486",
+      "teamName": "Spokane"
+     },
+     "player": {
+      "id": 691182,
+      "link": "/api/v1/people/691182",
+      "primaryPosition": {
+       "code": "6",
+       "name": "Shortstop",
+       "type": "Infielder",
+       "abbreviation": "SS"
+      }
+     }
+    },
+    {
+     "id": "PCLPSAS",
+     "name": "PCL Post-Season All-Star",
+     "date": "2025-09-28",
+     "season": "2025",
+     "team": {
+      "id": 342,
+      "link": "/api/v1/teams/342",
+      "teamName": "Albuquerque"
+     },
+     "player": {
+      "id": 691182,
+      "link": "/api/v1/people/691182",
+      "primaryPosition": {
+       "code": "4",
+       "name": "Second Base",
+       "type": "Infielder",
+       "abbreviation": "2B"
+      }
+     }
+    }
+   ],
+   "mlbDebutDate": "2024-06-09",
+   "batSide": {
+    "code": "S",
+    "description": "Switch"
+   },
+   "pitchHand": {
+    "code": "R",
+    "description": "Right"
+   },
+   "nameFirstLast": "Adael Amador",
+   "nameSlug": "adael-amador-691182",
+   "firstLastName": "Adael Amador",
+   "lastFirstName": "Amador, Adael",
+   "lastInitName": "Amador, A",
+   "initLastName": "A Amador",
+   "fullFMLName": "Adael Alexander Amador",
+   "fullLFMName": "Amador, Adael Alexander",
+   "strikeZoneTop": 3.17,
+   "strikeZoneBottom": 1.6
+  }
+ ]
+}

@@ -1,0 +1,693 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "leagueLeaders": [
+  {
+   "leaderCategory": "strikeouts",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "349",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 123767,
+      "fullName": "Rube Waddell",
+      "link": "/api/v1/people/123767",
+      "firstName": "Rube",
+      "lastName": "Waddell",
+      "nameSlug": "rube-waddell-123767"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1904"
+    },
+    {
+     "rank": 2,
+     "value": "302",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 123767,
+      "fullName": "Rube Waddell",
+      "link": "/api/v1/people/123767",
+      "firstName": "Rube",
+      "lastName": "Waddell",
+      "nameSlug": "rube-waddell-123767"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1903"
+    },
+    {
+     "rank": 3,
+     "value": "301",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 111119,
+      "fullName": "Vida Blue",
+      "link": "/api/v1/people/111119",
+      "firstName": "Vida",
+      "lastName": "Blue",
+      "nameSlug": "vida-blue-111119"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1971"
+    },
+    {
+     "rank": 4,
+     "value": "287",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 123767,
+      "fullName": "Rube Waddell",
+      "link": "/api/v1/people/123767",
+      "firstName": "Rube",
+      "lastName": "Waddell",
+      "nameSlug": "rube-waddell-123767"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1905"
+    },
+    {
+     "rank": 5,
+     "value": "232",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 123767,
+      "fullName": "Rube Waddell",
+      "link": "/api/v1/people/123767",
+      "firstName": "Rube",
+      "lastName": "Waddell",
+      "nameSlug": "rube-waddell-123767"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1907"
+    }
+   ],
+   "statGroup": "pitching",
+   "totalSplits": 1000
+  },
+  {
+   "leaderCategory": "saves",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "51",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 113726,
+      "fullName": "Dennis Eckersley",
+      "link": "/api/v1/people/113726",
+      "firstName": "Dennis",
+      "lastName": "Eckersley",
+      "nameSlug": "dennis-eckersley-113726"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1992"
+    },
+    {
+     "rank": 2,
+     "value": "48",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 113726,
+      "fullName": "Dennis Eckersley",
+      "link": "/api/v1/people/113726",
+      "firstName": "Dennis",
+      "lastName": "Eckersley",
+      "nameSlug": "dennis-eckersley-113726"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1990"
+    },
+    {
+     "rank": 3,
+     "value": "45",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 113726,
+      "fullName": "Dennis Eckersley",
+      "link": "/api/v1/people/113726",
+      "firstName": "Dennis",
+      "lastName": "Eckersley",
+      "nameSlug": "dennis-eckersley-113726"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1988"
+    },
+    {
+     "rank": 4,
+     "value": "44",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 150477,
+      "fullName": "Billy Koch",
+      "link": "/api/v1/people/150477",
+      "firstName": "Billy",
+      "lastName": "Koch",
+      "nameSlug": "billy-koch-150477"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "2002"
+    },
+    {
+     "rank": 5,
+     "value": "43",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 113726,
+      "fullName": "Dennis Eckersley",
+      "link": "/api/v1/people/113726",
+      "firstName": "Dennis",
+      "lastName": "Eckersley",
+      "nameSlug": "dennis-eckersley-113726"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1991"
+    },
+    {
+     "rank": 5,
+     "value": "43",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114342,
+      "fullName": "Keith Foulke",
+      "link": "/api/v1/people/114342",
+      "firstName": "Keith",
+      "lastName": "Foulke",
+      "nameSlug": "keith-foulke-114342"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "2003"
+    }
+   ],
+   "statGroup": "pitching",
+   "totalSplits": 641
+  },
+  {
+   "leaderCategory": "earnedRunAverage",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "1.30",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112639,
+      "fullName": "Jack Coombs",
+      "link": "/api/v1/people/112639",
+      "firstName": "Jack",
+      "lastName": "Coombs",
+      "nameSlug": "jack-coombs-112639"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1910"
+    },
+    {
+     "rank": 2,
+     "value": "1.39",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 117297,
+      "fullName": "Harry Krause",
+      "link": "/api/v1/people/117297",
+      "firstName": "Harry",
+      "lastName": "Krause",
+      "nameSlug": "harry-krause-117297"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1909"
+    },
+    {
+     "rank": 3,
+     "value": "1.48",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 123767,
+      "fullName": "Rube Waddell",
+      "link": "/api/v1/people/123767",
+      "firstName": "Rube",
+      "lastName": "Waddell",
+      "nameSlug": "rube-waddell-123767"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1905"
+    },
+    {
+     "rank": 4,
+     "value": "1.55",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 119368,
+      "fullName": "Cy Morgan",
+      "link": "/api/v1/people/119368",
+      "firstName": "Cy",
+      "lastName": "Morgan",
+      "nameSlug": "cy-morgan-119368"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1910"
+    },
+    {
+     "rank": 5,
+     "value": "1.58",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 110850,
+      "fullName": "Chief Bender",
+      "link": "/api/v1/people/110850",
+      "firstName": "Chief",
+      "lastName": "Bender",
+      "nameSlug": "chief-bender-110850"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1910"
+    }
+   ],
+   "statGroup": "pitching",
+   "totalSplits": 414
+  },
+  {
+   "leaderCategory": "wins",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "31",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112639,
+      "fullName": "Jack Coombs",
+      "link": "/api/v1/people/112639",
+      "firstName": "Jack",
+      "lastName": "Coombs",
+      "nameSlug": "jack-coombs-112639"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1910"
+    },
+    {
+     "rank": 1,
+     "value": "31",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 115201,
+      "fullName": "Lefty Grove",
+      "link": "/api/v1/people/115201",
+      "firstName": "Lefty",
+      "lastName": "Grove",
+      "nameSlug": "lefty-grove-115201"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1931"
+    },
+    {
+     "rank": 3,
+     "value": "28",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112639,
+      "fullName": "Jack Coombs",
+      "link": "/api/v1/people/112639",
+      "firstName": "Jack",
+      "lastName": "Coombs",
+      "nameSlug": "jack-coombs-112639"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1911"
+    },
+    {
+     "rank": 3,
+     "value": "28",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 115201,
+      "fullName": "Lefty Grove",
+      "link": "/api/v1/people/115201",
+      "firstName": "Lefty",
+      "lastName": "Grove",
+      "nameSlug": "lefty-grove-115201"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1930"
+    },
+    {
+     "rank": 5,
+     "value": "27",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 121426,
+      "fullName": "Eddie Rommel",
+      "link": "/api/v1/people/121426",
+      "firstName": "Eddie",
+      "lastName": "Rommel",
+      "nameSlug": "eddie-rommel-121426"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1922"
+    },
+    {
+     "rank": 5,
+     "value": "27",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 123767,
+      "fullName": "Rube Waddell",
+      "link": "/api/v1/people/123767",
+      "firstName": "Rube",
+      "lastName": "Waddell",
+      "nameSlug": "rube-waddell-123767"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1905"
+    },
+    {
+     "rank": 5,
+     "value": "27",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 124064,
+      "fullName": "Bob Welch",
+      "link": "/api/v1/people/124064",
+      "firstName": "Bob",
+      "lastName": "Welch",
+      "nameSlug": "bob-welch-124064"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     },
+     "season": "1990"
+    }
+   ],
+   "statGroup": "pitching",
+   "totalSplits": 1000
+  }
+ ]
+}

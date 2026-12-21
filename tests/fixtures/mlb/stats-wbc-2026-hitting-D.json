@@ -1,0 +1,5900 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "stats": [
+  {
+   "type": {
+    "displayName": "season"
+   },
+   "group": {
+    "displayName": "hitting"
+   },
+   "totalSplits": 84,
+   "exemptions": [],
+   "splits": [
+    {
+     "season": "2026",
+     "stat": {
+      "age": 22,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 2,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": "1.000",
+      "atBats": 2,
+      "obp": "1.000",
+      "slg": "1.500",
+      "ops": "2.500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 7,
+      "plateAppearances": 2,
+      "totalBases": 3,
+      "rbi": 1,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": "1.000",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 691406,
+      "fullName": "Junior Caminero",
+      "link": "/api/v1/people/691406",
+      "firstName": "Junior",
+      "lastName": "Caminero",
+      "nameSlug": "junior-caminero-691406"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 1,
+     "position": {
+      "code": "10",
+      "name": "Designated Hitter",
+      "type": "Hitter",
+      "abbreviation": "DH"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 25,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 1,
+      "avg": "1.000",
+      "atBats": 1,
+      "obp": "1.000",
+      "slg": "1.000",
+      "ops": "2.000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 9,
+      "plateAppearances": 2,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": "1.000",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 683090,
+      "fullName": "Matthew Lugo",
+      "link": "/api/v1/people/683090",
+      "firstName": "Matthew",
+      "lastName": "Lugo",
+      "nameSlug": "matthew-lugo-683090"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 1,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 35,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": "1.000",
+      "atBats": 1,
+      "obp": "1.000",
+      "slg": "1.000",
+      "ops": "2.000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 2,
+      "plateAppearances": 1,
+      "totalBases": 1,
+      "rbi": 2,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": "1.000",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 543877,
+      "fullName": "Christian Vázquez",
+      "link": "/api/v1/people/543877",
+      "firstName": "Christian",
+      "lastName": "Vázquez",
+      "nameSlug": "christian-vazquez-543877"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 1,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 1,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": "1.000",
+      "atBats": 1,
+      "obp": "1.000",
+      "slg": "4.000",
+      "ops": "5.000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 1,
+      "plateAppearances": 1,
+      "totalBases": 4,
+      "rbi": 3,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "1.00"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 669224,
+      "fullName": "Austin Wells",
+      "link": "/api/v1/people/669224",
+      "firstName": "Austin",
+      "lastName": "Wells",
+      "nameSlug": "austin-wells-669224"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 1,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 24,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 3,
+      "doubles": 2,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 3,
+      "hitByPitch": 0,
+      "avg": ".750",
+      "atBats": 4,
+      "obp": ".750",
+      "slg": "1.250",
+      "ops": "2.000",
+      "caughtStealing": 0,
+      "stolenBases": 1,
+      "stolenBasePercentage": "1.000",
+      "caughtStealingPercentage": ".000",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 14,
+      "plateAppearances": 4,
+      "totalBases": 5,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": "1.000",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 678662,
+      "fullName": "Ezequiel Tovar",
+      "link": "/api/v1/people/678662",
+      "firstName": "Ezequiel",
+      "lastName": "Tovar",
+      "nameSlug": "ezequiel-tovar-678662"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 5,
+     "position": {
+      "code": "6",
+      "name": "Shortstop",
+      "type": "Infielder",
+      "abbreviation": "SS"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": ".667",
+      "atBats": 3,
+      "obp": ".750",
+      "slg": ".667",
+      "ops": "1.417",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 17,
+      "plateAppearances": 4,
+      "totalBases": 2,
+      "rbi": 1,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": "1.000",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 668930,
+      "fullName": "Brice Turang",
+      "link": "/api/v1/people/668930",
+      "firstName": "Brice",
+      "lastName": "Turang",
+      "nameSlug": "brice-turang-668930"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 6,
+     "position": {
+      "code": "4",
+      "name": "Second Base",
+      "type": "Infielder",
+      "abbreviation": "2B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 24,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": ".500",
+      "atBats": 4,
+      "obp": ".500",
+      "slg": ".500",
+      "ops": "1.000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 1,
+      "numberOfPitches": 12,
+      "plateAppearances": 4,
+      "totalBases": 2,
+      "rbi": 1,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 691718,
+      "fullName": "Pete Crow-Armstrong",
+      "link": "/api/v1/people/691718",
+      "firstName": "Pete",
+      "lastName": "Crow-Armstrong",
+      "nameSlug": "pete-crow-armstrong-691718"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 7,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 0,
+      "runs": 2,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".500",
+      "atBats": 2,
+      "obp": ".667",
+      "slg": "1.000",
+      "ops": "1.667",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 11,
+      "plateAppearances": 3,
+      "totalBases": 2,
+      "rbi": 1,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 665489,
+      "fullName": "Vladimir Guerrero Jr.",
+      "link": "/api/v1/people/665489",
+      "firstName": "Vladimir",
+      "lastName": "Guerrero",
+      "nameSlug": "vladimir-guerrero-665489"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 7,
+     "position": {
+      "code": "3",
+      "name": "First Base",
+      "type": "Infielder",
+      "abbreviation": "1B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 33,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 2,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": ".500",
+      "atBats": 4,
+      "obp": ".500",
+      "slg": ".500",
+      "ops": "1.000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 15,
+      "plateAppearances": 4,
+      "totalBases": 2,
+      "rbi": 1,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".667",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 592518,
+      "fullName": "Manny Machado",
+      "link": "/api/v1/people/592518",
+      "firstName": "Manny",
+      "lastName": "Machado",
+      "nameSlug": "manny-machado-592518"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 7,
+     "position": {
+      "code": "5",
+      "name": "Third Base",
+      "type": "Infielder",
+      "abbreviation": "3B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 1,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": ".500",
+      "atBats": 4,
+      "obp": ".500",
+      "slg": "1.250",
+      "ops": "1.750",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 15,
+      "plateAppearances": 4,
+      "totalBases": 5,
+      "rbi": 2,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".333",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "4.00"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 666310,
+      "fullName": "Bo Naylor",
+      "link": "/api/v1/people/666310",
+      "firstName": "Bo",
+      "lastName": "Naylor",
+      "nameSlug": "bo-naylor-666310"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 7,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 30,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 2,
+      "runs": 0,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": ".500",
+      "atBats": 4,
+      "obp": ".500",
+      "slg": ".750",
+      "ops": "1.250",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 9,
+      "plateAppearances": 4,
+      "totalBases": 3,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 672960,
+      "fullName": "Kazuma Okamoto",
+      "link": "/api/v1/people/672960",
+      "firstName": "Kazuma",
+      "lastName": "Okamoto",
+      "nameSlug": "kazuma-okamoto-672960"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 7,
+     "position": {
+      "code": "5",
+      "name": "Third Base",
+      "type": "Infielder",
+      "abbreviation": "3B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".500",
+      "atBats": 2,
+      "obp": ".667",
+      "slg": ".500",
+      "ops": "1.167",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 13,
+      "plateAppearances": 3,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 672695,
+      "fullName": "Geraldo Perdomo",
+      "link": "/api/v1/people/672695",
+      "firstName": "Geraldo",
+      "lastName": "Perdomo",
+      "nameSlug": "geraldo-perdomo-672695"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 7,
+     "position": {
+      "code": "6",
+      "name": "Shortstop",
+      "type": "Infielder",
+      "abbreviation": "SS"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 29,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": ".500",
+      "atBats": 4,
+      "obp": ".500",
+      "slg": ".750",
+      "ops": "1.250",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 13,
+      "plateAppearances": 4,
+      "totalBases": 3,
+      "rbi": 1,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 650402,
+      "fullName": "Gleyber Torres",
+      "link": "/api/v1/people/650402",
+      "firstName": "Gleyber",
+      "lastName": "Torres",
+      "nameSlug": "gleyber-torres-650402"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 7,
+     "position": {
+      "code": "4",
+      "name": "Second Base",
+      "type": "Infielder",
+      "abbreviation": "2B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 29,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": ".400",
+      "atBats": 5,
+      "obp": ".400",
+      "slg": ".400",
+      "ops": ".800",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 17,
+      "plateAppearances": 5,
+      "totalBases": 2,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 666126,
+      "fullName": "Carlos Cortes",
+      "link": "/api/v1/people/666126",
+      "firstName": "Carlos",
+      "lastName": "Cortes",
+      "nameSlug": "carlos-cortes-666126"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 14,
+     "position": {
+      "code": "9",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "RF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 1,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": ".400",
+      "atBats": 5,
+      "obp": ".400",
+      "slg": "1.200",
+      "ops": "1.600",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 23,
+      "plateAppearances": 5,
+      "totalBases": 6,
+      "rbi": 2,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".250",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "5.00"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 672580,
+      "fullName": "Maikel Garcia",
+      "link": "/api/v1/people/672580",
+      "firstName": "Maikel",
+      "lastName": "Garcia",
+      "nameSlug": "maikel-garcia-672580"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 14,
+     "position": {
+      "code": "5",
+      "name": "Third Base",
+      "type": "Infielder",
+      "abbreviation": "3B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 2,
+      "hitByPitch": 0,
+      "avg": ".400",
+      "atBats": 5,
+      "obp": ".400",
+      "slg": ".400",
+      "ops": ".800",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 19,
+      "plateAppearances": 5,
+      "totalBases": 2,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 672640,
+      "fullName": "Otto Lopez",
+      "link": "/api/v1/people/672640",
+      "firstName": "Otto",
+      "lastName": "Lopez",
+      "nameSlug": "otto-lopez-672640"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 14,
+     "position": {
+      "code": "6",
+      "name": "Shortstop",
+      "type": "Infielder",
+      "abbreviation": "SS"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 1,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".500",
+      "slg": "1.333",
+      "ops": "1.833",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 21,
+      "plateAppearances": 4,
+      "totalBases": 4,
+      "rbi": 3,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "3.00"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 677800,
+      "fullName": "Wilyer Abreu",
+      "link": "/api/v1/people/677800",
+      "firstName": "Wilyer",
+      "lastName": "Abreu",
+      "nameSlug": "wilyer-abreu-677800"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 22,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".333",
+      "slg": ".667",
+      "ops": "1.000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 12,
+      "plateAppearances": 3,
+      "totalBases": 2,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 1171,
+      "name": "Korea",
+      "link": "/api/v1/teams/1171"
+     },
+     "player": {
+      "id": 838336,
+      "fullName": "Hyun Min Ahn",
+      "link": "/api/v1/people/838336",
+      "firstName": "Hyun Min",
+      "lastName": "Ahn",
+      "nameSlug": "hyun-min-ahn-838336"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "9",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "RF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 23,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".500",
+      "slg": ".333",
+      "ops": ".833",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 13,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 1,
+      "leftOnBase": 3,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 695506,
+      "fullName": "Jac Caglianone",
+      "link": "/api/v1/people/695506",
+      "firstName": "Jac",
+      "lastName": "Caglianone",
+      "nameSlug": "jac-caglianone-695506"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "9",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "RF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 28,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 2,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 2,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".600",
+      "slg": ".333",
+      "ops": ".933",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 23,
+      "plateAppearances": 5,
+      "totalBases": 1,
+      "rbi": 1,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 686527,
+      "fullName": "Dominic Canzone",
+      "link": "/api/v1/people/686527",
+      "firstName": "Dominic",
+      "lastName": "Canzone",
+      "nameSlug": "dominic-canzone-686527"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "10",
+      "name": "Designated Hitter",
+      "type": "Hitter",
+      "abbreviation": "DH"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 22,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".500",
+      "slg": ".333",
+      "ops": ".833",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 17,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 694192,
+      "fullName": "Jackson Chourio",
+      "link": "/api/v1/people/694192",
+      "firstName": "Jackson",
+      "lastName": "Chourio",
+      "nameSlug": "jackson-chourio-694192"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 24,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 2,
+      "runs": 0,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".250",
+      "slg": ".667",
+      "ops": ".917",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 14,
+      "plateAppearances": 4,
+      "totalBases": 2,
+      "rbi": 3,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 1,
+      "babip": ".250",
+      "groundOutsToAirouts": "0.50",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 683490,
+      "fullName": "J.J. D'Orazio",
+      "link": "/api/v1/people/683490",
+      "firstName": "J.J.",
+      "lastName": "D'Orazio",
+      "nameSlug": "j-j-d-orazio-683490"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 22,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".500",
+      "slg": ".667",
+      "ops": "1.167",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 18,
+      "plateAppearances": 4,
+      "totalBases": 2,
+      "rbi": 2,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 702652,
+      "fullName": "Andrew Fischer",
+      "link": "/api/v1/people/702652",
+      "firstName": "Andrew",
+      "lastName": "Fischer",
+      "nameSlug": "andrew-fischer-702652"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "5",
+      "name": "Third Base",
+      "type": "Infielder",
+      "abbreviation": "3B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 33,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".500",
+      "slg": ".333",
+      "ops": ".833",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 20,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 683821,
+      "fullName": "Sosuke Genda",
+      "link": "/api/v1/people/683821",
+      "firstName": "Sosuke",
+      "lastName": "Genda",
+      "nameSlug": "sosuke-genda-683821"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "6",
+      "name": "Shortstop",
+      "type": "Infielder",
+      "abbreviation": "SS"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 28,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".333",
+      "slg": ".333",
+      "ops": ".666",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 8,
+      "plateAppearances": 3,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".333",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 1171,
+      "name": "Korea",
+      "link": "/api/v1/teams/1171"
+     },
+     "player": {
+      "id": 663330,
+      "fullName": "Jahmai Jones",
+      "link": "/api/v1/people/663330",
+      "firstName": "Jahmai",
+      "lastName": "Jones",
+      "nameSlug": "jahmai-jones-663330"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 34,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".500",
+      "slg": ".667",
+      "ops": "1.167",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 16,
+      "plateAppearances": 4,
+      "totalBases": 2,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".333",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 592450,
+      "fullName": "Aaron Judge",
+      "link": "/api/v1/people/592450",
+      "firstName": "Aaron",
+      "lastName": "Judge",
+      "nameSlug": "aaron-judge-592450"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "9",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "RF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".500",
+      "slg": ".333",
+      "ops": ".833",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 18,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 666397,
+      "fullName": "Edouard Julien",
+      "link": "/api/v1/people/666397",
+      "firstName": "Edouard",
+      "lastName": "Julien",
+      "nameSlug": "edouard-julien-666397"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "4",
+      "name": "Second Base",
+      "type": "Infielder",
+      "abbreviation": "2B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 25,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 1,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".333",
+      "slg": "1.333",
+      "ops": "1.666",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 17,
+      "plateAppearances": 3,
+      "totalBases": 4,
+      "rbi": 3,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "3.00"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 831674,
+      "fullName": "Shota Morishita",
+      "link": "/api/v1/people/831674",
+      "firstName": "Shota",
+      "lastName": "Morishita",
+      "nameSlug": "shota-morishita-831674"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 28,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 2,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 2,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".600",
+      "slg": ".333",
+      "ops": ".933",
+      "caughtStealing": 0,
+      "stolenBases": 2,
+      "stolenBasePercentage": "1.000",
+      "caughtStealingPercentage": ".000",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 29,
+      "plateAppearances": 5,
+      "totalBases": 1,
+      "rbi": 1,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 686469,
+      "fullName": "Vinnie Pasquantino",
+      "link": "/api/v1/people/686469",
+      "firstName": "Vinnie",
+      "lastName": "Pasquantino",
+      "nameSlug": "vinnie-pasquantino-686469"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "3",
+      "name": "First Base",
+      "type": "Infielder",
+      "abbreviation": "1B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".333",
+      "atBats": 3,
+      "obp": ".500",
+      "slg": ".333",
+      "ops": ".833",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 19,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 2,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 665487,
+      "fullName": "Fernando Tatis Jr.",
+      "link": "/api/v1/people/665487",
+      "firstName": "Fernando",
+      "lastName": "Tatis",
+      "nameSlug": "fernando-tatis-665487"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 17,
+     "position": {
+      "code": "9",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "RF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 22,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".250",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 17,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".333",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 701350,
+      "fullName": "Roman Anthony",
+      "link": "/api/v1/people/701350",
+      "firstName": "Roman",
+      "lastName": "Anthony",
+      "nameSlug": "roman-anthony-701350"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 25,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 3,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".250",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 20,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 1,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": "1.000",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 672012,
+      "fullName": "Tyler Black",
+      "link": "/api/v1/people/672012",
+      "firstName": "Tyler",
+      "lastName": "Black",
+      "nameSlug": "tyler-black-672012"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "10",
+      "name": "Designated Hitter",
+      "type": "Hitter",
+      "abbreviation": "DH"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 32,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 2,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".250",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 20,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 1,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".250",
+      "groundOutsToAirouts": "0.50",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 608324,
+      "fullName": "Alex Bregman",
+      "link": "/api/v1/people/608324",
+      "firstName": "Alex",
+      "lastName": "Bregman",
+      "nameSlug": "alex-bregman-608324"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "5",
+      "name": "Third Base",
+      "type": "Infielder",
+      "abbreviation": "3B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 25,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".400",
+      "slg": ".250",
+      "ops": ".650",
+      "caughtStealing": 0,
+      "stolenBases": 1,
+      "stolenBasePercentage": "1.000",
+      "caughtStealingPercentage": ".000",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 23,
+      "plateAppearances": 5,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 805300,
+      "fullName": "Jakob Marsee",
+      "link": "/api/v1/people/805300",
+      "firstName": "Jakob",
+      "lastName": "Marsee",
+      "nameSlug": "jakob-marsee-805300"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".250",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 17,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".333",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 808959,
+      "fullName": "Munetaka Murakami",
+      "link": "/api/v1/people/808959",
+      "firstName": "Munetaka",
+      "lastName": "Murakami",
+      "nameSlug": "munetaka-murakami-808959"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "3",
+      "name": "First Base",
+      "type": "Infielder",
+      "abbreviation": "1B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 21,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 3,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".250",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 1,
+      "stolenBasePercentage": "1.000",
+      "caughtStealingPercentage": ".000",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 14,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 3,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": "1.000",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 807276,
+      "fullName": "Dante Nori",
+      "link": "/api/v1/people/807276",
+      "firstName": "Dante",
+      "lastName": "Nori",
+      "nameSlug": "dante-nori-807276"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 31,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".250",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 12,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".333",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 641933,
+      "fullName": "Tyler O'Neill",
+      "link": "/api/v1/people/641933",
+      "firstName": "Tyler",
+      "lastName": "O'Neill",
+      "nameSlug": "tyler-o-neill-641933"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "9",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "RF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 31,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 2,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 1,
+      "strikeOuts": 2,
+      "baseOnBalls": 1,
+      "intentionalWalks": 1,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".400",
+      "slg": "1.000",
+      "ops": "1.400",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 18,
+      "plateAppearances": 5,
+      "totalBases": 4,
+      "rbi": 1,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "4.00"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 660271,
+      "fullName": "Shohei Ohtani",
+      "link": "/api/v1/people/660271",
+      "firstName": "Shohei",
+      "lastName": "Ohtani",
+      "nameSlug": "shohei-ohtani-660271"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "10",
+      "name": "Designated Hitter",
+      "type": "Hitter",
+      "abbreviation": "DH"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 0,
+      "runs": 1,
+      "doubles": 1,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".500",
+      "ops": ".750",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 18,
+      "plateAppearances": 4,
+      "totalBases": 2,
+      "rbi": 1,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 831664,
+      "fullName": "Teruaki Sato",
+      "link": "/api/v1/people/831664",
+      "firstName": "Teruaki",
+      "lastName": "Sato",
+      "nameSlug": "teruaki-sato-831664"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "9",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "RF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 33,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".250",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 12,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 1,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".333",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 656941,
+      "fullName": "Kyle Schwarber",
+      "link": "/api/v1/people/656941",
+      "firstName": "Kyle",
+      "lastName": "Schwarber",
+      "nameSlug": "kyle-schwarber-656941"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "10",
+      "name": "Designated Hitter",
+      "type": "Hitter",
+      "abbreviation": "DH"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 2,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".250",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 16,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 3,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".250",
+      "groundOutsToAirouts": "0.50",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 665742,
+      "fullName": "Juan Soto",
+      "link": "/api/v1/people/665742",
+      "firstName": "Juan",
+      "lastName": "Soto",
+      "nameSlug": "juan-soto-665742"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 29,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".250",
+      "atBats": 4,
+      "obp": ".250",
+      "slg": ".250",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 14,
+      "plateAppearances": 4,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 3,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".333",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 647351,
+      "fullName": "Abraham Toro",
+      "link": "/api/v1/people/647351",
+      "firstName": "Abraham",
+      "lastName": "Toro",
+      "nameSlug": "abraham-toro-647351"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 31,
+     "position": {
+      "code": "5",
+      "name": "Third Base",
+      "type": "Infielder",
+      "abbreviation": "3B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 28,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 0,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 1,
+      "strikeOuts": 3,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".200",
+      "atBats": 5,
+      "obp": ".200",
+      "slg": ".800",
+      "ops": "1.000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 19,
+      "plateAppearances": 5,
+      "totalBases": 4,
+      "rbi": 1,
+      "leftOnBase": 4,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "5.00"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 660670,
+      "fullName": "Ronald Acuña Jr.",
+      "link": "/api/v1/people/660670",
+      "firstName": "Ronald",
+      "lastName": "Acuña",
+      "nameSlug": "ronald-acuna-660670"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 43,
+     "position": {
+      "code": "9",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "RF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 35,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".200",
+      "atBats": 5,
+      "obp": ".200",
+      "slg": ".200",
+      "ops": ".400",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 18,
+      "plateAppearances": 5,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 4,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".333",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 571448,
+      "fullName": "Nolan Arenado",
+      "link": "/api/v1/people/571448",
+      "firstName": "Nolan",
+      "lastName": "Arenado",
+      "nameSlug": "nolan-arenado-571448"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 43,
+     "position": {
+      "code": "5",
+      "name": "Third Base",
+      "type": "Infielder",
+      "abbreviation": "3B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 29,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 1,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".200",
+      "atBats": 5,
+      "obp": ".200",
+      "slg": ".800",
+      "ops": "1.000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 25,
+      "plateAppearances": 5,
+      "totalBases": 4,
+      "rbi": 1,
+      "leftOnBase": 6,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "5.00"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 650489,
+      "fullName": "Willi Castro",
+      "link": "/api/v1/people/650489",
+      "firstName": "Willi",
+      "lastName": "Castro",
+      "nameSlug": "willi-castro-650489"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 43,
+     "position": {
+      "code": "4",
+      "name": "Second Base",
+      "type": "Infielder",
+      "abbreviation": "2B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 24,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".200",
+      "atBats": 5,
+      "obp": ".200",
+      "slg": ".200",
+      "ops": ".400",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 20,
+      "plateAppearances": 5,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 5,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".250",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 687231,
+      "fullName": "Darell Hernaiz",
+      "link": "/api/v1/people/687231",
+      "firstName": "Darell",
+      "lastName": "Hernaiz",
+      "nameSlug": "darell-hernaiz-687231"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 43,
+     "position": {
+      "code": "6",
+      "name": "Shortstop",
+      "type": "Infielder",
+      "abbreviation": "SS"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 24,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 3,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 1,
+      "hitByPitch": 0,
+      "avg": ".200",
+      "atBats": 5,
+      "obp": ".200",
+      "slg": ".200",
+      "ops": ".400",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 22,
+      "plateAppearances": 5,
+      "totalBases": 1,
+      "rbi": 0,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".500",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 695336,
+      "fullName": "Thomas Saggese",
+      "link": "/api/v1/people/695336",
+      "firstName": "Thomas",
+      "lastName": "Saggese",
+      "nameSlug": "thomas-saggese-695336"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 43,
+     "position": {
+      "code": "6",
+      "name": "Shortstop",
+      "type": "Infielder",
+      "abbreviation": "SS"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 23,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 2,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 1,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".400",
+      "slg": ".000",
+      "ops": ".400",
+      "caughtStealing": 0,
+      "stolenBases": 1,
+      "stolenBasePercentage": "1.000",
+      "caughtStealingPercentage": ".000",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 21,
+      "plateAppearances": 5,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 803011,
+      "fullName": "Sam Antonacci",
+      "link": "/api/v1/people/803011",
+      "firstName": "Sam",
+      "lastName": "Antonacci",
+      "nameSlug": "sam-antonacci-803011"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "4",
+      "name": "Second Base",
+      "type": "Infielder",
+      "abbreviation": "2B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 29,
+      "gamesPlayed": 1,
+      "groundOuts": 3,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 5,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 26,
+      "plateAppearances": 5,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "3.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 650333,
+      "fullName": "Luis Arraez",
+      "link": "/api/v1/people/650333",
+      "firstName": "Luis",
+      "lastName": "Arraez",
+      "nameSlug": "luis-arraez-650333"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "3",
+      "name": "First Base",
+      "type": "Infielder",
+      "abbreviation": "1B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 32,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 0,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 0,
+      "plateAppearances": 0,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 621439,
+      "fullName": "Byron Buxton",
+      "link": "/api/v1/people/621439",
+      "firstName": "Byron",
+      "lastName": "Buxton",
+      "nameSlug": "byron-buxton-621439"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 23,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".250",
+      "slg": ".000",
+      "ops": ".250",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 22,
+      "plateAppearances": 4,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 4,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 683357,
+      "fullName": "Owen Caissie",
+      "link": "/api/v1/people/683357",
+      "firstName": "Owen",
+      "lastName": "Caissie",
+      "nameSlug": "owen-caissie-683357"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 16,
+      "plateAppearances": 3,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 672016,
+      "fullName": "Denzel Clarke",
+      "link": "/api/v1/people/672016",
+      "firstName": "Denzel",
+      "lastName": "Clarke",
+      "nameSlug": "denzel-clarke-672016"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 1,
+      "obp": ".500",
+      "slg": ".000",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 7,
+      "plateAppearances": 2,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 665833,
+      "fullName": "Oneil Cruz",
+      "link": "/api/v1/people/665833",
+      "firstName": "Oneil",
+      "lastName": "Cruz",
+      "nameSlug": "oneil-cruz-665833"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "10",
+      "name": "Designated Hitter",
+      "type": "Hitter",
+      "abbreviation": "DH"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 0,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 0,
+      "plateAppearances": 0,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 665926,
+      "fullName": "Andrés Giménez",
+      "link": "/api/v1/people/665926",
+      "firstName": "Andrés",
+      "lastName": "Giménez",
+      "nameSlug": "andres-gimenez-665926"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "4",
+      "name": "Second Base",
+      "type": "Infielder",
+      "abbreviation": "2B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 33,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 2,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 5,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 21,
+      "plateAppearances": 5,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 3,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.50",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 547180,
+      "fullName": "Bryce Harper",
+      "link": "/api/v1/people/547180",
+      "firstName": "Bryce",
+      "lastName": "Harper",
+      "nameSlug": "bryce-harper-547180"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "3",
+      "name": "First Base",
+      "type": "Infielder",
+      "abbreviation": "1B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 22,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 11,
+      "plateAppearances": 3,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 1171,
+      "name": "Korea",
+      "link": "/api/v1/teams/1171"
+     },
+     "player": {
+      "id": 838339,
+      "fullName": "Do Yeong Kim",
+      "link": "/api/v1/people/838339",
+      "firstName": "Do Yeong",
+      "lastName": "Kim",
+      "nameSlug": "do-yeong-kim-838339"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "5",
+      "name": "Third Base",
+      "type": "Infielder",
+      "abbreviation": "3B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 2,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 10,
+      "plateAppearances": 2,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 1171,
+      "name": "Korea",
+      "link": "/api/v1/teams/1171"
+     },
+     "player": {
+      "id": 808975,
+      "fullName": "Hyeseong Kim",
+      "link": "/api/v1/people/808975",
+      "firstName": "Hyeseong",
+      "lastName": "Kim",
+      "nameSlug": "hyeseong-kim-808975"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "4",
+      "name": "Second Base",
+      "type": "Infielder",
+      "abbreviation": "2B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 23,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 2,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 8,
+      "plateAppearances": 2,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 1171,
+      "name": "Korea",
+      "link": "/api/v1/teams/1171"
+     },
+     "player": {
+      "id": 823572,
+      "fullName": "Ju Won Kim",
+      "link": "/api/v1/people/823572",
+      "firstName": "Ju Won",
+      "lastName": "Kim",
+      "nameSlug": "ju-won-kim-823572"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "6",
+      "name": "Shortstop",
+      "type": "Infielder",
+      "abbreviation": "SS"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 32,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 1,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 5,
+      "plateAppearances": 1,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 685547,
+      "fullName": "Kensuke Kondoh",
+      "link": "/api/v1/people/685547",
+      "firstName": "Kensuke",
+      "lastName": "Kondoh",
+      "nameSlug": "kensuke-kondoh-685547"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "X",
+      "name": "Unknown",
+      "type": "Unknown",
+      "abbreviation": "X"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 1,
+      "numberOfPitches": 9,
+      "plateAppearances": 3,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 1171,
+      "name": "Korea",
+      "link": "/api/v1/teams/1171"
+     },
+     "player": {
+      "id": 808982,
+      "fullName": "Jung Hoo Lee",
+      "link": "/api/v1/people/808982",
+      "firstName": "Jung Hoo",
+      "lastName": "Lee",
+      "nameSlug": "jung-hoo-lee-808982"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 28,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 4,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 17,
+      "plateAppearances": 4,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 808957,
+      "fullName": "Shugo Maki",
+      "link": "/api/v1/people/808957",
+      "firstName": "Shugo",
+      "lastName": "Maki",
+      "nameSlug": "shugo-maki-808957"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "4",
+      "name": "Second Base",
+      "type": "Infielder",
+      "abbreviation": "2B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 39,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 1,
+      "avg": ".000",
+      "atBats": 1,
+      "obp": ".500",
+      "slg": ".000",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 4,
+      "plateAppearances": 2,
+      "totalBases": 0,
+      "rbi": 1,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 455117,
+      "fullName": "Martín Maldonado",
+      "link": "/api/v1/people/455117",
+      "firstName": "Martín",
+      "lastName": "Maldonado",
+      "nameSlug": "martin-maldonado-455117"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 32,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".250",
+      "slg": ".000",
+      "ops": ".250",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 19,
+      "plateAppearances": 4,
+      "totalBases": 0,
+      "rbi": 1,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 606466,
+      "fullName": "Ketel Marte",
+      "link": "/api/v1/people/606466",
+      "firstName": "Ketel",
+      "lastName": "Marte",
+      "nameSlug": "ketel-marte-606466"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "4",
+      "name": "Second Base",
+      "type": "Infielder",
+      "abbreviation": "2B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 1,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 4,
+      "plateAppearances": 1,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 669004,
+      "fullName": "MJ Melendez",
+      "link": "/api/v1/people/669004",
+      "firstName": "MJ",
+      "lastName": "Melendez",
+      "nameSlug": "mj-melendez-669004"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "X",
+      "name": "Unknown",
+      "type": "Unknown",
+      "abbreviation": "X"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 25,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 1,
+      "numberOfPitches": 10,
+      "plateAppearances": 3,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 1171,
+      "name": "Korea",
+      "link": "/api/v1/teams/1171"
+     },
+     "player": {
+      "id": 823575,
+      "fullName": "Bo Gyeong Moon",
+      "link": "/api/v1/people/823575",
+      "firstName": "Bo Gyeong",
+      "lastName": "Moon",
+      "nameSlug": "bo-gyeong-moon-823575"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "10",
+      "name": "Designated Hitter",
+      "type": "Hitter",
+      "abbreviation": "DH"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 23,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 0,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 0,
+      "plateAppearances": 0,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 841,
+      "name": "Italy",
+      "link": "/api/v1/teams/841"
+     },
+     "player": {
+      "id": 703492,
+      "fullName": "Nick Morabito",
+      "link": "/api/v1/people/703492",
+      "firstName": "Nick",
+      "lastName": "Morabito",
+      "nameSlug": "nick-morabito-703492"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 29,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 3,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 4,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 14,
+      "plateAppearances": 4,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 4,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.33",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 647304,
+      "fullName": "Josh Naylor",
+      "link": "/api/v1/people/647304",
+      "firstName": "Josh",
+      "lastName": "Naylor",
+      "nameSlug": "josh-naylor-647304"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "3",
+      "name": "First Base",
+      "type": "Infielder",
+      "abbreviation": "1B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 36,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 1,
+      "obp": ".500",
+      "slg": ".000",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 12,
+      "plateAppearances": 2,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 1171,
+      "name": "Korea",
+      "link": "/api/v1/teams/1171"
+     },
+     "player": {
+      "id": 673526,
+      "fullName": "Dong Won Park",
+      "link": "/api/v1/people/673526",
+      "firstName": "Dong Won",
+      "lastName": "Park",
+      "nameSlug": "dong-won-park-673526"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 36,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 4,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 16,
+      "plateAppearances": 4,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 521692,
+      "fullName": "Salvador Perez",
+      "link": "/api/v1/people/521692",
+      "firstName": "Salvador",
+      "lastName": "Perez",
+      "nameSlug": "salvador-perez-521692"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 29,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".250",
+      "slg": ".000",
+      "ops": ".250",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 17,
+      "plateAppearances": 4,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 663728,
+      "fullName": "Cal Raleigh",
+      "link": "/api/v1/people/663728",
+      "firstName": "Cal",
+      "lastName": "Raleigh",
+      "nameSlug": "cal-raleigh-663728"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 2,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 2,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".400",
+      "slg": ".000",
+      "ops": ".400",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 27,
+      "plateAppearances": 5,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 671218,
+      "fullName": "Heliot Ramos",
+      "link": "/api/v1/people/671218",
+      "firstName": "Heliot",
+      "lastName": "Ramos",
+      "nameSlug": "heliot-ramos-671218"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 24,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 2,
+      "obp": ".333",
+      "slg": ".000",
+      "ops": ".333",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 12,
+      "plateAppearances": 3,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 2,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 682663,
+      "fullName": "Agustín Ramírez",
+      "link": "/api/v1/people/682663",
+      "firstName": "Agustín",
+      "lastName": "Ramírez",
+      "nameSlug": "agustin-ramirez-682663"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 30,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 3,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 4,
+      "obp": ".200",
+      "slg": ".000",
+      "ops": ".200",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 24,
+      "plateAppearances": 5,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "0.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 656896,
+      "fullName": "Emmanuel Rivera",
+      "link": "/api/v1/people/656896",
+      "firstName": "Emmanuel",
+      "lastName": "Rivera",
+      "nameSlug": "emmanuel-rivera-656896"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "3",
+      "name": "First Base",
+      "type": "Infielder",
+      "abbreviation": "1B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 25,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 4,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 17,
+      "plateAppearances": 4,
+      "totalBases": 0,
+      "rbi": 1,
+      "leftOnBase": 4,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 677594,
+      "fullName": "Julio Rodríguez",
+      "link": "/api/v1/people/677594",
+      "firstName": "Julio",
+      "lastName": "Rodríguez",
+      "nameSlug": "julio-rodriguez-677594"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 34,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 1,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 4,
+      "obp": ".200",
+      "slg": ".000",
+      "ops": ".200",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 16,
+      "plateAppearances": 5,
+      "totalBases": 0,
+      "rbi": 1,
+      "leftOnBase": 3,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 592696,
+      "fullName": "Eddie Rosario",
+      "link": "/api/v1/people/592696",
+      "firstName": "Eddie",
+      "lastName": "Rosario",
+      "nameSlug": "eddie-rosario-592696"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "10",
+      "name": "Designated Hitter",
+      "type": "Hitter",
+      "abbreviation": "DH"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 40,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 1,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 4,
+      "plateAppearances": 1,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 805,
+      "name": "Dominican Republic",
+      "link": "/api/v1/teams/805"
+     },
+     "player": {
+      "id": 467793,
+      "fullName": "Carlos Santana",
+      "link": "/api/v1/people/467793",
+      "firstName": "Carlos",
+      "lastName": "Santana",
+      "nameSlug": "carlos-santana-467793"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "X",
+      "name": "Unknown",
+      "type": "Unknown",
+      "abbreviation": "X"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 31,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 0,
+      "obp": "1.000",
+      "slg": ".000",
+      "ops": "1.000",
+      "caughtStealing": 1,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".000",
+      "caughtStealingPercentage": "1.000",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 6,
+      "plateAppearances": 1,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 673548,
+      "fullName": "Seiya Suzuki",
+      "link": "/api/v1/people/673548",
+      "firstName": "Seiya",
+      "lastName": "Suzuki",
+      "nameSlug": "seiya-suzuki-673548"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 34,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 4,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 16,
+      "plateAppearances": 4,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 944,
+      "name": "Venezuela",
+      "link": "/api/v1/teams/944"
+     },
+     "player": {
+      "id": 553993,
+      "fullName": "Eugenio Suárez",
+      "link": "/api/v1/people/553993",
+      "firstName": "Eugenio",
+      "lastName": "Suárez",
+      "nameSlug": "eugenio-suarez-553993"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "10",
+      "name": "Designated Hitter",
+      "type": "Hitter",
+      "abbreviation": "DH"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 28,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 1,
+      "avg": ".000",
+      "atBats": 0,
+      "obp": "1.000",
+      "slg": ".000",
+      "ops": "1.000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 10,
+      "plateAppearances": 2,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 897,
+      "name": "Puerto Rico",
+      "link": "/api/v1/teams/897"
+     },
+     "player": {
+      "id": 663494,
+      "fullName": "Bryan Torres",
+      "link": "/api/v1/people/663494",
+      "firstName": "Bryan",
+      "lastName": "Torres",
+      "nameSlug": "bryan-torres-663494"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "8",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "CF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 30,
+      "gamesPlayed": 1,
+      "groundOuts": 1,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 1,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 1,
+      "obp": ".500",
+      "slg": ".000",
+      "ops": ".500",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 11,
+      "plateAppearances": 3,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 1,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "1.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 838350,
+      "fullName": "Kenya Wakatsuki",
+      "link": "/api/v1/people/838350",
+      "firstName": "Kenya",
+      "lastName": "Wakatsuki",
+      "nameSlug": "kenya-wakatsuki-838350"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "2",
+      "name": "Catcher",
+      "type": "Catcher",
+      "abbreviation": "C"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 27,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 2,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 2,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 7,
+      "plateAppearances": 2,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 1171,
+      "name": "Korea",
+      "link": "/api/v1/teams/1171"
+     },
+     "player": {
+      "id": 694376,
+      "fullName": "Shay Whitcomb",
+      "link": "/api/v1/people/694376",
+      "firstName": "Shay",
+      "lastName": "Whitcomb",
+      "nameSlug": "shay-whitcomb-694376"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "3",
+      "name": "First Base",
+      "type": "Infielder",
+      "abbreviation": "1B"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 26,
+      "gamesPlayed": 1,
+      "groundOuts": 3,
+      "airOuts": 0,
+      "runs": 1,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 0,
+      "baseOnBalls": 2,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 3,
+      "obp": ".400",
+      "slg": ".000",
+      "ops": ".400",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 1,
+      "numberOfPitches": 26,
+      "plateAppearances": 5,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 4,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "3.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 940,
+      "name": "United States",
+      "link": "/api/v1/teams/940"
+     },
+     "player": {
+      "id": 677951,
+      "fullName": "Bobby Witt Jr.",
+      "link": "/api/v1/people/677951",
+      "firstName": "Bobby",
+      "lastName": "Witt",
+      "nameSlug": "bobby-witt-677951"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "6",
+      "name": "Shortstop",
+      "type": "Infielder",
+      "abbreviation": "SS"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 32,
+      "gamesPlayed": 1,
+      "groundOuts": 2,
+      "airOuts": 1,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 4,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 11,
+      "plateAppearances": 4,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 1,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".000",
+      "groundOutsToAirouts": "2.00",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 843,
+      "name": "Japan",
+      "link": "/api/v1/teams/843"
+     },
+     "player": {
+      "id": 807799,
+      "fullName": "Masataka Yoshida",
+      "link": "/api/v1/people/807799",
+      "firstName": "Masataka",
+      "lastName": "Yoshida",
+      "nameSlug": "masataka-yoshida-807799"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "7",
+      "name": "Outfielder",
+      "type": "Outfielder",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "season": "2026",
+     "stat": {
+      "age": 30,
+      "gamesPlayed": 1,
+      "groundOuts": 0,
+      "airOuts": 0,
+      "runs": 0,
+      "doubles": 0,
+      "triples": 0,
+      "homeRuns": 0,
+      "strikeOuts": 1,
+      "baseOnBalls": 0,
+      "intentionalWalks": 0,
+      "hits": 0,
+      "hitByPitch": 0,
+      "avg": ".000",
+      "atBats": 1,
+      "obp": ".000",
+      "slg": ".000",
+      "ops": ".000",
+      "caughtStealing": 0,
+      "stolenBases": 0,
+      "stolenBasePercentage": ".---",
+      "caughtStealingPercentage": ".---",
+      "groundIntoDoublePlay": 0,
+      "numberOfPitches": 8,
+      "plateAppearances": 1,
+      "totalBases": 0,
+      "rbi": 0,
+      "leftOnBase": 0,
+      "sacBunts": 0,
+      "sacFlies": 0,
+      "babip": ".---",
+      "groundOutsToAirouts": "-.--",
+      "catchersInterference": 0,
+      "atBatsPerHomeRun": "-.--"
+     },
+     "team": {
+      "id": 784,
+      "name": "Canada",
+      "link": "/api/v1/teams/784"
+     },
+     "player": {
+      "id": 676724,
+      "fullName": "Jared Young",
+      "link": "/api/v1/people/676724",
+      "firstName": "Jared",
+      "lastName": "Young",
+      "nameSlug": "jared-young-676724"
+     },
+     "league": {
+      "id": 160,
+      "name": "WBC",
+      "link": "/api/v1/league/160"
+     },
+     "sport": {
+      "id": 51,
+      "link": "/api/v1/sports/51",
+      "abbreviation": "INT"
+     },
+     "numTeams": 1,
+     "rank": 48,
+     "position": {
+      "code": "X",
+      "name": "Unknown",
+      "type": "Unknown",
+      "abbreviation": "X"
+     }
+    }
+   ],
+   "splitsTiedWithOffset": [],
+   "splitsTiedWithLimit": [],
+   "playerPool": "ALL"
+  }
+ ]
+}

@@ -1,0 +1,886 @@
+{
+ "awards": [
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 147,
+    "name": "New York Yankees",
+    "season": 2025,
+    "abbreviation": "NYY",
+    "teamName": "Yankees"
+   },
+   "player": {
+    "id": 592450,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Aaron Judge"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 141,
+    "name": "Toronto Blue Jays",
+    "season": 2025,
+    "abbreviation": "TOR",
+    "teamName": "Blue Jays"
+   },
+   "player": {
+    "id": 672386,
+    "primaryPosition": {
+     "name": "Catcher",
+     "abbreviation": "C"
+    },
+    "nameFirstLast": "Alejandro Kirk"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 111,
+    "name": "Boston Red Sox",
+    "season": 2025,
+    "abbreviation": "BOS",
+    "teamName": "Red Sox"
+   },
+   "player": {
+    "id": 608324,
+    "primaryPosition": {
+     "name": "Third Base",
+     "abbreviation": "3B"
+    },
+    "nameFirstLast": "Alex Bregman"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 136,
+    "name": "Seattle Mariners",
+    "season": 2025,
+    "abbreviation": "SEA",
+    "teamName": "Mariners"
+   },
+   "player": {
+    "id": 662253,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Andrés Muñoz"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 111,
+    "name": "Boston Red Sox",
+    "season": 2025,
+    "abbreviation": "BOS",
+    "teamName": "Red Sox"
+   },
+   "player": {
+    "id": 547973,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Aroldis Chapman"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 118,
+    "name": "Kansas City Royals",
+    "season": 2025,
+    "abbreviation": "KC",
+    "teamName": "Royals"
+   },
+   "player": {
+    "id": 677951,
+    "primaryPosition": {
+     "name": "Shortstop",
+     "abbreviation": "SS"
+    },
+    "nameFirstLast": "Bobby Witt Jr."
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 139,
+    "name": "Tampa Bay Rays",
+    "season": 2025,
+    "abbreviation": "TB",
+    "teamName": "Rays"
+   },
+   "player": {
+    "id": 664040,
+    "primaryPosition": {
+     "name": "Second Base",
+     "abbreviation": "2B"
+    },
+    "nameFirstLast": "Brandon Lowe"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 133,
+    "name": "Athletics",
+    "season": 2025,
+    "abbreviation": "ATH",
+    "teamName": "Athletics"
+   },
+   "player": {
+    "id": 667670,
+    "primaryPosition": {
+     "name": "Designated Hitter",
+     "abbreviation": "DH"
+    },
+    "nameFirstLast": "Brent Rooker"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 136,
+    "name": "Seattle Mariners",
+    "season": 2025,
+    "abbreviation": "SEA",
+    "teamName": "Mariners"
+   },
+   "player": {
+    "id": 693433,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Bryan Woo"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 142,
+    "name": "Minnesota Twins",
+    "season": 2025,
+    "abbreviation": "MIN",
+    "teamName": "Twins"
+   },
+   "player": {
+    "id": 621439,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Byron Buxton"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 136,
+    "name": "Seattle Mariners",
+    "season": 2025,
+    "abbreviation": "SEA",
+    "teamName": "Mariners"
+   },
+   "player": {
+    "id": 663728,
+    "primaryPosition": {
+     "name": "Catcher",
+     "abbreviation": "C"
+    },
+    "nameFirstLast": "Cal Raleigh"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 118,
+    "name": "Kansas City Royals",
+    "season": 2025,
+    "abbreviation": "KC",
+    "teamName": "Royals"
+   },
+   "player": {
+    "id": 608032,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Carlos Estévez"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 147,
+    "name": "New York Yankees",
+    "season": 2025,
+    "abbreviation": "NYY",
+    "teamName": "Yankees"
+   },
+   "player": {
+    "id": 607074,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Carlos Rodón"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 116,
+    "name": "Detroit Tigers",
+    "season": 2025,
+    "abbreviation": "DET",
+    "teamName": "Tigers"
+   },
+   "player": {
+    "id": 663554,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Casey Mize"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 139,
+    "name": "Tampa Bay Rays",
+    "season": 2025,
+    "abbreviation": "TB",
+    "teamName": "Rays"
+   },
+   "player": {
+    "id": 656876,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Drew Rasmussen"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 111,
+    "name": "Boston Red Sox",
+    "season": 2025,
+    "abbreviation": "BOS",
+    "teamName": "Red Sox"
+   },
+   "player": {
+    "id": 676979,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Garrett Crochet"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 116,
+    "name": "Detroit Tigers",
+    "season": 2025,
+    "abbreviation": "DET",
+    "teamName": "Tigers"
+   },
+   "player": {
+    "id": 650402,
+    "primaryPosition": {
+     "name": "Second Base",
+     "abbreviation": "2B"
+    },
+    "nameFirstLast": "Gleyber Torres"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 117,
+    "name": "Houston Astros",
+    "season": 2025,
+    "abbreviation": "HOU",
+    "teamName": "Astros"
+   },
+   "player": {
+    "id": 686613,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Hunter Brown"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 117,
+    "name": "Houston Astros",
+    "season": 2025,
+    "abbreviation": "HOU",
+    "teamName": "Astros"
+   },
+   "player": {
+    "id": 670623,
+    "primaryPosition": {
+     "name": "Third Base",
+     "abbreviation": "3B"
+    },
+    "nameFirstLast": "Isaac Paredes"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 133,
+    "name": "Athletics",
+    "season": 2025,
+    "abbreviation": "ATH",
+    "teamName": "Athletics"
+   },
+   "player": {
+    "id": 805779,
+    "primaryPosition": {
+     "name": "Shortstop",
+     "abbreviation": "SS"
+    },
+    "nameFirstLast": "Jacob Wilson"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 140,
+    "name": "Texas Rangers",
+    "season": 2025,
+    "abbreviation": "TEX",
+    "teamName": "Rangers"
+   },
+   "player": {
+    "id": 594798,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Jacob deGrom"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 116,
+    "name": "Detroit Tigers",
+    "season": 2025,
+    "abbreviation": "DET",
+    "teamName": "Tigers"
+   },
+   "player": {
+    "id": 595879,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Javier Báez"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 147,
+    "name": "New York Yankees",
+    "season": 2025,
+    "abbreviation": "NYY",
+    "teamName": "Yankees"
+   },
+   "player": {
+    "id": 665862,
+    "primaryPosition": {
+     "name": "Second Base",
+     "abbreviation": "2B"
+    },
+    "nameFirstLast": "Jazz Chisholm Jr."
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 117,
+    "name": "Houston Astros",
+    "season": 2025,
+    "abbreviation": "HOU",
+    "teamName": "Astros"
+   },
+   "player": {
+    "id": 665161,
+    "primaryPosition": {
+     "name": "Shortstop",
+     "abbreviation": "SS"
+    },
+    "nameFirstLast": "Jeremy Peña"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 142,
+    "name": "Minnesota Twins",
+    "season": 2025,
+    "abbreviation": "MIN",
+    "teamName": "Twins"
+   },
+   "player": {
+    "id": 657746,
+    "primaryPosition": {
+     "name": "Starting Pitcher",
+     "abbreviation": "SP"
+    },
+    "nameFirstLast": "Joe Ryan"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 139,
+    "name": "Tampa Bay Rays",
+    "season": 2025,
+    "abbreviation": "TB",
+    "teamName": "Rays"
+   },
+   "player": {
+    "id": 666018,
+    "primaryPosition": {
+     "name": "First Base",
+     "abbreviation": "1B"
+    },
+    "nameFirstLast": "Jonathan Aranda"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 117,
+    "name": "Houston Astros",
+    "season": 2025,
+    "abbreviation": "HOU",
+    "teamName": "Astros"
+   },
+   "player": {
+    "id": 623352,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Josh Hader"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 114,
+    "name": "Cleveland Guardians",
+    "season": 2025,
+    "abbreviation": "CLE",
+    "teamName": "Guardians"
+   },
+   "player": {
+    "id": 608070,
+    "primaryPosition": {
+     "name": "Third Base",
+     "abbreviation": "3B"
+    },
+    "nameFirstLast": "José Ramírez"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 136,
+    "name": "Seattle Mariners",
+    "season": 2025,
+    "abbreviation": "SEA",
+    "teamName": "Mariners"
+   },
+   "player": {
+    "id": 677594,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Julio Rodríguez"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 139,
+    "name": "Tampa Bay Rays",
+    "season": 2025,
+    "abbreviation": "TB",
+    "teamName": "Rays"
+   },
+   "player": {
+    "id": 691406,
+    "primaryPosition": {
+     "name": "Third Base",
+     "abbreviation": "3B"
+    },
+    "nameFirstLast": "Junior Caminero"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 118,
+    "name": "Kansas City Royals",
+    "season": 2025,
+    "abbreviation": "KC",
+    "teamName": "Royals"
+   },
+   "player": {
+    "id": 663460,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Kris Bubic"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 118,
+    "name": "Kansas City Royals",
+    "season": 2025,
+    "abbreviation": "KC",
+    "teamName": "Royals"
+   },
+   "player": {
+    "id": 672580,
+    "primaryPosition": {
+     "name": "Third Base",
+     "abbreviation": "3B"
+    },
+    "nameFirstLast": "Maikel Garcia"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 147,
+    "name": "New York Yankees",
+    "season": 2025,
+    "abbreviation": "NYY",
+    "teamName": "Yankees"
+   },
+   "player": {
+    "id": 608331,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Max Fried"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 136,
+    "name": "Seattle Mariners",
+    "season": 2025,
+    "abbreviation": "SEA",
+    "teamName": "Mariners"
+   },
+   "player": {
+    "id": 668227,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Randy Arozarena"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 116,
+    "name": "Detroit Tigers",
+    "season": 2025,
+    "abbreviation": "DET",
+    "teamName": "Tigers"
+   },
+   "player": {
+    "id": 682985,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Riley Greene"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 110,
+    "name": "Baltimore Orioles",
+    "season": 2025,
+    "abbreviation": "BAL",
+    "teamName": "Orioles"
+   },
+   "player": {
+    "id": 656811,
+    "primaryPosition": {
+     "name": "Designated Hitter",
+     "abbreviation": "DH"
+    },
+    "nameFirstLast": "Ryan O'Hearn"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 145,
+    "name": "Chicago White Sox",
+    "season": 2025,
+    "abbreviation": "CWS",
+    "teamName": "White Sox"
+   },
+   "player": {
+    "id": 681343,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Shane Smith"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 114,
+    "name": "Cleveland Guardians",
+    "season": 2025,
+    "abbreviation": "CLE",
+    "teamName": "Guardians"
+   },
+   "player": {
+    "id": 680757,
+    "primaryPosition": {
+     "name": "Outfield",
+     "abbreviation": "OF"
+    },
+    "nameFirstLast": "Steven Kwan"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 116,
+    "name": "Detroit Tigers",
+    "season": 2025,
+    "abbreviation": "DET",
+    "teamName": "Tigers"
+   },
+   "player": {
+    "id": 669373,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Tarik Skubal"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 141,
+    "name": "Toronto Blue Jays",
+    "season": 2025,
+    "abbreviation": "TOR",
+    "teamName": "Blue Jays"
+   },
+   "player": {
+    "id": 665489,
+    "primaryPosition": {
+     "name": "First Base",
+     "abbreviation": "1B"
+    },
+    "nameFirstLast": "Vladimir Guerrero Jr."
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 108,
+    "name": "Los Angeles Angels",
+    "season": 2025,
+    "abbreviation": "LAA",
+    "teamName": "Angels"
+   },
+   "player": {
+    "id": 579328,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Yusei Kikuchi"
+   }
+  },
+  {
+   "id": "ALAS",
+   "name": "AL All-Star",
+   "date": "2025-07-15",
+   "season": "2025",
+   "team": {
+    "id": 116,
+    "name": "Detroit Tigers",
+    "season": 2025,
+    "abbreviation": "DET",
+    "teamName": "Tigers"
+   },
+   "player": {
+    "id": 656716,
+    "primaryPosition": {
+     "name": "Second Base",
+     "abbreviation": "2B"
+    },
+    "nameFirstLast": "Zach McKinstry"
+   }
+  }
+ ]
+}

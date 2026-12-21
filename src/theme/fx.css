@@ -1,0 +1,178 @@
+/* Surfaces and effects for the broadcast look. */
+/* In the components layer, so Tailwind utilities (absolute, etc.) still win over these. */
+@layer components {
+
+/* App background: fine grid fading out from the top, a faint accent glow and film grain. */
+.app-bg {
+  position: relative;
+  background:
+    radial-gradient(ellipse 70% 42% at 70% -12%, var(--glow), transparent 70%),
+    var(--bg);
+}
+.app-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0, transparent 720px);
+  mask-image: linear-gradient(180deg, #000 0, transparent 720px);
+}
+.app-bg::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: var(--grain);
+  z-index: 50;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  mix-blend-mode: overlay;
+}
+
+/*
+ * HUD pane: hairline frame with two cut corners (top-left, bottom-right).
+ * --cut sets the chamfer, --edge the frame colour.
+ */
+.hud {
+  --cut: 12px;
+  --edge: var(--line);
+  position: relative;
+  background: var(--panel);
+  clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut));
+}
+.hud::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  padding: 1px;
+  background: var(--edge);
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+.hud::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background:
+    linear-gradient(to bottom right, transparent calc(50% - 0.75px), var(--edge) 50%, transparent calc(50% + 0.75px)) 0 0 / var(--cut) var(--cut) no-repeat,
+    linear-gradient(to bottom right, transparent calc(50% - 0.75px), var(--edge) 50%, transparent calc(50% + 0.75px)) 100% 100% / var(--cut) var(--cut) no-repeat;
+}
+.hud-sm {
+  --cut: 7px;
+}
+.hud-lg {
+  --cut: 22px;
+}
+.hud-hover {
+  transition: background-color 0.18s ease;
+}
+.hud-hover:hover {
+  --edge: var(--line-strong);
+  background: var(--panel-2);
+}
+.hud-live {
+  --edge: color-mix(in srgb, var(--live) 70%, transparent);
+}
+
+/* Corner registration marks (decorative), used on hero panes. */
+.reg-marks {
+  background:
+    linear-gradient(var(--acc), var(--acc)) 0 0 / 14px 1.5px no-repeat,
+    linear-gradient(var(--acc), var(--acc)) 0 0 / 1.5px 14px no-repeat,
+    linear-gradient(var(--acc), var(--acc)) 100% 100% / 14px 1.5px no-repeat,
+    linear-gradient(var(--acc), var(--acc)) 100% 100% / 1.5px 14px no-repeat;
+}
+
+/* Hatched fill for "no data" areas. */
+.hatch {
+  background-image: repeating-linear-gradient(-45deg, var(--line) 0 1px, transparent 1px 7px);
+}
+
+/* Dot-matrix board (line score, count lamps). */
+.matrix {
+  background:
+    radial-gradient(circle at 1px 1px, rgb(255 255 255 / 0.045) 1px, transparent 1.3px) 0 0 / 4px 4px,
+    #040506;
+  color: #eceef1;
+}
+[data-theme='light'] .matrix {
+  background:
+    radial-gradient(circle at 1px 1px, rgb(255 255 255 / 0.05) 1px, transparent 1.3px) 0 0 / 4px 4px,
+    #0d0f13;
+}
+
+/* Scrolling ticker. */
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.ticker-track {
+  animation: ticker var(--ticker-duration, 60s) linear infinite;
+}
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes blip {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+.blip {
+  animation: blip 1.4s ease-in-out infinite;
+}
+
+/* Sweep line across loading skeletons. */
+@keyframes sweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--panel-2);
+}
+.skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, var(--line), transparent);
+  animation: sweep 1.3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track,
+  .blip,
+  .skeleton::after {
+    animation: none;
+  }
+}
+
+/* Navy/black parts of logos vanish on the dark panels: a hairline light rim plus a soft halo makes every mark read without touching the background. */
+[data-theme='dark'] .team-logo {
+  filter: drop-shadow(0 0 0.6px rgb(255 255 255 / 0.95)) drop-shadow(0 0 0.6px rgb(255 255 255 / 0.7))
+    drop-shadow(0 0 9px rgb(255 255 255 / 0.28));
+}
+}

@@ -1,0 +1,1272 @@
+{
+ "dates": [
+  {
+   "games": [
+    {
+     "gamePk": 67218,
+     "gameType": "W",
+     "season": "1903",
+     "gameDate": "1903-10-01T08:33:00Z",
+     "officialDate": "1903-10-01",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "season": 1903,
+        "abbreviation": "PIT",
+        "teamName": "Pirates",
+        "locationName": "Pittsburgh",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1903"
+        },
+        "shortName": "Pittsburgh",
+        "franchiseName": "Pittsburgh",
+        "clubName": "Pirates"
+       },
+       "score": 7,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 111,
+        "name": "Boston Americans",
+        "season": 1903,
+        "abbreviation": "BOS",
+        "teamName": "Americans",
+        "locationName": "Boston",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1903"
+        },
+        "shortName": "Boston",
+        "franchiseName": "Boston",
+        "clubName": "Americans"
+       },
+       "score": 3,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 1",
+     "gamesInSeries": 9,
+     "seriesGameNumber": 1,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67219,
+     "gameType": "W",
+     "season": "1903",
+     "gameDate": "1903-10-02T08:33:00Z",
+     "officialDate": "1903-10-02",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "season": 1903,
+        "abbreviation": "PIT",
+        "teamName": "Pirates",
+        "locationName": "Pittsburgh",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1903"
+        },
+        "shortName": "Pittsburgh",
+        "franchiseName": "Pittsburgh",
+        "clubName": "Pirates"
+       },
+       "score": 0,
+       "isWinner": false
+      },
+      "home": {
+       "team": {
+        "id": 111,
+        "name": "Boston Americans",
+        "season": 1903,
+        "abbreviation": "BOS",
+        "teamName": "Americans",
+        "locationName": "Boston",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1903"
+        },
+        "shortName": "Boston",
+        "franchiseName": "Boston",
+        "clubName": "Americans"
+       },
+       "score": 3,
+       "isWinner": true
+      }
+     },
+     "description": "World Series Game 2",
+     "gamesInSeries": 9,
+     "seriesGameNumber": 2,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67220,
+     "gameType": "W",
+     "season": "1903",
+     "gameDate": "1903-10-03T08:33:00Z",
+     "officialDate": "1903-10-03",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "season": 1903,
+        "abbreviation": "PIT",
+        "teamName": "Pirates",
+        "locationName": "Pittsburgh",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1903"
+        },
+        "shortName": "Pittsburgh",
+        "franchiseName": "Pittsburgh",
+        "clubName": "Pirates"
+       },
+       "score": 4,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 111,
+        "name": "Boston Americans",
+        "season": 1903,
+        "abbreviation": "BOS",
+        "teamName": "Americans",
+        "locationName": "Boston",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1903"
+        },
+        "shortName": "Boston",
+        "franchiseName": "Boston",
+        "clubName": "Americans"
+       },
+       "score": 2,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 3",
+     "gamesInSeries": 9,
+     "seriesGameNumber": 3,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67221,
+     "gameType": "W",
+     "season": "1903",
+     "gameDate": "1903-10-06T08:33:00Z",
+     "officialDate": "1903-10-06",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 111,
+        "name": "Boston Americans",
+        "season": 1903,
+        "abbreviation": "BOS",
+        "teamName": "Americans",
+        "locationName": "Boston",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1903"
+        },
+        "shortName": "Boston",
+        "franchiseName": "Boston",
+        "clubName": "Americans"
+       },
+       "score": 4,
+       "isWinner": false
+      },
+      "home": {
+       "team": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "season": 1903,
+        "abbreviation": "PIT",
+        "teamName": "Pirates",
+        "locationName": "Pittsburgh",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1903"
+        },
+        "shortName": "Pittsburgh",
+        "franchiseName": "Pittsburgh",
+        "clubName": "Pirates"
+       },
+       "score": 5,
+       "isWinner": true
+      }
+     },
+     "description": "World Series Game 4",
+     "gamesInSeries": 9,
+     "seriesGameNumber": 4,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67222,
+     "gameType": "W",
+     "season": "1903",
+     "gameDate": "1903-10-07T08:33:00Z",
+     "officialDate": "1903-10-07",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 111,
+        "name": "Boston Americans",
+        "season": 1903,
+        "abbreviation": "BOS",
+        "teamName": "Americans",
+        "locationName": "Boston",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1903"
+        },
+        "shortName": "Boston",
+        "franchiseName": "Boston",
+        "clubName": "Americans"
+       },
+       "score": 11,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "season": 1903,
+        "abbreviation": "PIT",
+        "teamName": "Pirates",
+        "locationName": "Pittsburgh",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1903"
+        },
+        "shortName": "Pittsburgh",
+        "franchiseName": "Pittsburgh",
+        "clubName": "Pirates"
+       },
+       "score": 2,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 5",
+     "gamesInSeries": 9,
+     "seriesGameNumber": 5,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67223,
+     "gameType": "W",
+     "season": "1903",
+     "gameDate": "1903-10-08T08:33:00Z",
+     "officialDate": "1903-10-08",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 111,
+        "name": "Boston Americans",
+        "season": 1903,
+        "abbreviation": "BOS",
+        "teamName": "Americans",
+        "locationName": "Boston",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1903"
+        },
+        "shortName": "Boston",
+        "franchiseName": "Boston",
+        "clubName": "Americans"
+       },
+       "score": 6,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "season": 1903,
+        "abbreviation": "PIT",
+        "teamName": "Pirates",
+        "locationName": "Pittsburgh",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1903"
+        },
+        "shortName": "Pittsburgh",
+        "franchiseName": "Pittsburgh",
+        "clubName": "Pirates"
+       },
+       "score": 3,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 6",
+     "gamesInSeries": 9,
+     "seriesGameNumber": 6,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67224,
+     "gameType": "W",
+     "season": "1903",
+     "gameDate": "1903-10-10T08:33:00Z",
+     "officialDate": "1903-10-10",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 111,
+        "name": "Boston Americans",
+        "season": 1903,
+        "abbreviation": "BOS",
+        "teamName": "Americans",
+        "locationName": "Boston",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1903"
+        },
+        "shortName": "Boston",
+        "franchiseName": "Boston",
+        "clubName": "Americans"
+       },
+       "score": 7,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "season": 1903,
+        "abbreviation": "PIT",
+        "teamName": "Pirates",
+        "locationName": "Pittsburgh",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1903"
+        },
+        "shortName": "Pittsburgh",
+        "franchiseName": "Pittsburgh",
+        "clubName": "Pirates"
+       },
+       "score": 3,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 7",
+     "gamesInSeries": 9,
+     "seriesGameNumber": 7,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67225,
+     "gameType": "W",
+     "season": "1903",
+     "gameDate": "1903-10-13T08:33:00Z",
+     "officialDate": "1903-10-13",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 134,
+        "name": "Pittsburgh Pirates",
+        "season": 1903,
+        "abbreviation": "PIT",
+        "teamName": "Pirates",
+        "locationName": "Pittsburgh",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1903"
+        },
+        "shortName": "Pittsburgh",
+        "franchiseName": "Pittsburgh",
+        "clubName": "Pirates"
+       },
+       "score": 0,
+       "isWinner": false
+      },
+      "home": {
+       "team": {
+        "id": 111,
+        "name": "Boston Americans",
+        "season": 1903,
+        "abbreviation": "BOS",
+        "teamName": "Americans",
+        "locationName": "Boston",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1903"
+        },
+        "shortName": "Boston",
+        "franchiseName": "Boston",
+        "clubName": "Americans"
+       },
+       "score": 3,
+       "isWinner": true
+      }
+     },
+     "description": "World Series Game 8",
+     "gamesInSeries": 9,
+     "seriesGameNumber": 8,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67226,
+     "gameType": "W",
+     "season": "1905",
+     "gameDate": "1905-10-09T08:33:00Z",
+     "officialDate": "1905-10-09",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 137,
+        "name": "New York Giants",
+        "season": 1905,
+        "abbreviation": "NYG",
+        "teamName": "Giants",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1905"
+        },
+        "shortName": "NY Giants",
+        "franchiseName": "New York",
+        "clubName": "Giants"
+       },
+       "score": 3,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 133,
+        "name": "Philadelphia Athletics",
+        "season": 1905,
+        "abbreviation": "PHA",
+        "teamName": "Athletics",
+        "locationName": "Philadelphia",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1905"
+        },
+        "shortName": "Phi. Athletics",
+        "franchiseName": "Philadelphia",
+        "clubName": "Athletics"
+       },
+       "score": 0,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 1",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 1,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67227,
+     "gameType": "W",
+     "season": "1905",
+     "gameDate": "1905-10-10T08:33:00Z",
+     "officialDate": "1905-10-10",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 133,
+        "name": "Philadelphia Athletics",
+        "season": 1905,
+        "abbreviation": "PHA",
+        "teamName": "Athletics",
+        "locationName": "Philadelphia",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1905"
+        },
+        "shortName": "Phi. Athletics",
+        "franchiseName": "Philadelphia",
+        "clubName": "Athletics"
+       },
+       "score": 3,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 137,
+        "name": "New York Giants",
+        "season": 1905,
+        "abbreviation": "NYG",
+        "teamName": "Giants",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1905"
+        },
+        "shortName": "NY Giants",
+        "franchiseName": "New York",
+        "clubName": "Giants"
+       },
+       "score": 0,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 2",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 2,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67228,
+     "gameType": "W",
+     "season": "1905",
+     "gameDate": "1905-10-12T08:33:00Z",
+     "officialDate": "1905-10-12",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 137,
+        "name": "New York Giants",
+        "season": 1905,
+        "abbreviation": "NYG",
+        "teamName": "Giants",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1905"
+        },
+        "shortName": "NY Giants",
+        "franchiseName": "New York",
+        "clubName": "Giants"
+       },
+       "score": 9,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 133,
+        "name": "Philadelphia Athletics",
+        "season": 1905,
+        "abbreviation": "PHA",
+        "teamName": "Athletics",
+        "locationName": "Philadelphia",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1905"
+        },
+        "shortName": "Phi. Athletics",
+        "franchiseName": "Philadelphia",
+        "clubName": "Athletics"
+       },
+       "score": 0,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 3",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 3,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67229,
+     "gameType": "W",
+     "season": "1905",
+     "gameDate": "1905-10-13T08:33:00Z",
+     "officialDate": "1905-10-13",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 133,
+        "name": "Philadelphia Athletics",
+        "season": 1905,
+        "abbreviation": "PHA",
+        "teamName": "Athletics",
+        "locationName": "Philadelphia",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1905"
+        },
+        "shortName": "Phi. Athletics",
+        "franchiseName": "Philadelphia",
+        "clubName": "Athletics"
+       },
+       "score": 0,
+       "isWinner": false
+      },
+      "home": {
+       "team": {
+        "id": 137,
+        "name": "New York Giants",
+        "season": 1905,
+        "abbreviation": "NYG",
+        "teamName": "Giants",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1905"
+        },
+        "shortName": "NY Giants",
+        "franchiseName": "New York",
+        "clubName": "Giants"
+       },
+       "score": 1,
+       "isWinner": true
+      }
+     },
+     "description": "World Series Game 4",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 4,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67230,
+     "gameType": "W",
+     "season": "1905",
+     "gameDate": "1905-10-14T08:33:00Z",
+     "officialDate": "1905-10-14",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 133,
+        "name": "Philadelphia Athletics",
+        "season": 1905,
+        "abbreviation": "PHA",
+        "teamName": "Athletics",
+        "locationName": "Philadelphia",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1905"
+        },
+        "shortName": "Phi. Athletics",
+        "franchiseName": "Philadelphia",
+        "clubName": "Athletics"
+       },
+       "score": 0,
+       "isWinner": false
+      },
+      "home": {
+       "team": {
+        "id": 137,
+        "name": "New York Giants",
+        "season": 1905,
+        "abbreviation": "NYG",
+        "teamName": "Giants",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1905"
+        },
+        "shortName": "NY Giants",
+        "franchiseName": "New York",
+        "clubName": "Giants"
+       },
+       "score": 2,
+       "isWinner": true
+      }
+     },
+     "description": "World Series Game 5",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 5,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67231,
+     "gameType": "W",
+     "season": "1906",
+     "gameDate": "1906-10-09T09:33:00Z",
+     "officialDate": "1906-10-09",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "season": 1906,
+        "abbreviation": "CWS",
+        "teamName": "White Sox",
+        "locationName": "Chicago",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1906"
+        },
+        "shortName": "Chi White Sox",
+        "franchiseName": "Chicago",
+        "clubName": "White Sox"
+       },
+       "score": 2,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "season": 1906,
+        "abbreviation": "CHC",
+        "teamName": "Cubs",
+        "locationName": "Chicago",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1906"
+        },
+        "shortName": "Chi Cubs",
+        "franchiseName": "Chicago",
+        "clubName": "Cubs"
+       },
+       "score": 1,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 1",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 1,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67232,
+     "gameType": "W",
+     "season": "1906",
+     "gameDate": "1906-10-10T09:33:00Z",
+     "officialDate": "1906-10-10",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "season": 1906,
+        "abbreviation": "CHC",
+        "teamName": "Cubs",
+        "locationName": "Chicago",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1906"
+        },
+        "shortName": "Chi Cubs",
+        "franchiseName": "Chicago",
+        "clubName": "Cubs"
+       },
+       "score": 7,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "season": 1906,
+        "abbreviation": "CWS",
+        "teamName": "White Sox",
+        "locationName": "Chicago",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1906"
+        },
+        "shortName": "Chi White Sox",
+        "franchiseName": "Chicago",
+        "clubName": "White Sox"
+       },
+       "score": 1,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 2",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 2,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67233,
+     "gameType": "W",
+     "season": "1906",
+     "gameDate": "1906-10-11T09:33:00Z",
+     "officialDate": "1906-10-11",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "season": 1906,
+        "abbreviation": "CWS",
+        "teamName": "White Sox",
+        "locationName": "Chicago",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1906"
+        },
+        "shortName": "Chi White Sox",
+        "franchiseName": "Chicago",
+        "clubName": "White Sox"
+       },
+       "score": 3,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "season": 1906,
+        "abbreviation": "CHC",
+        "teamName": "Cubs",
+        "locationName": "Chicago",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1906"
+        },
+        "shortName": "Chi Cubs",
+        "franchiseName": "Chicago",
+        "clubName": "Cubs"
+       },
+       "score": 0,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 3",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 3,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67234,
+     "gameType": "W",
+     "season": "1906",
+     "gameDate": "1906-10-12T09:33:00Z",
+     "officialDate": "1906-10-12",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "season": 1906,
+        "abbreviation": "CHC",
+        "teamName": "Cubs",
+        "locationName": "Chicago",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1906"
+        },
+        "shortName": "Chi Cubs",
+        "franchiseName": "Chicago",
+        "clubName": "Cubs"
+       },
+       "score": 1,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "season": 1906,
+        "abbreviation": "CWS",
+        "teamName": "White Sox",
+        "locationName": "Chicago",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1906"
+        },
+        "shortName": "Chi White Sox",
+        "franchiseName": "Chicago",
+        "clubName": "White Sox"
+       },
+       "score": 0,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 4",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 4,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67235,
+     "gameType": "W",
+     "season": "1906",
+     "gameDate": "1906-10-13T09:33:00Z",
+     "officialDate": "1906-10-13",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "season": 1906,
+        "abbreviation": "CWS",
+        "teamName": "White Sox",
+        "locationName": "Chicago",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1906"
+        },
+        "shortName": "Chi White Sox",
+        "franchiseName": "Chicago",
+        "clubName": "White Sox"
+       },
+       "score": 8,
+       "isWinner": true
+      },
+      "home": {
+       "team": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "season": 1906,
+        "abbreviation": "CHC",
+        "teamName": "Cubs",
+        "locationName": "Chicago",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1906"
+        },
+        "shortName": "Chi Cubs",
+        "franchiseName": "Chicago",
+        "clubName": "Cubs"
+       },
+       "score": 6,
+       "isWinner": false
+      }
+     },
+     "description": "World Series Game 5",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 5,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "games": [
+    {
+     "gamePk": 67236,
+     "gameType": "W",
+     "season": "1906",
+     "gameDate": "1906-10-14T09:33:00Z",
+     "officialDate": "1906-10-14",
+     "status": {
+      "abstractGameState": "Final",
+      "codedGameState": "F",
+      "detailedState": "Final",
+      "statusCode": "F"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "id": 112,
+        "name": "Chicago Cubs",
+        "season": 1906,
+        "abbreviation": "CHC",
+        "teamName": "Cubs",
+        "locationName": "Chicago",
+        "league": {
+         "id": 104,
+         "name": "National League",
+         "abbreviation": "NL",
+         "season": "1906"
+        },
+        "shortName": "Chi Cubs",
+        "franchiseName": "Chicago",
+        "clubName": "Cubs"
+       },
+       "score": 3,
+       "isWinner": false
+      },
+      "home": {
+       "team": {
+        "id": 145,
+        "name": "Chicago White Sox",
+        "season": 1906,
+        "abbreviation": "CWS",
+        "teamName": "White Sox",
+        "locationName": "Chicago",
+        "league": {
+         "id": 103,
+         "name": "American League",
+         "abbreviation": "AL",
+         "season": "1906"
+        },
+        "shortName": "Chi White Sox",
+        "franchiseName": "Chicago",
+        "clubName": "White Sox"
+       },
+       "score": 8,
+       "isWinner": true
+      }
+     },
+     "description": "World Series Game 6",
+     "gamesInSeries": 7,
+     "seriesGameNumber": 6,
+     "seriesDescription": "World Series",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  }
+ ]
+}

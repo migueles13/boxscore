@@ -1,0 +1,187 @@
+{
+ "league_id": 6128,
+ "league_name": "Deutsche Baseball Liga Süd",
+ "season": 2026,
+ "rows": [
+  {
+   "rank": "1.",
+   "not_competing": "",
+   "team_name": "Heidenheim Heideköpfe",
+   "short_team_name": "HDH",
+   "match_count": 20,
+   "wins_count": 17,
+   "losses_count": 3,
+   "quota": ".850",
+   "games_behind": "0",
+   "streak": "W5",
+   "league_entry": {
+    "id": 45441,
+    "team": {
+     "id": 23585,
+     "name": "Heidenheim Heideköpfe",
+     "short_name": "HDH",
+     "clubs": [
+      {
+       "type": "Club",
+       "id": 408,
+       "name": "Heideköpfe",
+       "acronym": "HDH",
+       "short_name": "Heidenheim Heideköpfe",
+       "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/408/thumb/Heidekopf_Logo2018_clipped_rev_1.png?1773132925"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "rank": "2.",
+   "not_competing": "",
+   "team_name": "Guggenberger Legionäre",
+   "short_team_name": "REG",
+   "match_count": 20,
+   "wins_count": 15,
+   "losses_count": 5,
+   "quota": ".750",
+   "games_behind": "2",
+   "streak": "W4",
+   "league_entry": {
+    "id": 45440,
+    "team": {
+     "id": 23583,
+     "name": "Guggenberger Legionäre",
+     "short_name": "REG",
+     "clubs": [
+      {
+       "type": "Club",
+       "id": 14,
+       "name": "Legionäre",
+       "acronym": "REG",
+       "short_name": "Guggenberger Legionäre",
+       "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/014/thumb/Legion%C3%A4re_SCRIPT_Logo_GUGGENBERGER_L_CoB.png?1646045867"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "rank": "3.",
+   "not_competing": "",
+   "team_name": "Mainz Athletics",
+   "short_team_name": "MAI",
+   "match_count": 20,
+   "wins_count": 10,
+   "losses_count": 10,
+   "quota": ".500",
+   "games_behind": "7",
+   "streak": "L2",
+   "league_entry": {
+    "id": 45442,
+    "team": {
+     "id": 23587,
+     "name": "Mainz Athletics",
+     "short_name": "MAI",
+     "clubs": [
+      {
+       "type": "Club",
+       "id": 1,
+       "name": "Athletics",
+       "acronym": "MAI",
+       "short_name": "Mainz Athletics",
+       "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/001/thumb/as_logo.png?1587224970"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "rank": "4.",
+   "not_competing": "",
+   "team_name": "Stuttgart Reds",
+   "short_team_name": "STU",
+   "match_count": 20,
+   "wins_count": 9,
+   "losses_count": 11,
+   "quota": ".450",
+   "games_behind": "8",
+   "streak": "L4",
+   "league_entry": {
+    "id": 45444,
+    "team": {
+     "id": 23589,
+     "name": "Stuttgart Reds",
+     "short_name": "STU",
+     "clubs": [
+      {
+       "type": "Club",
+       "id": 436,
+       "name": "Reds",
+       "acronym": "STU",
+       "short_name": "Stuttgart Reds",
+       "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/436/thumb/Stuttgart_Reds.png?1772970751"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "rank": "5.",
+   "not_competing": "",
+   "team_name": "Gauting Indians",
+   "short_team_name": "GAU",
+   "match_count": 20,
+   "wins_count": 7,
+   "losses_count": 13,
+   "quota": ".350",
+   "games_behind": "10",
+   "streak": "W2",
+   "league_entry": {
+    "id": 45439,
+    "team": {
+     "id": 23582,
+     "name": "Gauting Indians",
+     "short_name": "GAU",
+     "clubs": [
+      {
+       "type": "Club",
+       "id": 30,
+       "name": "Indians",
+       "acronym": "GAU",
+       "short_name": "Gauting Indians",
+       "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/030/thumb/GI_Logo_I_Blue-Red-Otline_RGB.jpg?1681803869"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "rank": "6.",
+   "not_competing": "",
+   "team_name": "München-Haar Disciples",
+   "short_team_name": "HAA",
+   "match_count": 20,
+   "wins_count": 2,
+   "losses_count": 18,
+   "quota": ".100",
+   "games_behind": "15",
+   "streak": "L9",
+   "league_entry": {
+    "id": 45443,
+    "team": {
+     "id": 23588,
+     "name": "München-Haar Disciples",
+     "short_name": "HAA",
+     "clubs": [
+      {
+       "type": "Club",
+       "id": 35,
+       "name": "Disciples",
+       "acronym": "HAA",
+       "short_name": "Disciples München-Haar",
+       "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/035/thumb/00003009.png?1587224982"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

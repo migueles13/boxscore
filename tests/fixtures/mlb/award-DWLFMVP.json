@@ -1,0 +1,59 @@
+{
+ "awards": [
+  {
+   "id": "DWLFMVP",
+   "season": "2025",
+   "team": {
+    "id": 671
+   },
+   "player": {
+    "id": 444876,
+    "nameFirstLast": "Alcides Escobar"
+   }
+  },
+  {
+   "id": "DWLFMVP",
+   "season": "2024",
+   "team": {
+    "id": 671
+   },
+   "player": {
+    "id": 691406,
+    "nameFirstLast": "Junior Caminero"
+   }
+  },
+  {
+   "id": "DWLFMVP",
+   "season": "2023",
+   "team": {
+    "id": 672
+   },
+   "player": {
+    "id": 516631,
+    "nameFirstLast": "Gustavo Nunez"
+   }
+  },
+  {
+   "id": "DWLFMVP",
+   "season": "2022",
+   "team": {
+    "id": 672
+   },
+   "player": {
+    "id": 595751,
+    "nameFirstLast": "Jorge Alfaro"
+   }
+  },
+  {
+   "id": "DWLFMVP",
+   "season": "2021",
+   "team": {
+    "id": 670
+   },
+   "player": {
+    "id": 542303,
+    "nameFirstLast": "Marcell Ozuna"
+   }
+  }
+ ]
+}

@@ -1,0 +1,726 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head id="Head1"><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="x-ua-compatible" content="IE=9" /><title>
+	KBO
+</title><link rel="shortcut icon" type="image/x-icon" href="/images/common/favicon.ico" />
+	<link rel="stylesheet" type="text/css" href="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/min/css/common.min.css?version=20251030" />
+	<link rel="stylesheet" type="text/css" href="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/css/font.css?version=20251030"  crossorigin="anonymous"/>
+	<link rel="stylesheet" type="text/css" href="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/min/css/jquery-ui.min.css?version=20251030"/>
+	<script type="text/javascript" src="https://code.jquery.com/jquery-1.10.2.js"></script>
+	<script type="text/javascript" src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/min/js/common.min.js?version=20241219"></script>
+	<script type="text/javascript" src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/min/js/jquery-ui.min.js?version=20241219"></script>
+    
+
+
+<link rel="Stylesheet" type="text/css" href="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/min/css/layout.min.css?version=20251030" />
+
+<script type="text/javascript">    jQuery(function ($) { onLnb("0505"); });</script>
+
+
+
+
+    <script type="text/javascript">
+        (function (i, s, o, g, r, a, m) {
+        i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+            (i[r].q = i[r].q || []).push(arguments)
+        }, i[r].l = 1 * new Date(); a = s.createElement(o),
+            m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-15700655-22', 'auto');
+        ga('send', 'pageview');
+    </script>
+</head>
+<body>
+    <form method="post" action="./BattingByTeams02.aspx?codeTeam=HT" id="mainForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTExMjQxNDQ3OQ9kFgJmD2QWAmYPZBYCZg9kFgJmD2QWAgIDD2QWAgIDD2QWAgIBD2QWAgIBD2QWAgIBD2QWAgICDw8WAh4EVGV4dAUDS0lBZGRk4+uZS77jFJLOg6pi8emsoNAulR0=" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="60B5A288" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAXS/3jx5syEqFKte8t2CZki2E4cICodjCdim4JsrIdV9kcaVaDkq4TBwyAd9Dl2hVnBt3JdPOq+cXnIXgK8Yv3khX6AKhXomv366jg1GqThuYhJ9+WtcWZfibJf2gKogFoG7mbH" />
+        
+<script type="text/javascript">
+function playerSearch() {
+    if (document.getElementById("cphHeader_txtPlayerSearch").value == "Player Search") {
+
+    }
+    else {
+        __doPostBack('ctl00$ctl00$ctl00$ctl00$cphHeader$btnPlayerSearch','');
+    }
+}
+</script>
+<div id="header">
+	<div id="header_top">
+		<div id="srch_bar">
+			<div class="srch_box">
+				<ul>
+					<li><a href="http://www.koreabaseball.com/Default.aspx" class="on"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/common/ico_lang_ko.png" alt="korean" />&nbsp;<span>Korean</span></a></li>
+					<li><a href="/Etc/Sitemap.aspx"><span class="last">Sitemap</span></a></li>
+					
+					<li>
+						<fieldset class="srch_player">
+							<input name="ctl00$ctl00$ctl00$ctl00$cphHeader$txtPlayerSearch" type="text" id="cphHeader_txtPlayerSearch" title="Player Search" value="Player Search" onclick="javascript:this.value=&#39;&#39;;" /><input type="image" title="search" src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/common/btn_srch.png" onclick="javascript:playerSearch();" />
+						</fieldset>
+					</li>
+				</ul>
+			</div>
+		</div> <!--//srch_bar -->
+        <a id="cphHeader_btnPlayerSearch" href="javascript:__doPostBack(&#39;ctl00$ctl00$ctl00$ctl00$cphHeader$btnPlayerSearch&#39;,&#39;&#39;)"></a>
+		<div id="gnb" class="tabs">
+			<div class="gnb_tit">
+					<a href="/Default.aspx">
+						<img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/common/logo_kbo_k.png" alt="" />
+					</a>
+				
+			</div> <!--//gnb_tit -->
+			<ul class="tabMenu">
+				<li><a id="#tab1" href="/About/AboutKbo.aspx" class="depth_01"><span>ABOUT KBO</span></a></li>
+				<li><a id="#tab2" href="/Teams/TeamInformation.aspx" class="depth_02"><span>TEAMS</span></a></li>
+				<li><a id="#tab3" href="/Schedule/Scoreboard.aspx" class="depth_03"><span>SCHEDULE</span></a></li>
+				<li><a id="#tab4" href="/Standings/TeamStandings.aspx" class="depth_04"><span>STANDINGS</span></a></li>
+				<li class="last"><a id="#tab5" href="/stats/BattingTop5.aspx" class="depth_05"><span>STATS</span></a></li>
+			</ul>
+		</div> <!--//gnb -->
+	</div> <!--//header_top -->
+	<div class="gnb_sub tabContainer">
+		<div id="tab1" class="subarea tab-cont">
+			<ul>
+				<li><a href="/About/aboutkbo.aspx" class="about_01"><span>About KBO</span></a></li>
+				
+				<li class="last"><a href="/About/KBOProcedures.aspx" class="about_03"><span>KBO Procedures</span></a></li>
+				<!--<li class="last"><a href="/About/Changes.aspx" class="about_04"><span>Changes in 2015</span></a></li>-->
+			</ul>
+		</div> <!--//subarea -->
+		<div id="tab2" class="subarea tab-cont">
+			<ul>
+				<li><a href="/Teams/TeamInformation.aspx" class="team_01"><span>Team Information</span></a></li>
+				<li class="last"><a href="/Teams/PlayerSearch.aspx" class="team_02"><span>Player Search</span></a></li>
+			</ul>
+		</div> <!--//subarea -->
+		<div id="tab3" class="subarea tab-cont">
+			<ul>
+				<li><a href="/Schedule/Scoreboard.aspx" class="schedule_01"><span>Scoreboard</span></a></li>
+				<li class="last"><a href="/Schedule/DailySchedule.aspx" class="schedule_02"><span>Daily Schedule</span></a></li>
+			</ul>
+		</div> <!--//subarea -->
+		<div id="tab4" class="subarea tab-cont">
+			<ul>
+				<li class="last"><a href="/Standings/TeamStandings.aspx" class="standing_01"><span>Team Standings</span></a></li>
+			</ul>
+		</div> <!--//subarea -->
+		<div  id="tab5" class="subarea tab-cont">
+			<ul>
+				<li><a href="/stats/BattingTop5.aspx" class="stats_01 active"><span>Batting Top5</span></a></li>
+				<li><a href="/stats/PitchingTop5.aspx" class="stats_02"><span>Pitching Top5</span></a></li>
+				<li><a href="/stats/BattingLeaders.aspx" class="stats_03"><span>Batting Leaders</span></a></li>
+				<li><a href="/stats/PitchingLeaders.aspx" class="stats_04"><span>Pitching Leaders</span></a></li>
+				<li><a href="/stats/BattingByTeams.aspx" class="stats_05"><span>Batting By Teams</span></a></li>
+				<li><a href="/stats/PitchingByTeams.aspx" class="stats_06"><span>Pitching By Teams</span></a></li>
+				<li class="last"><a href="/stats/TeamStats.aspx" class="stats_07"><span>Team Stats</span></a></li>
+			</ul>
+		</div> <!--//subarea -->
+	</div> <!--//gnb_sub -->
+</div> <!--//header -->
+
+        
+
+<div id="container">
+	
+<div id="lnb">
+    <h2 class="stats"><span>stats</span></h2>
+	<ul>
+		<li><a id="lnb0501" href="/Stats/BattingTop5.aspx" class="lnb_stats_01"><span>batting top5</span></a></li>
+		<li><a id="lnb0502" href="/Stats/PitchingTop5.aspx" class="lnb_stats_02"><span>pitching top5</span></a></li>
+		<li><a id="lnb0503" href="/Stats/BattingLeaders.aspx" class="lnb_stats_03"><span>batting leaders</span></a></li>
+		<li><a id="lnb0504" href="/Stats/PitchingLeaders.aspx" class="lnb_stats_04"><span>pitching leaders</span></a></li>
+		<li><a id="lnb0505" href="/Stats/BattingByTeams.aspx" class="lnb_stats_05"><span>batting by teams</span></a></li>
+		<li><a id="lnb0506" href="/Stats/PitchingByTeams.aspx" class="lnb_stats_06"><span>pitching by teams</span></a></li>
+		<li><a id="lnb0507" href="/Stats/TeamStats.aspx" class="lnb_stats_07"><span>team stats</span></a></li>
+	</ul>
+</div> <!--//lnb -->
+
+<div id="contents">
+	<div class="tit_sub">
+		<div class="nav">
+			<ul>
+				<li class="home"><a href="/Default.aspx"><span>HOME</span></a> <span class="arrow">&gt;</span></li>
+				<li><a href="/Stats/BattingTop5.aspx"><span>STATS</span></a> <span class="arrow">&gt;</span></li>
+				<li class="last"><a href="/Stats/BattingByTeams.aspx"><span>Batting by Teams</span></a></li>
+			</ul>
+		</div>
+		<h3 class="stats05"><span>batting by teams</span></h3>
+	</div>
+    
+    <input type="hidden" name="ctl00$ctl00$ctl00$ctl00$cphContainer$cphContainer$cphContent$cphContent$PAGE_NO" id="cphContainer_cphContainer_cphContent_cphContent_PAGE_NO" value="1" />
+	<input type="hidden" name="ctl00$ctl00$ctl00$ctl00$cphContainer$cphContainer$cphContent$cphContent$hdTeamCD" id="cphContainer_cphContainer_cphContent_cphContent_hdTeamCD" value="&lt;%=tempTeam%>" />
+
+	<div class="inner">
+		<div class="tabarea">
+			<div class="sub_tab team_select">
+				<ul>
+					<li class="on">
+						<a href="javascript:changeTeam('HT');" class="ebl_h31_ht">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_HT.png" alt="" /></span>	
+							<h4><span>KIA</span></h4>
+						</a>
+					</li>		
+					<li class="">
+						<a href="javascript:changeTeam('SS');" class="ebl_h31_ss">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_SS.png" alt="" /></span>
+							<h4><span>SAMSUNG</span></h4>
+						</a>
+					</li>	
+					<li class="">
+						<a href="javascript:changeTeam('LG');" class="ebl_h31_lg">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_LG.png" alt="" /></span>
+							<h4><span>LG</span></h4>
+						</a>
+					</li>  
+					<li class="">
+						<a href="javascript:changeTeam('OB');" class="ebl_h31_ob">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_OB.png" alt="" /></span>
+							<h4><span>DOOSAN</span></h4>
+						</a>
+					</li>
+					<li class="">
+						<a href="javascript:changeTeam('KT');" class="ebl_h31_kt">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_KT.png" alt="" /></span>
+							<h4><span>KT</span></h4>
+						</a>
+					</li> 
+					<li class="">
+						<a href="javascript:changeTeam('SK');" class="ebl_h31_sk">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_SK.png" alt="" /></span>
+							<h4><span>SSG</span></h4>
+						</a>
+					</li> 
+                     <li class="ebl_lt "> <!--//롯데만 li width 별도 처리 -->
+						<a href="javascript:changeTeam('LT');" class="ebl_h31_lt">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_LT.png" alt="" /></span>
+							<h4><span>LOTTE</span></h4>
+						</a>
+					</li>  				
+                    <li class="last ">
+						<a href="javascript:changeTeam('HH');" class="ebl_h31_hh">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_HH.png" alt="" /></span>
+							<h4><span>HANWHA</span></h4>
+						</a>
+					</li>  
+                    <li class="">
+						<a href="javascript:changeTeam('NC');" class="ebl_h31_nc">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_NC.png" alt="" /></span>
+							<h4><span>NC</span></h4>
+						</a>
+					</li>  
+					<li class="">
+						<a href="javascript:changeTeam('WO');" class="ebl_h31_wo">
+							<span class="emb"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/2026/ebl_h31_WO.png" alt="" /></span>
+							<h4><span>KIWOOM</span></h4>
+						</a>
+					</li> 
+				</ul>
+			</div>
+			<div class="sub_tab_inner">
+				<div class="uifix">
+					<div class="team_tit">
+						<h5><span><span id="cphContainer_cphContainer_cphContent_cphContent_lblTitle">KIA</span> Batting Stats</span></h5>
+					</div>
+					<div class="paging">
+						<dl>
+							<dt>STATS :</dt>
+							<dd><a href="/Stats/BattingByTeams.aspx?codeTeam=<%=tempTeam%>"><span>Page1</span></a>/</dd>
+							<dd class="on"><a href="/Stats/BattingByTeams02.aspx?codeTeam=<%=tempTeam%>"><span>Page2</span></a></dd>
+						</dl>
+					</div>
+				</div>
+
+				<div class="tbl_common tbl_stats">
+					<table summary="samsung batting stats">
+						<thead>
+							<tr>
+								<th scope="col"><span>PLAYER</span></th>
+								<th scope="col"><span>TEAM</span></th>
+								<th scope="col"><span>BB</span></th>
+								<th scope="col"><span>IBB</span></th>
+								<th scope="col"><span>HBP</span></th>
+								<th scope="col"><span>SO</span></th>
+								<th scope="col"><span>GIDP</span></th>
+								<th scope="col"><span>SLG</span></th>
+								<th scope="col"><span>OBP</span></th>
+								<th scope="col"><span>E</span></th>
+								<th scope="col"><span>SBPCT</span></th>
+								<th scope="col"><span>BB/K</span></th>
+								<th scope="col"><span>XBH/H</span></th>
+								<th scope="col"><span>MH</span></th>
+								<th scope="col"><span>OPS</span></th>
+								<th scope="col"><span>RISP</span></th>
+								<th scope="col"><span>PH</span></th>
+							</tr>
+						</thead>
+						<tbody>
+                            
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=56626" class="stats_player">CASTRO Harold</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">20</td>
+								<td title="IBB">2</td>
+								<td title="HBP">6</td>
+								<td title="SO">63</td>
+								<td title="GIDP">8</td>
+								<td title="SLG">0.564</td>
+								<td title="OBP">0.364</td>
+								<td title="E">2</td>
+								<td title="SBPCT">100.0%</td>
+								<td title="BB/K">0.32</td>
+								<td title="XBH/H">0.405</td>
+								<td title="MH">40</td>
+								<td title="OPS">0.928</td>
+								<td title="RISP">0.367</td>
+								<td title="PH">0.000</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=52605" class="stats_player">KIM Do Yeong</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">85</td>
+								<td title="IBB">11</td>
+								<td title="HBP">7</td>
+								<td title="SO">103</td>
+								<td title="GIDP">8</td>
+								<td title="SLG">0.647</td>
+								<td title="OBP">0.413</td>
+								<td title="E">10</td>
+								<td title="SBPCT">91.7%</td>
+								<td title="BB/K">0.83</td>
+								<td title="XBH/H">0.497</td>
+								<td title="MH">39</td>
+								<td title="OPS">1.060</td>
+								<td title="RISP">0.377</td>
+								<td title="PH">0.000</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=62947" class="stats_player">NA Sung Bum</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">58</td>
+								<td title="IBB">2</td>
+								<td title="HBP">8</td>
+								<td title="SO">158</td>
+								<td title="GIDP">12</td>
+								<td title="SLG">0.541</td>
+								<td title="OBP">0.379</td>
+								<td title="E">4</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.37</td>
+								<td title="XBH/H">0.383</td>
+								<td title="MH">45</td>
+								<td title="OPS">0.920</td>
+								<td title="RISP">0.353</td>
+								<td title="PH">0.000</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=55636" class="stats_player">PARK Jae Hyun</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">29</td>
+								<td title="IBB">2</td>
+								<td title="HBP">1</td>
+								<td title="SO">108</td>
+								<td title="GIDP">4</td>
+								<td title="SLG">0.470</td>
+								<td title="OBP">0.332</td>
+								<td title="E">3</td>
+								<td title="SBPCT">84.0%</td>
+								<td title="BB/K">0.27</td>
+								<td title="XBH/H">0.311</td>
+								<td title="MH">45</td>
+								<td title="OPS">0.802</td>
+								<td title="RISP">0.342</td>
+								<td title="PH">0.000</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=67609" class="stats_player">PARK Jung Woo</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">19</td>
+								<td title="IBB">0</td>
+								<td title="HBP">5</td>
+								<td title="SO">29</td>
+								<td title="GIDP">1</td>
+								<td title="SLG">0.346</td>
+								<td title="OBP">0.403</td>
+								<td title="E">1</td>
+								<td title="SBPCT">75.0%</td>
+								<td title="BB/K">0.66</td>
+								<td title="XBH/H">0.132</td>
+								<td title="MH">7</td>
+								<td title="OPS">0.749</td>
+								<td title="RISP">0.306</td>
+								<td title="PH">0.333</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=78603" class="stats_player">KIM Sun Bin</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">69</td>
+								<td title="IBB">1</td>
+								<td title="HBP">7</td>
+								<td title="SO">50</td>
+								<td title="GIDP">11</td>
+								<td title="SLG">0.346</td>
+								<td title="OBP">0.386</td>
+								<td title="E">5</td>
+								<td title="SBPCT">100.0%</td>
+								<td title="BB/K">1.38</td>
+								<td title="XBH/H">0.192</td>
+								<td title="MH">37</td>
+								<td title="OPS">0.732</td>
+								<td title="RISP">0.294</td>
+								<td title="PH">0.500</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=68646" class="stats_player">HAN Jun Su</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">56</td>
+								<td title="IBB">3</td>
+								<td title="HBP">10</td>
+								<td title="SO">61</td>
+								<td title="GIDP">13</td>
+								<td title="SLG">0.420</td>
+								<td title="OBP">0.402</td>
+								<td title="E">5</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.92</td>
+								<td title="XBH/H">0.337</td>
+								<td title="MH">25</td>
+								<td title="OPS">0.822</td>
+								<td title="RISP">0.306</td>
+								<td title="PH">0.400</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=65653" class="stats_player">KIM Ho Ryung</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">35</td>
+								<td title="IBB">1</td>
+								<td title="HBP">4</td>
+								<td title="SO">156</td>
+								<td title="GIDP">10</td>
+								<td title="SLG">0.400</td>
+								<td title="OBP">0.312</td>
+								<td title="E">4</td>
+								<td title="SBPCT">73.9%</td>
+								<td title="BB/K">0.22</td>
+								<td title="XBH/H">0.300</td>
+								<td title="MH">47</td>
+								<td title="OPS">0.712</td>
+								<td title="RISP">0.224</td>
+								<td title="PH">0.000</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=52634" class="stats_player">PARK Sang Jun</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">20</td>
+								<td title="IBB">0</td>
+								<td title="HBP">2</td>
+								<td title="SO">42</td>
+								<td title="GIDP">0</td>
+								<td title="SLG">0.400</td>
+								<td title="OBP">0.380</td>
+								<td title="E">4</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.48</td>
+								<td title="XBH/H">0.250</td>
+								<td title="MH">8</td>
+								<td title="OPS">0.780</td>
+								<td title="RISP">0.205</td>
+								<td title="PH">0.111</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=56637" class="stats_player">KIM Min Kyu</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">2</td>
+								<td title="IBB">0</td>
+								<td title="HBP">1</td>
+								<td title="SO">16</td>
+								<td title="GIDP">1</td>
+								<td title="SLG">0.408</td>
+								<td title="OBP">0.308</td>
+								<td title="E">1</td>
+								<td title="SBPCT">88.2%</td>
+								<td title="BB/K">0.13</td>
+								<td title="XBH/H">0.462</td>
+								<td title="MH">2</td>
+								<td title="OPS">0.716</td>
+								<td title="RISP">0.214</td>
+								<td title="PH">0.333</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=56613" class="stats_player">ADERLIN Rodriguez</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">7</td>
+								<td title="IBB">0</td>
+								<td title="HBP">1</td>
+								<td title="SO">25</td>
+								<td title="GIDP">4</td>
+								<td title="SLG">0.554</td>
+								<td title="OBP">0.308</td>
+								<td title="E">4</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.28</td>
+								<td title="XBH/H">0.469</td>
+								<td title="MH">8</td>
+								<td title="OPS">0.862</td>
+								<td title="RISP">0.355</td>
+								<td title="PH">0.000</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=56632" class="stats_player">DALE Jarryd</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">13</td>
+								<td title="IBB">1</td>
+								<td title="HBP">0</td>
+								<td title="SO">14</td>
+								<td title="GIDP">4</td>
+								<td title="SLG">0.316</td>
+								<td title="OBP">0.328</td>
+								<td title="E">9</td>
+								<td title="SBPCT">100.0%</td>
+								<td title="BB/K">0.93</td>
+								<td title="XBH/H">0.167</td>
+								<td title="MH">6</td>
+								<td title="OPS">0.644</td>
+								<td title="RISP">0.174</td>
+								<td title="PH">0.500</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=78122" class="stats_player">KIM Tae Gun</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">15</td>
+								<td title="IBB">0</td>
+								<td title="HBP">10</td>
+								<td title="SO">26</td>
+								<td title="GIDP">9</td>
+								<td title="SLG">0.383</td>
+								<td title="OBP">0.328</td>
+								<td title="E">1</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.58</td>
+								<td title="XBH/H">0.296</td>
+								<td title="MH">12</td>
+								<td title="OPS">0.711</td>
+								<td title="RISP">0.200</td>
+								<td title="PH">0.000</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=62700" class="stats_player">HA Ju Suk</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">12</td>
+								<td title="IBB">0</td>
+								<td title="HBP">5</td>
+								<td title="SO">63</td>
+								<td title="GIDP">3</td>
+								<td title="SLG">0.351</td>
+								<td title="OBP">0.300</td>
+								<td title="E">7</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.19</td>
+								<td title="XBH/H">0.268</td>
+								<td title="MH">12</td>
+								<td title="OPS">0.651</td>
+								<td title="RISP">0.205</td>
+								<td title="PH">0.333</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=52628" class="stats_player">HAN Seung Yeon</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">5</td>
+								<td title="IBB">0</td>
+								<td title="HBP">2</td>
+								<td title="SO">11</td>
+								<td title="GIDP">0</td>
+								<td title="SLG">0.379</td>
+								<td title="OBP">0.389</td>
+								<td title="E">1</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.45</td>
+								<td title="XBH/H">0.286</td>
+								<td title="MH">1</td>
+								<td title="OPS">0.768</td>
+								<td title="RISP">0.125</td>
+								<td title="PH">0.167</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=68504" class="stats_player">LEE Ho Yeon</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">9</td>
+								<td title="IBB">0</td>
+								<td title="HBP">2</td>
+								<td title="SO">18</td>
+								<td title="GIDP">3</td>
+								<td title="SLG">0.359</td>
+								<td title="OBP">0.347</td>
+								<td title="E">1</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.50</td>
+								<td title="XBH/H">0.333</td>
+								<td title="MH">1</td>
+								<td title="OPS">0.706</td>
+								<td title="RISP">0.250</td>
+								<td title="PH">0.500</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=66614" class="stats_player">KIM Kyu Sung</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">19</td>
+								<td title="IBB">0</td>
+								<td title="HBP">1</td>
+								<td title="SO">46</td>
+								<td title="GIDP">2</td>
+								<td title="SLG">0.292</td>
+								<td title="OBP">0.298</td>
+								<td title="E">9</td>
+								<td title="SBPCT">80.0%</td>
+								<td title="BB/K">0.41</td>
+								<td title="XBH/H">0.227</td>
+								<td title="MH">5</td>
+								<td title="OPS">0.590</td>
+								<td title="RISP">0.321</td>
+								<td title="PH">0.375</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=66354" class="stats_player">JOO Hyo Sang</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">2</td>
+								<td title="IBB">0</td>
+								<td title="HBP">0</td>
+								<td title="SO">6</td>
+								<td title="GIDP">0</td>
+								<td title="SLG">0.227</td>
+								<td title="OBP">0.292</td>
+								<td title="E">0</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.33</td>
+								<td title="XBH/H">0.000</td>
+								<td title="MH">0</td>
+								<td title="OPS">0.519</td>
+								<td title="RISP">0.250</td>
+								<td title="PH">0.000</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=69636" class="stats_player">OH Sun Woo</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">10</td>
+								<td title="IBB">0</td>
+								<td title="HBP">2</td>
+								<td title="SO">22</td>
+								<td title="GIDP">0</td>
+								<td title="SLG">0.397</td>
+								<td title="OBP">0.318</td>
+								<td title="E">2</td>
+								<td title="SBPCT">0.0%</td>
+								<td title="BB/K">0.45</td>
+								<td title="XBH/H">0.533</td>
+								<td title="MH">1</td>
+								<td title="OPS">0.715</td>
+								<td title="RISP">0.100</td>
+								<td title="PH">0.222</td>
+							</tr>
+							
+							<tr>
+								<td class="loop_l" title="PLAYER"><a href="/teams/playerinfohitter/summary.aspx?pcode=69727" class="stats_player">BYUN Woo Hyuk</a></td>
+								<td title="TEAM">KIA</td>
+								<td title="BB">5</td>
+								<td title="IBB">0</td>
+								<td title="HBP">1</td>
+								<td title="SO">27</td>
+								<td title="GIDP">3</td>
+								<td title="SLG">0.333</td>
+								<td title="OBP">0.250</td>
+								<td title="E">2</td>
+								<td title="SBPCT">100.0%</td>
+								<td title="BB/K">0.19</td>
+								<td title="XBH/H">0.313</td>
+								<td title="MH">1</td>
+								<td title="OPS">0.583</td>
+								<td title="RISP">0.107</td>
+								<td title="PH">0.143</td>
+							</tr>
+							
+						</tbody>
+					</table>
+				</div> <!--//tbl_common -->
+			</div> <!--//sub_tab_inner -->
+		</div> <!--//tabarea -->
+	</div> <!--//inner -->
+</div> <!--//contents -->
+
+
+</div> <!--//container -->
+
+
+        
+
+<div id="footer">
+	<div class="kbo_home">
+		<a href="/Default.aspx" title="kbo homepage"><span>KBO</span></a>
+	</div>
+	<div class="ebl">
+		<ul>
+			<li><a href="http://www.tigers.co.kr" class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_HT.png" alt="" /></a></li>
+			<li><a href="http://www.samsunglions.com" class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_SS.png" alt="" /></a></li>
+			<li><a href="http://www.lgtwins.com" class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_LG.png" alt="" /></a></li>
+			<li><a href="http://www.doosanbears.com" class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_OB.png" alt="" /></a></li>
+			<li><a href="http://ktwiz.co.kr"  class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_KT.png" alt="" /></a></li>
+			<li><a href="http://www.ssglanders.com" class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_SK.png" alt="" /></a></li>
+            <li><a href="http://www.giantsclub.com" class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_LT.png" alt="" /></a></li>
+			<li class="last"><a href="http://www.hanwhaeagles.co.kr" class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_HH.png" alt="" /></a></li>        
+			<li><a href="http://www.ncdinos.com" class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_NC.png" alt="" /></a></li>
+			<li><a href="http://www.heroesbaseball.co.kr" class="" target="_blank" title="link title"><img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/ebl/regular/fixed/ebl_ft_WO.png" alt="" /></a></li>
+		</ul>
+		<p>&copy; Korea Baseball Organization, 278 Gangnam-daero, Gangnam-gu, Seoul, Korea 06258 TEL 02) 3460-4600</p>
+		<p>This is the official KBO website for our fans operated by sports2i co. LTD. </p>
+		<p>
+			Copyright&copy; 2010~2016 KBO. All rights reserved.
+			<img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/common/ico_w3c.png" alt="W3C 웹표준XHTML 1.0 Transitional준수" />
+		</p>
+	</div> <!--//ebl -->
+	<div class="verisign">
+		<img src="//6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/eng/resources/images/common/ico_verisign.png" alt="" />
+	</div>
+</div> <!--//footer -->
+
+
+    
+
+<script type="text/javascript">
+//<![CDATA[
+function movepage(page_no) {
+                document.getElementById('cphContainer_cphContainer_cphContent_cphContent_PAGE_NO').value = page_no;
+
+                var frm = document.getElementById('mainForm');
+                frm.submit();
+            }
+        function changeTeam(teamCode) {
+            document.getElementById('cphContainer_cphContainer_cphContent_cphContent_hdTeamCD').value = teamCode;
+            var frm = document.getElementById('mainForm');
+            frm.submit();
+        }//]]>
+</script>
+</form>
+</body>
+</html>

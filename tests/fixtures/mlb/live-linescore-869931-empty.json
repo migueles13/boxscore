@@ -1,0 +1,155 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "currentInning": 1,
+ "currentInningOrdinal": "1st",
+ "inningState": "Top",
+ "inningHalf": "Top",
+ "isTopInning": true,
+ "scheduledInnings": 9,
+ "innings": [
+  {
+   "num": 1,
+   "ordinalNum": "1st",
+   "home": {
+    "hits": 0,
+    "errors": 0,
+    "leftOnBase": 0
+   },
+   "away": {
+    "runs": 1,
+    "hits": 1,
+    "errors": 0,
+    "leftOnBase": 0
+   }
+  }
+ ],
+ "teams": {
+  "home": {
+   "runs": 0,
+   "hits": 0,
+   "errors": 0,
+   "leftOnBase": 0
+  },
+  "away": {
+   "runs": 1,
+   "hits": 1,
+   "errors": 0,
+   "leftOnBase": 0
+  }
+ },
+ "defense": {
+  "pitcher": {
+   "id": 501625,
+   "fullName": "Jose Alvarez",
+   "link": "/api/v1/people/501625",
+   "nameSlug": "jose-alvarez-501625"
+  },
+  "catcher": {
+   "id": 491696,
+   "fullName": "Jesús Sucre",
+   "link": "/api/v1/people/491696",
+   "nameSlug": "jesus-sucre-491696"
+  },
+  "first": {
+   "id": 541650,
+   "fullName": "Hernán Pérez",
+   "link": "/api/v1/people/541650",
+   "nameSlug": "hernan-perez-541650"
+  },
+  "second": {
+   "id": 685332,
+   "fullName": "Carlos Mendoza",
+   "link": "/api/v1/people/685332",
+   "nameSlug": "carlos-mendoza-685332"
+  },
+  "third": {
+   "id": 665987,
+   "fullName": "Leonel Valera",
+   "link": "/api/v1/people/665987",
+   "nameSlug": "leonel-valera-665987"
+  },
+  "shortstop": {
+   "id": 665836,
+   "fullName": "Antonio Pinero",
+   "link": "/api/v1/people/665836",
+   "nameSlug": "antonio-pinero-665836"
+  },
+  "left": {
+   "id": 694224,
+   "fullName": "Gabriel Gonzalez",
+   "link": "/api/v1/people/694224",
+   "nameSlug": "gabriel-gonzalez-694224"
+  },
+  "center": {
+   "id": 607439,
+   "fullName": "Herlis Rodriguez",
+   "link": "/api/v1/people/607439",
+   "nameSlug": "herlis-rodriguez-607439"
+  },
+  "right": {
+   "id": 660630,
+   "fullName": "Romer Cuadrado",
+   "link": "/api/v1/people/660630",
+   "nameSlug": "romer-cuadrado-660630"
+  },
+  "batter": {
+   "id": 607439,
+   "fullName": "Herlis Rodriguez",
+   "link": "/api/v1/people/607439",
+   "nameSlug": "herlis-rodriguez-607439"
+  },
+  "onDeck": {
+   "id": 694224,
+   "fullName": "Gabriel Gonzalez",
+   "link": "/api/v1/people/694224",
+   "nameSlug": "gabriel-gonzalez-694224"
+  },
+  "inHole": {
+   "id": 685332,
+   "fullName": "Carlos Mendoza",
+   "link": "/api/v1/people/685332",
+   "nameSlug": "carlos-mendoza-685332"
+  },
+  "battingOrder": 1,
+  "team": {
+   "id": 694,
+   "name": "Caribes de Anzoategui",
+   "link": "/api/v1/teams/694"
+  }
+ },
+ "offense": {
+  "batter": {
+   "id": 800325,
+   "fullName": "Luis Lara",
+   "link": "/api/v1/people/800325",
+   "nameSlug": "luis-lara-800325"
+  },
+  "onDeck": {
+   "id": 677587,
+   "fullName": "Brayan Rocchio",
+   "link": "/api/v1/people/677587",
+   "nameSlug": "brayan-rocchio-677587"
+  },
+  "inHole": {
+   "id": 665922,
+   "fullName": "Símon Muzziotti",
+   "link": "/api/v1/people/665922",
+   "nameSlug": "simon-muzziotti-665922"
+  },
+  "pitcher": {
+   "id": 605636,
+   "fullName": "Henry Centeno",
+   "link": "/api/v1/people/605636",
+   "nameSlug": "henry-centeno-605636"
+  },
+  "battingOrder": 1,
+  "team": {
+   "id": 698,
+   "name": "Tiburones de La Guaira",
+   "link": "/api/v1/teams/698"
+  }
+ },
+ "balls": 2,
+ "strikes": 2,
+ "outs": 0
+}

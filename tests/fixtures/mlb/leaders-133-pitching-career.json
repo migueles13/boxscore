@@ -1,0 +1,616 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "leagueLeaders": [
+  {
+   "leaderCategory": "strikeouts",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "1985",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 120616,
+      "fullName": "Eddie Plank",
+      "link": "/api/v1/people/120616",
+      "firstName": "Eddie",
+      "lastName": "Plank",
+      "nameSlug": "eddie-plank-120616"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 2,
+     "value": "1576",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 123767,
+      "fullName": "Rube Waddell",
+      "link": "/api/v1/people/123767",
+      "firstName": "Rube",
+      "lastName": "Waddell",
+      "nameSlug": "rube-waddell-123767"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 3,
+     "value": "1536",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 110850,
+      "fullName": "Chief Bender",
+      "link": "/api/v1/people/110850",
+      "firstName": "Chief",
+      "lastName": "Bender",
+      "nameSlug": "chief-bender-110850"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 4,
+     "value": "1523",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 115201,
+      "fullName": "Lefty Grove",
+      "link": "/api/v1/people/115201",
+      "firstName": "Lefty",
+      "lastName": "Grove",
+      "nameSlug": "lefty-grove-115201"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": "1520",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 116334,
+      "fullName": "Catfish Hunter",
+      "link": "/api/v1/people/116334",
+      "firstName": "Catfish",
+      "lastName": "Hunter",
+      "nameSlug": "catfish-hunter-116334"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    }
+   ],
+   "statGroup": "pitching",
+   "totalSplits": 972
+  },
+  {
+   "leaderCategory": "saves",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "320",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 113726,
+      "fullName": "Dennis Eckersley",
+      "link": "/api/v1/people/113726",
+      "firstName": "Dennis",
+      "lastName": "Eckersley",
+      "nameSlug": "dennis-eckersley-113726"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 2,
+     "value": "136",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114129,
+      "fullName": "Rollie Fingers",
+      "link": "/api/v1/people/114129",
+      "firstName": "Rollie",
+      "lastName": "Fingers",
+      "nameSlug": "rollie-fingers-114129"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 3,
+     "value": "100",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 123163,
+      "fullName": "Billy Taylor",
+      "link": "/api/v1/people/123163",
+      "firstName": "Billy",
+      "lastName": "Taylor",
+      "nameSlug": "billy-taylor-123163"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 4,
+     "value": "94",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 434718,
+      "fullName": "Huston Street",
+      "link": "/api/v1/people/434718",
+      "firstName": "Huston",
+      "lastName": "Street",
+      "nameSlug": "huston-street-434718"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": "75",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 457732,
+      "fullName": "Andrew Bailey",
+      "link": "/api/v1/people/457732",
+      "firstName": "Andrew",
+      "lastName": "Bailey",
+      "nameSlug": "andrew-bailey-457732"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": "75",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 116414,
+      "fullName": "Jason Isringhausen",
+      "link": "/api/v1/people/116414",
+      "firstName": "Jason",
+      "lastName": "Isringhausen",
+      "nameSlug": "jason-isringhausen-116414"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    }
+   ],
+   "statGroup": "pitching",
+   "totalSplits": 347
+  },
+  {
+   "leaderCategory": "earnedRunAverage",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "1.97",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 123767,
+      "fullName": "Rube Waddell",
+      "link": "/api/v1/people/123767",
+      "firstName": "Rube",
+      "lastName": "Waddell",
+      "nameSlug": "rube-waddell-123767"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 2,
+     "value": "2.15",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 119368,
+      "fullName": "Cy Morgan",
+      "link": "/api/v1/people/119368",
+      "firstName": "Cy",
+      "lastName": "Morgan",
+      "nameSlug": "cy-morgan-119368"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 3,
+     "value": "2.32",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 110850,
+      "fullName": "Chief Bender",
+      "link": "/api/v1/people/110850",
+      "firstName": "Chief",
+      "lastName": "Bender",
+      "nameSlug": "chief-bender-110850"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 4,
+     "value": "2.39",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 120616,
+      "fullName": "Eddie Plank",
+      "link": "/api/v1/people/120616",
+      "firstName": "Eddie",
+      "lastName": "Plank",
+      "nameSlug": "eddie-plank-120616"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": "2.60",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112639,
+      "fullName": "Jack Coombs",
+      "link": "/api/v1/people/112639",
+      "firstName": "Jack",
+      "lastName": "Coombs",
+      "nameSlug": "jack-coombs-112639"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    }
+   ],
+   "statGroup": "pitching",
+   "totalSplits": 50
+  },
+  {
+   "leaderCategory": "wins",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "284",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 120616,
+      "fullName": "Eddie Plank",
+      "link": "/api/v1/people/120616",
+      "firstName": "Eddie",
+      "lastName": "Plank",
+      "nameSlug": "eddie-plank-120616"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 2,
+     "value": "195",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 115201,
+      "fullName": "Lefty Grove",
+      "link": "/api/v1/people/115201",
+      "firstName": "Lefty",
+      "lastName": "Grove",
+      "nameSlug": "lefty-grove-115201"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 3,
+     "value": "193",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 110850,
+      "fullName": "Chief Bender",
+      "link": "/api/v1/people/110850",
+      "firstName": "Chief",
+      "lastName": "Bender",
+      "nameSlug": "chief-bender-110850"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 4,
+     "value": "171",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 121426,
+      "fullName": "Eddie Rommel",
+      "link": "/api/v1/people/121426",
+      "firstName": "Eddie",
+      "lastName": "Rommel",
+      "nameSlug": "eddie-rommel-121426"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": "161",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 116334,
+      "fullName": "Catfish Hunter",
+      "link": "/api/v1/people/116334",
+      "firstName": "Catfish",
+      "lastName": "Hunter",
+      "nameSlug": "catfish-hunter-116334"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    }
+   ],
+   "statGroup": "pitching",
+   "totalSplits": 656
+  }
+ ]
+}

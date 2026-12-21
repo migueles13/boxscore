@@ -1,0 +1,214 @@
+{
+ "awards": [
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 118,
+    "name": "Kansas City Royals",
+    "season": 2025,
+    "abbreviation": "KC",
+    "teamName": "Royals"
+   },
+   "player": {
+    "id": 677951,
+    "primaryPosition": {
+     "name": "Shortstop",
+     "abbreviation": "SS"
+    },
+    "nameFirstLast": "Bobby Witt Jr."
+   }
+  },
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 111,
+    "name": "Boston Red Sox",
+    "season": 2025,
+    "abbreviation": "BOS",
+    "teamName": "Red Sox"
+   },
+   "player": {
+    "id": 678882,
+    "primaryPosition": {
+     "name": "Outfielder",
+     "abbreviation": "CF"
+    },
+    "nameFirstLast": "Ceddanne Rafaela"
+   }
+  },
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 116,
+    "name": "Detroit Tigers",
+    "season": 2025,
+    "abbreviation": "DET",
+    "teamName": "Tigers"
+   },
+   "player": {
+    "id": 693307,
+    "primaryPosition": {
+     "name": "Catcher",
+     "abbreviation": "C"
+    },
+    "nameFirstLast": "Dillon Dingler"
+   }
+  },
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 118,
+    "name": "Kansas City Royals",
+    "season": 2025,
+    "abbreviation": "KC",
+    "teamName": "Royals"
+   },
+   "player": {
+    "id": 672580,
+    "primaryPosition": {
+     "name": "Third Base",
+     "abbreviation": "3B"
+    },
+    "nameFirstLast": "Maikel Garcia"
+   }
+  },
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 140,
+    "name": "Texas Rangers",
+    "season": 2025,
+    "abbreviation": "TEX",
+    "teamName": "Rangers"
+   },
+   "player": {
+    "id": 543760,
+    "primaryPosition": {
+     "name": "Second Base",
+     "abbreviation": "2B"
+    },
+    "nameFirstLast": "Marcus Semien"
+   }
+  },
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 117,
+    "name": "Houston Astros",
+    "season": 2025,
+    "abbreviation": "HOU",
+    "teamName": "Astros"
+   },
+   "player": {
+    "id": 643289,
+    "primaryPosition": {
+     "name": "Utility",
+     "abbreviation": "UT"
+    },
+    "nameFirstLast": "Mauricio Dubón"
+   }
+  },
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 147,
+    "name": "New York Yankees",
+    "season": 2025,
+    "abbreviation": "NYY",
+    "teamName": "Yankees"
+   },
+   "player": {
+    "id": 608331,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Max Fried"
+   }
+  },
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 114,
+    "name": "Cleveland Guardians",
+    "season": 2025,
+    "abbreviation": "CLE",
+    "teamName": "Guardians"
+   },
+   "player": {
+    "id": 680757,
+    "primaryPosition": {
+     "name": "Outfielder",
+     "abbreviation": "LF"
+    },
+    "nameFirstLast": "Steven Kwan"
+   }
+  },
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 141,
+    "name": "Toronto Blue Jays",
+    "season": 2025,
+    "abbreviation": "TOR",
+    "teamName": "Blue Jays"
+   },
+   "player": {
+    "id": 664034,
+    "primaryPosition": {
+     "name": "First Base",
+     "abbreviation": "1B"
+    },
+    "nameFirstLast": "Ty France"
+   }
+  },
+  {
+   "id": "ALGG",
+   "name": "Rawlings AL Gold Glove",
+   "date": "2025-11-02",
+   "season": "2025",
+   "team": {
+    "id": 111,
+    "name": "Boston Red Sox",
+    "season": 2025,
+    "abbreviation": "BOS",
+    "teamName": "Red Sox"
+   },
+   "player": {
+    "id": 677800,
+    "primaryPosition": {
+     "name": "Outfielder",
+     "abbreviation": "RF"
+    },
+    "nameFirstLast": "Wilyer Abreu"
+   }
+  }
+ ]
+}

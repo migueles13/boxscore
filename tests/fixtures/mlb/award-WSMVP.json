@@ -1,0 +1,818 @@
+{
+ "awards": [
+  {
+   "id": "WSMVP",
+   "season": "2026",
+   "team": {
+    "id": 158
+   },
+   "player": {
+    "id": 661388,
+    "nameFirstLast": "William Contreras"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2025",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 808967,
+    "nameFirstLast": "Yoshinobu Yamamoto"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2024",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 518692,
+    "nameFirstLast": "Freddie Freeman"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2023",
+   "team": {
+    "id": 140
+   },
+   "player": {
+    "id": 608369,
+    "nameFirstLast": "Corey Seager"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2022",
+   "team": {
+    "id": 117
+   },
+   "player": {
+    "id": 665161,
+    "nameFirstLast": "Jeremy Peña"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2021",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 624585,
+    "nameFirstLast": "Jorge Soler"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2020",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 608369,
+    "nameFirstLast": "Corey Seager"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2019",
+   "team": {
+    "id": 120
+   },
+   "player": {
+    "id": 544931,
+    "nameFirstLast": "Stephen Strasburg"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2018",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 456665,
+    "nameFirstLast": "Steve Pearce"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2017",
+   "team": {
+    "id": 117
+   },
+   "player": {
+    "id": 543807,
+    "nameFirstLast": "George Springer"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2016",
+   "team": {
+    "id": 112
+   },
+   "player": {
+    "id": 450314,
+    "nameFirstLast": "Ben Zobrist"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2015",
+   "team": {
+    "id": 118
+   },
+   "player": {
+    "id": 521692,
+    "nameFirstLast": "Salvador Perez"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2014",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 518516,
+    "nameFirstLast": "Madison Bumgarner"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2013",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 120074,
+    "nameFirstLast": "David Ortiz"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2012",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 467055,
+    "nameFirstLast": "Pablo Sandoval"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2011",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 501896,
+    "nameFirstLast": "David Freese"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2010",
+   "team": {
+    "id": 137
+   },
+   "player": {
+    "id": 121074,
+    "nameFirstLast": "Edgar Renteria"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2009",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 425686,
+    "nameFirstLast": "Hideki Matsui"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2008",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 430935,
+    "nameFirstLast": "Cole Hamels"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2007",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 136780,
+    "nameFirstLast": "Mike Lowell"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2006",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 275930,
+    "nameFirstLast": "David Eckstein"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2005",
+   "team": {
+    "id": 145
+   },
+   "player": {
+    "id": 113679,
+    "nameFirstLast": "Jermaine Dye"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2004",
+   "team": {
+    "id": 111
+   },
+   "player": {
+    "id": 120903,
+    "nameFirstLast": "Manny Ramirez"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2003",
+   "team": {
+    "id": 146
+   },
+   "player": {
+    "id": 277417,
+    "nameFirstLast": "Josh Beckett"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2002",
+   "team": {
+    "id": 108
+   },
+   "player": {
+    "id": 136267,
+    "nameFirstLast": "Troy Glaus"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2001",
+   "team": {
+    "id": 109
+   },
+   "player": {
+    "id": 121811,
+    "nameFirstLast": "Curt Schilling"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2001",
+   "team": {
+    "id": 109
+   },
+   "player": {
+    "id": 116615,
+    "nameFirstLast": "Randy Johnson"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "2000",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 116539,
+    "nameFirstLast": "Derek Jeter"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1999",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 121250,
+    "nameFirstLast": "Mariano Rivera"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1998",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 111515,
+    "nameFirstLast": "Scott Brosius"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1997",
+   "team": {
+    "id": 146
+   },
+   "player": {
+    "id": 115817,
+    "nameFirstLast": "Livan Hernandez"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1996",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 124123,
+    "nameFirstLast": "John Wetteland"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1995",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 114849,
+    "nameFirstLast": "Tom Glavine"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1993",
+   "team": {
+    "id": 141
+   },
+   "player": {
+    "id": 119236,
+    "nameFirstLast": "Paul Molitor"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1992",
+   "team": {
+    "id": 141
+   },
+   "player": {
+    "id": 111232,
+    "nameFirstLast": "Pat Borders"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1991",
+   "team": {
+    "id": 142
+   },
+   "player": {
+    "id": 119399,
+    "nameFirstLast": "Jack Morris"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1990",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 121206,
+    "nameFirstLast": "Jose Rijo"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1989",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 122775,
+    "nameFirstLast": "Dave Stewart"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1988",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 115861,
+    "nameFirstLast": "Orel Hershiser"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1987",
+   "team": {
+    "id": 142
+   },
+   "player": {
+    "id": 123732,
+    "nameFirstLast": "Frank Viola"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1986",
+   "team": {
+    "id": 121
+   },
+   "player": {
+    "id": 117191,
+    "nameFirstLast": "Ray Knight"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1985",
+   "team": {
+    "id": 118
+   },
+   "player": {
+    "id": 121604,
+    "nameFirstLast": "Bret Saberhagen"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1984",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 123437,
+    "nameFirstLast": "Alan Trammell"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1983",
+   "team": {
+    "id": 110
+   },
+   "player": {
+    "id": 113264,
+    "nameFirstLast": "Rick Dempsey"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1982",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 120678,
+    "nameFirstLast": "Darrell Porter"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1981",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 115222,
+    "nameFirstLast": "Pedro Guerrero"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1981",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 112162,
+    "nameFirstLast": "Ron Cey"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1981",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 124656,
+    "nameFirstLast": "Steve Yeager"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1980",
+   "team": {
+    "id": 143
+   },
+   "player": {
+    "id": 121836,
+    "nameFirstLast": "Mike Schmidt"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1979",
+   "team": {
+    "id": 134
+   },
+   "player": {
+    "id": 122685,
+    "nameFirstLast": "Willie Stargell"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1978",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 113275,
+    "nameFirstLast": "Bucky Dent"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1977",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 116439,
+    "nameFirstLast": "Reggie Jackson"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1976",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 110849,
+    "nameFirstLast": "Johnny Bench"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1975",
+   "team": {
+    "id": 113
+   },
+   "player": {
+    "id": 121454,
+    "nameFirstLast": "Pete Rose"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1974",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 114129,
+    "nameFirstLast": "Rollie Fingers"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1973",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 116439,
+    "nameFirstLast": "Reggie Jackson"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1972",
+   "team": {
+    "id": 133
+   },
+   "player": {
+    "id": 123183,
+    "nameFirstLast": "Gene Tenace"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1971",
+   "team": {
+    "id": 134
+   },
+   "player": {
+    "id": 112391,
+    "nameFirstLast": "Roberto Clemente"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1970",
+   "team": {
+    "id": 110
+   },
+   "player": {
+    "id": 121301,
+    "nameFirstLast": "Brooks Robinson"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1969",
+   "team": {
+    "id": 121
+   },
+   "player": {
+    "id": 112398,
+    "nameFirstLast": "Donn Clendenon"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1968",
+   "team": {
+    "id": 116
+   },
+   "player": {
+    "id": 117875,
+    "nameFirstLast": "Mickey Lolich"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1967",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 114756,
+    "nameFirstLast": "Bob Gibson"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1966",
+   "team": {
+    "id": 110
+   },
+   "player": {
+    "id": 121311,
+    "nameFirstLast": "Frank Robinson"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1965",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 117277,
+    "nameFirstLast": "Sandy Koufax"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1964",
+   "team": {
+    "id": 138
+   },
+   "player": {
+    "id": 114756,
+    "nameFirstLast": "Bob Gibson"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1963",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 117277,
+    "nameFirstLast": "Sandy Koufax"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1962",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 123200,
+    "nameFirstLast": "Ralph Terry"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1961",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 114299,
+    "nameFirstLast": "Whitey Ford"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1960",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 121161,
+    "nameFirstLast": "Bobby Richardson"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1959",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 122143,
+    "nameFirstLast": "Larry Sherry"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1958",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 123509,
+    "nameFirstLast": "Bob Turley"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1957",
+   "team": {
+    "id": 144
+   },
+   "player": {
+    "id": 111701,
+    "nameFirstLast": "Lew Burdette"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1956",
+   "team": {
+    "id": 147
+   },
+   "player": {
+    "id": 117514,
+    "nameFirstLast": "Don Larsen"
+   }
+  },
+  {
+   "id": "WSMVP",
+   "season": "1955",
+   "team": {
+    "id": 119
+   },
+   "player": {
+    "id": 120637,
+    "nameFirstLast": "Johnny Podres"
+   }
+  }
+ ]
+}

@@ -1,0 +1,735 @@
+{
+ "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+ "leagueLeaders": [
+  {
+   "leaderCategory": "stolenBases",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "867",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 115749,
+      "fullName": "Rickey Henderson",
+      "link": "/api/v1/people/115749",
+      "firstName": "Rickey",
+      "lastName": "Henderson",
+      "nameSlug": "rickey-henderson-115749"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 2,
+     "value": "566",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 111916,
+      "fullName": "Bert Campaneris",
+      "link": "/api/v1/people/111916",
+      "firstName": "Bert",
+      "lastName": "Campaneris",
+      "nameSlug": "bert-campaneris-111916"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 3,
+     "value": "377",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112506,
+      "fullName": "Eddie Collins Sr.",
+      "link": "/api/v1/people/112506",
+      "firstName": "Eddie",
+      "lastName": "Collins",
+      "nameSlug": "eddie-collins-112506"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 4,
+     "value": "232",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 119845,
+      "fullName": "Bill North",
+      "link": "/api/v1/people/119845",
+      "firstName": "Bill",
+      "lastName": "North",
+      "nameSlug": "bill-north-119845"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": "223",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 113111,
+      "fullName": "Harry Davis",
+      "link": "/api/v1/people/113111",
+      "firstName": "Harry",
+      "lastName": "Davis",
+      "nameSlug": "harry-davis-113111"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 706
+  },
+  {
+   "leaderCategory": "homeRuns",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "363",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 118743,
+      "fullName": "Mark McGwire",
+      "link": "/api/v1/people/118743",
+      "firstName": "Mark",
+      "lastName": "McGwire",
+      "nameSlug": "mark-mcgwire-118743"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 2,
+     "value": "302",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114367,
+      "fullName": "Jimmie Foxx",
+      "link": "/api/v1/people/114367",
+      "firstName": "Jimmie",
+      "lastName": "Foxx",
+      "nameSlug": "jimmie-foxx-114367"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 3,
+     "value": "269",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 116439,
+      "fullName": "Reggie Jackson",
+      "link": "/api/v1/people/116439",
+      "firstName": "Reggie",
+      "lastName": "Jackson",
+      "nameSlug": "reggie-jackson-116439"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 4,
+     "value": "254",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 111962,
+      "fullName": "José Canseco",
+      "link": "/api/v1/people/111962",
+      "firstName": "José",
+      "lastName": "Canseco",
+      "nameSlug": "jose-canseco-111962"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": "252",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 116620,
+      "fullName": "Bob Johnson",
+      "link": "/api/v1/people/116620",
+      "firstName": "Bob",
+      "lastName": "Johnson",
+      "nameSlug": "bob-johnson-116620"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 753
+  },
+  {
+   "leaderCategory": "battingAverage",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": ".356",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 2,
+     "value": ".339",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114367,
+      "fullName": "Jimmie Foxx",
+      "link": "/api/v1/people/114367",
+      "firstName": "Jimmie",
+      "lastName": "Foxx",
+      "nameSlug": "jimmie-foxx-114367"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 3,
+     "value": ".337",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112506,
+      "fullName": "Eddie Collins Sr.",
+      "link": "/api/v1/people/112506",
+      "firstName": "Eddie",
+      "lastName": "Collins",
+      "nameSlug": "eddie-collins-112506"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 4,
+     "value": ".321",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 112437,
+      "fullName": "Mickey Cochrane",
+      "link": "/api/v1/people/112437",
+      "firstName": "Mickey",
+      "lastName": "Cochrane",
+      "nameSlug": "mickey-cochrane-112437"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": ".321",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 110480,
+      "fullName": "Home Run Baker",
+      "link": "/api/v1/people/110480",
+      "firstName": "Home Run",
+      "lastName": "Baker",
+      "nameSlug": "home-run-baker-110480"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 61
+  },
+  {
+   "leaderCategory": "runsBattedIn",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "1178",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 2,
+     "value": "1075",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 114367,
+      "fullName": "Jimmie Foxx",
+      "link": "/api/v1/people/114367",
+      "firstName": "Jimmie",
+      "lastName": "Foxx",
+      "nameSlug": "jimmie-foxx-114367"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 3,
+     "value": "1040",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 116620,
+      "fullName": "Bob Johnson",
+      "link": "/api/v1/people/116620",
+      "firstName": "Bob",
+      "lastName": "Johnson",
+      "nameSlug": "bob-johnson-116620"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 4,
+     "value": "941",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 118743,
+      "fullName": "Mark McGwire",
+      "link": "/api/v1/people/118743",
+      "firstName": "Mark",
+      "lastName": "McGwire",
+      "nameSlug": "mark-mcgwire-118743"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": "796",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 110526,
+      "fullName": "Sal Bando",
+      "link": "/api/v1/people/110526",
+      "firstName": "Sal",
+      "lastName": "Bando",
+      "nameSlug": "sal-bando-110526"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 1000
+  },
+  {
+   "leaderCategory": "hits",
+   "gameType": {
+    "id": "R",
+    "description": "Regular Season"
+   },
+   "leaders": [
+    {
+     "rank": 1,
+     "value": "1882",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 111916,
+      "fullName": "Bert Campaneris",
+      "link": "/api/v1/people/111916",
+      "firstName": "Bert",
+      "lastName": "Campaneris",
+      "nameSlug": "bert-campaneris-111916"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 2,
+     "value": "1827",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 122240,
+      "fullName": "Al Simmons",
+      "link": "/api/v1/people/122240",
+      "firstName": "Al",
+      "lastName": "Simmons",
+      "nameSlug": "al-simmons-122240"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 3,
+     "value": "1768",
+     "team": {
+      "id": 133,
+      "name": "Oakland Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 115749,
+      "fullName": "Rickey Henderson",
+      "link": "/api/v1/people/115749",
+      "firstName": "Rickey",
+      "lastName": "Henderson",
+      "nameSlug": "rickey-henderson-115749"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 4,
+     "value": "1705",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 113685,
+      "fullName": "Jimmy Dykes",
+      "link": "/api/v1/people/113685",
+      "firstName": "Jimmy",
+      "lastName": "Dykes",
+      "nameSlug": "jimmy-dykes-113685"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    },
+    {
+     "rank": 5,
+     "value": "1617",
+     "team": {
+      "id": 133,
+      "name": "Philadelphia Athletics",
+      "link": "/api/v1/teams/133"
+     },
+     "league": {
+      "id": 103,
+      "name": "American League",
+      "link": "/api/v1/league/103"
+     },
+     "person": {
+      "id": 116620,
+      "fullName": "Bob Johnson",
+      "link": "/api/v1/people/116620",
+      "firstName": "Bob",
+      "lastName": "Johnson",
+      "nameSlug": "bob-johnson-116620"
+     },
+     "sport": {
+      "id": 1,
+      "link": "/api/v1/sports/1",
+      "name": "Major League Baseball"
+     }
+    }
+   ],
+   "statGroup": "hitting",
+   "totalSplits": 1000
+  }
+ ]
+}

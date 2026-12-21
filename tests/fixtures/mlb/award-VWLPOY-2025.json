@@ -1,0 +1,46 @@
+{
+ "awards": [
+  {
+   "id": "VWLPOY",
+   "name": "VWL Pitcher of the Year",
+   "date": "2026-02-02",
+   "season": "2025",
+   "team": {
+    "id": 696,
+    "name": "Navegantes del Magallanes",
+    "season": 2025,
+    "abbreviation": "MAG",
+    "teamName": "Navegantes"
+   },
+   "player": {
+    "id": 645307,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Ricardo Sánchez"
+   }
+  },
+  {
+   "id": "VWLPOY",
+   "name": "VWL Pitcher of the Year",
+   "date": "2025-01-14",
+   "season": "2025",
+   "team": {
+    "id": 696,
+    "name": "Navegantes del Magallanes",
+    "season": 2025,
+    "abbreviation": "MAG",
+    "teamName": "Navegantes"
+   },
+   "player": {
+    "id": 448855,
+    "primaryPosition": {
+     "name": "Pitcher",
+     "abbreviation": "P"
+    },
+    "nameFirstLast": "Junior Guerra"
+   }
+  }
+ ]
+}
