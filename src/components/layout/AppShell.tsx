@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { Outlet, useLocation } from 'react-router'
 import { motion } from 'framer-motion'
 import { usePrefs } from '@/lib/queries'
+import { useTournamentView } from '@/lib/tournament'
 import { EASE } from '../ui'
 import { TitleBar } from './TitleBar'
 import { Sidebar } from './Sidebar'
@@ -16,6 +17,17 @@ export function AppShell() {
   useEffect(() => {
     if (prefs) document.documentElement.dataset.theme = prefs.theme
   }, [prefs])
+
+  // Tournament Mode paints the site's accent: the final's colours while it is exclusive, the WBC's while it is played.
+  // A replayed Home (?asOf=) is painted as it was on that day.
+  const replayAsOf = location.pathname === '/' ? (new URLSearchParams(location.search).get('asOf') ?? undefined) : undefined
+  const tour = useTournamentView(replayAsOf)
+  const wbcOn = tour.state?.events.some((e) => e.kind === 'wbc' && e.stage !== 'preview')
+  const theme = tour.exclusive ? tour.state!.events[0]?.theme : wbcOn ? 'wbc' : undefined
+  useEffect(() => {
+    if (theme) document.documentElement.dataset.tournament = theme
+    else delete document.documentElement.dataset.tournament
+  }, [theme])
 
   // New page, back to the top.
   useEffect(() => {

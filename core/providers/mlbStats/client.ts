@@ -233,8 +233,9 @@ export class MlbStatsClient {
   }
 
   /** Season roster with player details. */
-  roster(teamId: number, season: number, current: boolean): Promise<RawRoster> {
-    const url = this.url(`v1/teams/${teamId}/roster`, { season, rosterType: current ? 'active' : 'fullSeason', hydrate: 'person' })
+  roster(teamId: number, season: number, current: boolean, clubs = false): Promise<RawRoster> {
+    // National teams (WBC): each player's own club comes with `currentTeam`.
+    const url = this.url(`v1/teams/${teamId}/roster`, { season, rosterType: current ? 'active' : 'fullSeason', hydrate: clubs ? 'person(currentTeam)' : 'person' })
     return this.get(url, current ? TTL.standings : TTL.pastSeason, true)
   }
 

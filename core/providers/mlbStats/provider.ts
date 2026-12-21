@@ -426,7 +426,7 @@ export class MlbStatsProvider implements LeagueProvider {
     const [info, schedule, roster, pitching, hitting, history, standings] = await Promise.all([
       this.client.team(id, year),
       soft(this.client.teamSchedule(id, this.sportId, year, isCurrent), 'schedule'),
-      soft(this.client.roster(id, year, isCurrent), 'roster'),
+      soft(this.client.roster(id, year, isCurrent, this.league.id === 'wbc'), 'roster'),
       soft(this.client.teamYearByYear(id, this.sportId, 'pitching'), 'history'),
       soft(this.client.teamYearByYear(id, this.sportId, 'hitting'), 'runs'),
       soft(this.client.teamHistory(id), 'names'),
@@ -452,7 +452,7 @@ export class MlbStatsProvider implements LeagueProvider {
       ...(firstYear ? { firstYear } : {}),
       standing: standingOf(standings, team.id),
       games,
-      roster: roster ? mapRoster(roster) : null,
+      roster: roster ? mapRoster(roster, this.league.id === 'wbc') : null,
       history: pitching ? mapTeamHistory(pitching, hitting, names, team.name) : null,
       ...(names.length > 1 ? { names } : {})
     }

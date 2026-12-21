@@ -4,6 +4,7 @@
  */
 import type { LeagueId } from './leagues'
 import type {
+  TournamentState,
   AppInfo,
   GameReplay,
   LeagueHistory,
@@ -99,6 +100,8 @@ export interface IpcContract {
   'player:gameLog': (query: GameLogQuery) => PlayerGameLog
   /** Global search (Ctrl+K): players, teams and leagues. */
   'search:query': (query: string) => SearchResults
+  /** Tournament Mode: the WBC or a final being played (asOf: an ISO instant in the past, to replay). */
+  'tournament:state': (query: { asOf?: string }) => TournamentState
 }
 
 export type IpcChannel = keyof IpcContract
@@ -132,7 +135,8 @@ export const IPC_CHANNELS = [
   'stats:league',
   'player:page',
   'player:gameLog',
-  'search:query'
+  'search:query',
+  'tournament:state'
 ] as const satisfies readonly IpcChannel[]
 
 /** Every handler answers with an envelope so errors reach the UI cleanly. */

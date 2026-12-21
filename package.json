@@ -14,8 +14,8 @@
     "test:watch": "vitest",
     "test:e2e": "vite build --mode e2e && playwright test",
     "fixtures:record": "node scripts/record-fixtures.ts",
-    "worker:dev": "npx wrangler@4 dev --config worker/wrangler.toml",
-    "worker:deploy": "npx wrangler@4 deploy --config worker/wrangler.toml",
+    "worker:dev": "npx wrangler@4.176.0 dev --config worker/wrangler.toml",
+    "worker:deploy": "npx wrangler@4.176.0 deploy --config worker/wrangler.toml",
     "data:build": "vite build --config scripts/vite.data.config.ts",
     "data:news": "npm run data:build && node .data-build/build-data.mjs news",
     "data:register": "npm run data:build && node .data-build/build-data.mjs register"

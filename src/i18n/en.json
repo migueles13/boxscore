@@ -35,7 +35,8 @@
     "expected": "Expected March {year}",
     "admitOne": "Admit one",
     "short": "WBC {year}",
-    "days": "days"
+    "days": "days",
+    "onNow": "ON NOW"
   },
   "home": {
     "heroEyebrow": "Tonight at the ballpark",
@@ -324,7 +325,8 @@
     "records": "Club records",
     "recordsCareer": "Career",
     "recordsSeason": "Single season",
-    "recordsNote": "With this club only, as far back as the MLB Stats API goes (winter and minor league clubs: recent decades). Rate stats need a minimum of playing time."
+    "recordsNote": "With this club only, as far back as the MLB Stats API goes (winter and minor league clubs: recent decades). Rate stats need a minimum of playing time.",
+    "club": "Club"
   },
   "replay": {
     "title": "Game replay",
@@ -474,5 +476,44 @@
     "searching": "Searching…",
     "retired": "Retired",
     "close": "Close search"
+  },
+  "tournament": {
+    "days": "Days",
+    "hours": "Hrs",
+    "minutes": "Min",
+    "seconds": "Sec",
+    "countdown": "Time to first pitch",
+    "winsOf": "{wins} of {need} wins",
+    "championsOf": "{season} {title}",
+    "champions": "Champions",
+    "won": "{team} win the {title} {score}",
+    "starts": "Game 1 · {date}",
+    "tied": "Series tied {score}",
+    "leads": "{team} lead {score}",
+    "game": "Game {n}",
+    "gameWon": "{team} won",
+    "liveNow": "Live now",
+    "nextGame": "Next game",
+    "lisbon": "Lisbon",
+    "stage": {
+      "preview": "Coming up",
+      "live": "Live",
+      "champion": "Champions"
+    },
+    "bracket": "Bracket",
+    "bestOf": "Best of {n}",
+    "openWbc": "Open the tournament",
+    "replay": "Replay · the site as it stood on {date} (Lisbon)",
+    "backToToday": "Back to today",
+    "kicker": "Tournament mode · Lisbon time",
+    "onlyFinal": "Only the {names} until the champion is crowned",
+    "onlyFinals": "Only the {names} until the champions are crowned",
+    "showOthers": "Show other leagues",
+    "finalsOnly": "Back to the finals only",
+    "finalOnly": "Back to the {name} only",
+    "road": "Road to the {name}",
+    "theFinals": "The finals",
+    "liveStripe": "Live now",
+    "nothing": "No final or World Baseball Classic was on at that moment."
   }
 }

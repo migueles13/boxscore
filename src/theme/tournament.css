@@ -1,0 +1,100 @@
+/*
+ * Tournament Mode themes (plan 4.9). Each event paints its hero with --t1 (main), --t2
+ * (second colour), --t-ink (text on --t1) and --t-text (the colour as text, AA on the panel). While a World Series / Japan Series is exclusive,
+ * or the WBC is on, <html data-tournament> also swaps the site accent (fills and accent text),
+ * keeping AA contrast in both themes.
+ */
+.tour-ws {
+  --t1: #d9b44a;
+  --t2: #0c2148;
+  --t-ink: #0a0f1c;
+  --t-text: #e3c463;
+}
+.tour-js {
+  --t1: #e60033;
+  --t2: #f4f1ea;
+  --t-ink: #ffffff;
+  --t-text: #ff6b86;
+}
+.tour-wbc {
+  --t1: #ffc20e;
+  --t2: #004b32;
+  --t-ink: #08140f;
+  --t-text: #ffc94a;
+}
+.tour-winter {
+  --t1: #f0a23a;
+  --t2: #0b3a5c;
+  --t-ink: #120a00;
+  --t-text: #f6b860;
+}
+/* Light theme: the same colours as text need to be darker. */
+[data-theme='light'] .tour-ws {
+  --t-text: #7a5c00;
+}
+[data-theme='light'] .tour-js {
+  --t-text: #b0002a;
+}
+[data-theme='light'] .tour-wbc {
+  --t-text: #0a6a48;
+}
+[data-theme='light'] .tour-winter {
+  --t-text: #8a4b00;
+}
+
+[data-theme='dark'][data-tournament='ws'],
+:root[data-tournament='ws']:not([data-theme='light']) {
+  --volt: #d9b44a;
+  --volt-ink: #0a0f1c;
+  --acc: #e3c463;
+  --glow: rgb(217 180 74 / 0.08);
+}
+[data-theme='light'][data-tournament='ws'] {
+  --volt: #d9b44a;
+  --volt-ink: #0a0f1c;
+  --acc: #7a5c00;
+  --glow: rgb(150 110 0 / 0.08);
+}
+[data-theme='dark'][data-tournament='js'],
+:root[data-tournament='js']:not([data-theme='light']) {
+  --volt: #e60033;
+  --volt-ink: #ffffff;
+  --acc: #ff5c7a;
+  --glow: rgb(230 0 51 / 0.08);
+}
+[data-theme='light'][data-tournament='js'] {
+  --volt: #e60033;
+  --volt-ink: #ffffff;
+  --acc: #b0002a;
+  --glow: rgb(230 0 51 / 0.07);
+}
+[data-theme='dark'][data-tournament='wbc'],
+:root[data-tournament='wbc']:not([data-theme='light']) {
+  --volt: #ffc20e;
+  --volt-ink: #08140f;
+  --acc: #ffc94a;
+  --glow: rgb(255 194 14 / 0.08);
+}
+[data-theme='light'][data-tournament='wbc'] {
+  --volt: #ffc20e;
+  --volt-ink: #08140f;
+  --acc: #0a6a48;
+  --glow: rgb(0 120 80 / 0.08);
+}
+
+/* Hero backdrop: the event's colours under the HUD panel. */
+.tour-backdrop {
+  background:
+    radial-gradient(90% 140% at 0% 0%, color-mix(in oklab, var(--t1) 26%, transparent) 0%, transparent 55%),
+    radial-gradient(80% 120% at 100% 100%, color-mix(in oklab, var(--t2) 55%, transparent) 0%, transparent 60%),
+    var(--panel);
+}
+.tour-stripe {
+  background: repeating-linear-gradient(90deg, var(--t1) 0 22px, var(--t2) 22px 30px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tour-confetti {
+    display: none;
+  }
+}

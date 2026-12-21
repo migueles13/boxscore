@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { WBC } from '@shared/leagues'
 import { dateKeyInTz, diffDays } from '@shared/time'
 import { t } from '@/i18n'
+import { useTournamentView } from '@/lib/tournament'
 
 /** The eight petal colours of the World Baseball Classic pinwheel (sampled from the official logo). */
 const PETALS = ['#FFC20E', '#F2541B', '#EE1450', '#B01E50', '#3F51A3', '#00BFD0', '#00B04F', '#007041']
@@ -27,7 +28,11 @@ function Pinwheel({ size = 34 }: { size?: number }) {
 
 /** Countdown to the next World Baseball Classic, in the tournament's own colours. */
 export function WbcCountdown({ now }: { now: Date }) {
-  const days = Math.max(0, diffDays(dateKeyInTz(now), WBC.nextEditionEstimatedStart))
+  // While an edition is on, the card says where it stands instead of counting down.
+  const wbc = useTournamentView().state?.events.find((e) => e.kind === 'wbc')
+  const days = Math.max(0, diffDays(dateKeyInTz(now), wbc?.start ?? WBC.nextEditionEstimatedStart))
+  const year = wbc?.season ?? WBC.nextEditionYear
+  const on = !!wbc && wbc.stage !== 'preview'
   return (
     <Link
       to="/league/wbc"
@@ -46,18 +51,30 @@ export function WbcCountdown({ now }: { now: Date }) {
         <span className="transition-transform duration-700 group-hover:rotate-[135deg]"><Pinwheel size={36} /></span>
         <div className="min-w-0 flex-1">
           <div className="label text-[9.5px]" style={{ color: '#9fd8bd' }}>
-            {t('wbc.short', { year: WBC.nextEditionYear })}
+            {t('wbc.short', { year })}
           </div>
           <div className="t-cond text-[13px] leading-tight text-white">{t('wbc.title')}</div>
         </div>
-        <div className="text-right">
-          <div className="led text-[20px] leading-none" style={{ color: PETALS[0], textShadow: '0 0 12px rgb(255 194 14 / 0.45)' }}>
-            {days.toLocaleString('en-US')}
+        {on ? (
+          <div className="text-right">
+            <div className="flex items-center justify-end gap-1.5 t-mono text-[11px] font-bold tracking-[0.12em]" style={{ color: PETALS[0] }}>
+              {wbc.stage === 'live' && <span className="blip inline-block h-1.5 w-1.5" style={{ background: PETALS[2] }} />}
+              {wbc.stage === 'champion' ? t('tournament.stage.champion').toUpperCase() : t('wbc.onNow')}
+            </div>
+            <div className="label max-w-[92px] truncate text-[9px]" style={{ color: '#9fd8bd' }}>
+              {wbc.stage === 'champion' ? wbc.champion?.name : wbc.stageLabel}
+            </div>
           </div>
-          <div className="label text-[9px]" style={{ color: '#9fd8bd' }}>
-            {t('wbc.days')}
+        ) : (
+          <div className="text-right">
+            <div className="led text-[20px] leading-none" style={{ color: PETALS[0], textShadow: '0 0 12px rgb(255 194 14 / 0.45)' }}>
+              {days.toLocaleString('en-US')}
+            </div>
+            <div className="label text-[9px]" style={{ color: '#9fd8bd' }}>
+              {t('wbc.days')}
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </Link>
   )

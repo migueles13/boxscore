@@ -199,6 +199,8 @@ function RosterTab({ page }: { page: TeamPage }) {
   if (!page.roster) return <Empty word={t('team.noRosterWord')}>{t('team.noRoster')}</Empty>
   if (!page.roster.length) return <Empty word={t('team.noRosterWord')}>{t('team.rosterEmpty')}</Empty>
   const groups = (Object.keys(GROUP_LABEL) as RosterGroup[]).map((g) => [g, page.roster!.filter((p) => p.group === g)] as const).filter(([, ps]) => ps.length)
+  // National teams show each player's club in place of the birth country.
+  const clubs = page.roster.some((p) => p.club)
   return (
     <div className="grid grid-cols-2 gap-6 max-[1300px]:grid-cols-1">
       {groups.map(([group, players]) => (
@@ -215,7 +217,7 @@ function RosterTab({ page }: { page: TeamPage }) {
                 <th className="w-14 py-2 font-normal">{t('team.pos')}</th>
                 <th className="w-16 py-2 font-normal">{t('team.batsThrows')}</th>
                 <th className="w-12 py-2 font-normal">{t('team.age')}</th>
-                <th className="w-32 py-2 pr-4 font-normal">{t('team.born')}</th>
+                <th className={cx('py-2 pr-4 font-normal', clubs ? 'w-44' : 'w-32')}>{clubs ? t('team.club') : t('team.born')}</th>
               </tr>
             </thead>
             <tbody>
@@ -229,7 +231,9 @@ function RosterTab({ page }: { page: TeamPage }) {
                   <td className="t-mono py-1.5 text-[12px] text-fg-2">{p.position}</td>
                   <td className="t-mono py-1.5 text-[12px] text-fg-2">{p.bats || p.throws ? `${p.bats ?? '-'}/${p.throws ?? '-'}` : ''}</td>
                   <td className="t-mono py-1.5 text-[12px] text-fg-2 tabular">{p.age ?? ''}</td>
-                  <td className="truncate py-1.5 pr-4 text-[12px] text-fg-3">{p.birthCountry ?? ''}</td>
+                  <td className="max-w-44 truncate py-1.5 pr-4 text-[12px] text-fg-3" title={clubs ? p.club : undefined}>
+                    {clubs ? (p.club ?? '') : (p.birthCountry ?? '')}
+                  </td>
                 </tr>
               ))}
             </tbody>

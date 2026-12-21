@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useLocation } from 'react-router'
+import { useTournamentView } from '@/lib/tournament'
 import { AnimatePresence, motion } from 'framer-motion'
 import { getLeague, isLeagueId, type LeagueId } from '@shared/leagues'
 import type { NewsItem, NewsLang, TranslationStatus } from '@shared/types'
@@ -26,8 +27,11 @@ export function ago(iso: string, now = Date.now()): string {
 /** The league the current page is about (league and team pages), for the strip's filter. */
 function useRouteLeague(): LeagueId | undefined {
   const { pathname } = useLocation()
+  const tour = useTournamentView()
   const m = /^\/(?:league|team)\/([\w-]+)/.exec(pathname)
   const id = m?.[1]
+  // World Series / Japan Series on: the Home's news are the final's.
+  if (pathname === '/' && tour.exclusive) return tour.state!.exclusiveLeagues[0]
   if (!id || !isLeagueId(id)) return undefined
   // Minor leagues have no news of their own: their parent's.
   const league = getLeague(id)

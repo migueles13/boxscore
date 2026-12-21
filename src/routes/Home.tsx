@@ -1,7 +1,7 @@
-import { Link } from 'react-router'
+import { Link, useSearchParams } from 'react-router'
 import { motion } from 'framer-motion'
 import { MAIN_LEAGUES as LEAGUES, getLeague } from '@shared/leagues'
-import type { Game } from '@shared/types'
+import type { Game, TournamentEvent } from '@shared/types'
 import { dateKeyInTz, diffDays, formatDateLabel, formatMonthDay, todayGameDate, zonedParts } from '@shared/time'
 import { t } from '@/i18n'
 import { useLeagueStatuses, usePrefs, useScheduleDay } from '@/lib/queries'
@@ -13,11 +13,13 @@ import { PhaseChip } from '@/components/PhaseChip'
 import { ScoreTile, GameTypeTag } from '@/components/ScoreTile'
 import { TeamLogo } from '@/components/TeamLogo'
 import { WithTeamColours } from '@/components/TeamColours'
+import { ReplayBanner, TournamentHero } from '@/components/Tournament'
+import { Bracket } from '@/components/Bracket'
+import { setShowOthers, useTournamentView } from '@/lib/tournament'
 import { EASE, Empty, ErrorBox, SectionTitle, Skeleton, Stagger, StaggerItem, cx, useTeamColour } from '@/components/ui'
 
 const LEAGUE_ORDER = new Map<string, number>([['wbc', -1], ...LEAGUES.map((l, i) => [l.id, i] as [string, number])])
 
-/** The game worth the hero spot: favourite team first, then live, then the next to start, then the last to finish. */
 /** The game at the top: a live one first (by league priority), else the next, else the last. */
 function pickFeatured(games: Game[]): Game | undefined {
   const byPriority = [...games].sort((a, b) => (LEAGUE_ORDER.get(a.league) ?? 99) - (LEAGUE_ORDER.get(b.league) ?? 99))
@@ -155,7 +157,86 @@ function Timeline({ games, gameDate, now }: { games: Game[]; gameDate: string; n
   )
 }
 
+const BRACKET_ACCENT: Record<TournamentEvent['theme'], string> = { ws: '#d9b44a', js: '#e60033', wbc: '#ffc20e', winter: '#f0a23a' }
+
+/** The heroes of the events on (the second final of an exclusive pair is compact). */
+function Heroes({ events, asOf, exclusive }: { events: TournamentEvent[]; asOf?: string; exclusive?: boolean }) {
+  return (
+    <div className="flex flex-col gap-5">
+      {events.map((e, i) => (
+        <TournamentHero key={e.id} event={e} asOf={asOf} compact={exclusive && i > 0} />
+      ))}
+    </div>
+  )
+}
+
+/** The road to each final (its playoffs bracket). */
+function Roads({ events, first }: { events: TournamentEvent[]; first: number }) {
+  const withBracket = events.filter((e) => e.playoffs && e.playoffs.rounds.length > 1)
+  return (
+    <>
+      {withBracket.map((e, i) => (
+        <section key={e.id}>
+          <SectionTitle n={String(first + i).padStart(2, '0')} className="mt-14">
+            {t('tournament.road', { name: e.name })}
+          </SectionTitle>
+          <Bracket playoffs={e.playoffs!} accent={BRACKET_ACCENT[e.theme]} />
+        </section>
+      ))}
+    </>
+  )
+}
+
+/**
+ * World Series / Japan Series: the Home is only about the final(s), from the day the finalists
+ * are known to the day after the last game (plan 4.9). "Show other leagues" switches it off.
+ */
+function ExclusiveHome({ events, asOf, replay, viewKey }: { events: TournamentEvent[]; asOf?: string; replay: boolean; viewKey: string }) {
+  const names = events.map((e) => e.name).join(' and ')
+  return (
+    <WithTeamColours ids={events.flatMap((e) => e.series?.teams.map((x) => x.team.id) ?? [])}>
+      {replay && asOf && <ReplayBanner asOf={asOf} />}
+      <section>
+        <div className="label mb-4 flex items-center justify-between gap-3">
+          <span className="flex items-center gap-3">
+            <span className="text-acc">00</span>
+            <span className="h-px w-8 bg-line-strong" />
+            {t('tournament.kicker')}
+          </span>
+          {!replay && (
+            <button type="button" onClick={() => setShowOthers(viewKey, true)} className="label border border-line px-3 py-1.5 hover:border-line-strong hover:text-fg">
+              {t('tournament.showOthers')}
+            </button>
+          )}
+        </div>
+        <p className="mb-6 text-[14px] text-fg-2">{t(events.length > 1 ? 'tournament.onlyFinals' : 'tournament.onlyFinal', { names })}</p>
+        <Heroes events={events} asOf={asOf} exclusive />
+      </section>
+      <Roads events={events} first={1} />
+    </WithTeamColours>
+  )
+}
+
 export function HomeRoute() {
+  const [params] = useSearchParams()
+  const asOf = params.get('asOf') ?? undefined
+  const tour = useTournamentView(asOf)
+  const events = tour.state?.events ?? []
+  const replay = !!tour.state?.replay
+  if (tour.exclusive && events.length) return <ExclusiveHome events={events} asOf={asOf} replay={replay} viewKey={tour.key} />
+  if (replay && asOf) {
+    return (
+      <WithTeamColours ids={events.flatMap((e) => e.series?.teams.map((x) => x.team.id) ?? [])}>
+        <ReplayBanner asOf={asOf} />
+        {events.length ? <Heroes events={events} asOf={asOf} /> : <Empty word={t('home.restDay')}>{t('tournament.nothing')}</Empty>}
+        <Roads events={events} first={1} />
+      </WithTeamColours>
+    )
+  }
+  return <TodayHome events={events} othersShown={tour.othersShown} viewKey={tour.key} />
+}
+
+function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]; othersShown: boolean; viewKey: string }) {
   const now = useNow(60_000)
   const { data: prefs } = usePrefs()
   const statuses = useLeagueStatuses()
@@ -181,6 +262,18 @@ export function HomeRoute() {
 
   return (
     <WithTeamColours ids={games.flatMap((g) => [g.away.team.id, g.home.team.id])}>
+      {events.length > 0 && (
+        <section className="mb-12">
+          {othersShown && (
+            <div className="mb-3 flex justify-end">
+              <button type="button" onClick={() => setShowOthers(viewKey, false)} className="label border border-line px-3 py-1.5 hover:border-line-strong hover:text-fg">
+                {events.length > 1 ? t('tournament.finalsOnly') : t('tournament.finalOnly', { name: events[0]!.name })}
+              </button>
+            </div>
+          )}
+          <Heroes events={events} />
+        </section>
+      )}
       <section>
         <div className="label mb-4 flex items-center gap-3">
           <span className="text-acc">00</span>

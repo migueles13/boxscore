@@ -8,6 +8,7 @@ import { replayFromPlays } from '../providers/replay'
 import type { LeagueProvider } from '../providers/types'
 import { getLeagueStatuses } from '../services/seasons'
 import { getScheduleDay } from '../services/schedule'
+import { getTournamentState } from '../services/tournament'
 import { HttpError } from '../lib/http'
 import { IpcInputError, NotFoundError } from '../lib/errors'
 import { createLogger } from '../lib/log'
@@ -241,6 +242,14 @@ export function buildHandlers(deps: HandlerDeps): IpcHandlers {
     'search:query': (query) => {
       if (typeof query !== 'string' || query.length > 100) throw new IpcInputError('Invalid search')
       return deps.players.search(query)
+    },
+
+    'tournament:state': (query) => {
+      const q = asObject(query, 'tournament query')
+      if (q.asOf === undefined) return getTournamentState(deps.registry)
+      const at = typeof q.asOf === 'string' && q.asOf.length <= 40 ? new Date(q.asOf) : null
+      if (!at || Number.isNaN(at.getTime()) || at.getUTCFullYear() < 2006) throw new IpcInputError('Invalid asOf')
+      return getTournamentState(deps.registry, at)
     },
 
     'league:history': (league) => {

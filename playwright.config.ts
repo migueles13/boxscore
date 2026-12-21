@@ -12,7 +12,7 @@ export default defineConfig({
   reporter: [['list']],
   outputDir: 'tests/e2e/.results',
   webServer: [
-    { command: 'npx wrangler@4 dev --config worker/wrangler.toml --port 8787', url: 'http://localhost:8787/', reuseExistingServer: true, timeout: 120_000, ignoreHTTPSErrors: true },
+    { command: 'npx wrangler@4.176.0 dev --config worker/wrangler.toml --port 8787', url: 'http://localhost:8787/', reuseExistingServer: true, timeout: 120_000, ignoreHTTPSErrors: true },
     { command: 'npx vite preview --port 4173 --strictPort', url: 'http://localhost:4173/', reuseExistingServer: true, timeout: 60_000 }
   ]
 })

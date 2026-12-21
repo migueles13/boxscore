@@ -4,6 +4,7 @@ import { dateKeyInTz, formatDateLabel, formatTime, todayGameDate } from '@shared
 import type { Game } from '@shared/types'
 import { t } from '@/i18n'
 import { usePrefs, useScheduleDay } from '@/lib/queries'
+import { useTournamentView } from '@/lib/tournament'
 import { isUnderway, statusLabel } from '@/lib/gameFormat'
 import { useNow } from '@/lib/useNow'
 import { Mark } from '../Mark'
@@ -41,7 +42,13 @@ function Ticker() {
   const { data: prefs } = usePrefs()
   const now = useNow(60_000)
   const { data } = useScheduleDay(todayGameDate(now, prefs?.dayRolloverHour ?? 6))
-  const games = [...(data?.games ?? [])].sort((a, b) => ORDER[a.status] - ORDER[b.status] || a.startTime.localeCompare(b.startTime))
+  const tour = useTournamentView()
+  // A World Series / Japan Series is on: only its games. The WBC: its games first.
+  const only = tour.exclusive ? tour.state!.exclusiveLeagues : null
+  const first = tour.state?.events.some((e) => e.kind === 'wbc') ? 'wbc' : null
+  const games = [...(data?.games ?? [])]
+    .filter((g) => !only || only.includes(g.league))
+    .sort((a, b) => Number(b.league === first) - Number(a.league === first) || ORDER[a.status] - ORDER[b.status] || a.startTime.localeCompare(b.startTime))
   if (games.length === 0) {
     return <div className="label flex h-full items-center px-4">{data ? t('ticker.empty') : ''}</div>
   }

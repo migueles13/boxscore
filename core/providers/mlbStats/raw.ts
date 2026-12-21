@@ -182,6 +182,7 @@ export interface RawRosterEntry {
     birthCountry?: string
     batSide?: { code?: string }
     pitchHand?: { code?: string }
+    currentTeam?: { id: number; name?: string }
   }
   jerseyNumber?: string
   position?: { code?: string; abbreviation?: string; type?: string; name?: string }

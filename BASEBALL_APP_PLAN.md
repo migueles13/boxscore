@@ -379,7 +379,7 @@ Princípios:
 9. ✅ (feito em 2026-12-13) **Onboarding + preferências + favoritos** (as regras de notificação ficam guardadas; o envio é a fase 11)
 10. ✅ (feito em 2026-12-14; fases reordenadas a pedido do dono) **KBO + ligas novas**: adaptador KBO (calendário, linescore, classificações, playoffs, estatísticas da época atual, histórico desde 2010, página de equipa), NBL (Reino Unido) e Colômbia pela plataforma WBSC, Série do Caribe retirada. Taiwan (CPBL) ficou de fora: sem fonte grátis utilizável
 11. ~~**Notificações**~~ (retirada em 2026-12-21: o site não tem contas, favoritos nem notificações)
-12. **Modo Torneio**: motor genérico que se liga sozinho + WBC (`/wbc`, pools, bracket, seleções com cartas "WBC") + World Series e Japan Series exclusivas na Home (temas próprios, animação do campeão) + finais da LIDOM/LVBP com destaque sem exclusividade. Testar em modo replay com o WBC 2026 e a World Series/Japan Series 2026; os playoffs da LIDOM/LVBP em janeiro servem de teste real
+12. ✅ (feito em 2026-12-21) **Modo Torneio**: motor genérico que se liga sozinho + WBC (`/wbc`, pools, bracket, seleções com cartas "WBC") + World Series e Japan Series exclusivas na Home (temas próprios, animação do campeão) + finais da LIDOM/LVBP com destaque sem exclusividade. Testar em modo replay com o WBC 2026 e a World Series/Japan Series 2026; os playoffs da LIDOM/LVBP em janeiro servem de teste real
 13. **Páginas "About the league"** (conteúdo em inglês: história, formato, playoffs, estádios, regras próprias, lendas)
 14. **Adaptar para telemóvel** (o site é desktop-first, largura mínima 1100 px)
 15. **Polimento** visual e animações
@@ -393,6 +393,7 @@ Princípios:
 - Fonte grátis para a CPBL (Taiwan; hoje só a Wikipedia chinesa, sem jogos um a um)
 - Fonte mais completa para a KBO (boxscores, épocas passadas) para a tirar de "Soon", e páginas de jogador KBO pelo site inglês
 - Chave DeepL grátis (Secret `DEEPL_API_KEY`) para as notícias em japonês e coreano
+- Modo Torneio: líderes da série (a fonte só dá estatísticas por época), clube NPB dos jogadores das seleções (a API não o dá) e moldura "WBC" nas cartas; Premier12 e Jogos Olímpicos 2028 pelo mesmo motor
 
 Critério de "feito" em cada fase: funciona com dados reais, testes a passar, e verificado no site aberto (screenshots via Playwright, `npm run test:e2e`).
 

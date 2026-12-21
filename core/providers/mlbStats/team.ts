@@ -15,7 +15,8 @@ const GROUP_BY_TYPE: Record<string, RosterGroup> = {
 
 const GROUP_ORDER: RosterGroup[] = ['pitchers', 'catchers', 'infielders', 'outfielders', 'other']
 
-export function mapRoster(raw: RawRoster): RosterPlayer[] {
+/** `clubs`: a national team's roster, where each player's own club is shown (WBC). */
+export function mapRoster(raw: RawRoster, clubs = false): RosterPlayer[] {
   const players = (raw.roster ?? []).map((r): RosterPlayer => {
     const p = r.person
     const number = r.jerseyNumber || p.primaryNumber
@@ -29,6 +30,7 @@ export function mapRoster(raw: RawRoster): RosterPlayer[] {
       ...(p.pitchHand?.code ? { throws: p.pitchHand.code } : {}),
       ...(p.currentAge ? { age: p.currentAge } : {}),
       ...(p.birthCountry ? { birthCountry: p.birthCountry } : {}),
+      ...(clubs && p.currentTeam?.name ? { club: p.currentTeam.name } : {}),
       ...(status ? { status } : {})
     }
   })

@@ -238,3 +238,14 @@ export function useSearch(query: string) {
     staleTime: 5 * 60_000
   })
 }
+
+/** Tournament Mode: the WBC or a final being played (asOf: replay a past instant). */
+export function useTournament(asOf?: string) {
+  return useQuery({
+    queryKey: ['tournament', asOf ?? 'now'],
+    queryFn: () => call('tournament:state', asOf ? { asOf } : {}),
+    staleTime: 30_000,
+    refetchInterval: asOf ? false : 30_000,
+    placeholderData: keepPreviousData
+  })
+}

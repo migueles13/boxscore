@@ -423,6 +423,48 @@ export interface Playoffs {
   updatedAt: string
 }
 
+// ---------------------------------------------------------------- tournament mode
+
+/** A big event the site is about (plan 4.9): the WBC, or a league's final. */
+export interface TournamentEvent {
+  /** e.g. `mlb-2026-final`, `wbc-2026`. */
+  id: string
+  league: LeagueId
+  kind: 'wbc' | 'final'
+  /** "World Series", "Japan Series", "LIDOM Final", "World Baseball Classic". */
+  name: string
+  theme: 'ws' | 'js' | 'wbc' | 'winter'
+  /** exclusive: only this on the Home (World Series, Japan Series); top: first (WBC); high: a hero on top. */
+  level: 'exclusive' | 'top' | 'high'
+  /** preview: finalists known, not started; live: under way; champion: over (until the day after). */
+  stage: 'preview' | 'live' | 'champion'
+  /** WBC: "Pool play", "Quarterfinals"... */
+  stageLabel?: string
+  season: number
+  /** First and last day of the event (YYYY-MM-DD, the last one is the day after the final game). */
+  start: string
+  end: string
+  /** Finals: the series. */
+  series?: PlayoffSeries
+  /** The games to show: the series (finals) or the day's games (WBC). */
+  games: Game[]
+  nextGame?: Game
+  champion?: TeamRef
+  /** The road to the final. */
+  playoffs?: Playoffs
+}
+
+export interface TournamentState {
+  asOf: string
+  /** asOf is in the past: a replay of how things stood then. */
+  replay: boolean
+  /** A World Series / Japan Series is on: the Home shows only it. */
+  exclusive: boolean
+  exclusiveLeagues: LeagueId[]
+  /** Most important first. */
+  events: TournamentEvent[]
+}
+
 // ---------------------------------------------------------------- media
 
 export interface GameVideo {
@@ -489,6 +531,8 @@ export interface RosterPlayer {
   throws?: string
   age?: number
   birthCountry?: string
+  /** National teams: the player's own club (MLB, minors or winter; empty for most NPB/KBO players). */
+  club?: string
   /** Roster status when not simply active (e.g. "Injured 10-Day"). */
   status?: string
 }
