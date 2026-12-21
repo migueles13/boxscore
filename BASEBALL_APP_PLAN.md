@@ -382,7 +382,7 @@ Princípios:
 12. ✅ (feito em 2026-12-21) **Modo Torneio**: motor genérico que se liga sozinho + WBC (`/wbc`, pools, bracket, seleções com cartas "WBC") + World Series e Japan Series exclusivas na Home (temas próprios, animação do campeão) + finais da LIDOM/LVBP com destaque sem exclusividade. Testar em modo replay com o WBC 2026 e a World Series/Japan Series 2026; os playoffs da LIDOM/LVBP em janeiro servem de teste real
 13. **Páginas "About the league"** (conteúdo em inglês: história, formato, playoffs, estádios, regras próprias, lendas)
 14. **Adaptar para telemóvel** (o site é desktop-first, largura mínima 1100 px)
-15. **Polimento** visual e animações
+15. **Polimento** visual e animações, incluindo o **look de cada liga mais próximo da sua imagem e branding atuais** (cores, tipografia e estilo de cada liga nas suas páginas, dentro do visual "Night broadcast"; pedido do dono, 2026-12-21)
 
 **Versão web** (feita em 2026-12-21, antes da fase 12): o site Boxscore no GitHub Pages substitui a app de PC, que ficou guardada na tag `v1.0-desktop` / ramo `desktop` (ver CLAUDE.md, "Versão web: Boxscore").
 
