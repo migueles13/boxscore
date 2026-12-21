@@ -515,5 +515,20 @@
     "theFinals": "The finals",
     "liveStripe": "Live now",
     "nothing": "No final or World Baseball Classic was on at that moment."
+  },
+  "about": {
+    "button": "About the league",
+    "note": "The league's story, format and greats",
+    "title": "About {league}",
+    "history": "The story",
+    "format": "How the season works",
+    "postseason": "How the champion is decided",
+    "rules": "Rules of its own",
+    "legends": "Legends",
+    "venues": "Ballparks",
+    "clubs": "The clubs",
+    "credit": "Written for Boxscore · facts checked December 2026",
+    "noneWord": "Soon",
+    "none": "This league has no About page yet."
   }
 }

@@ -24,6 +24,7 @@
   "include": [
     "core/**/*.ts",
     "shared/**/*.ts",
+    "src/content/**/*.ts",
     "tests/unit/**/*.ts",
     "scripts/**/*.ts",
     "vite.config.ts",

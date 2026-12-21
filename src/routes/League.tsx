@@ -19,6 +19,8 @@ import { RecordBoards } from '@/components/Records'
 import { LeagueAwardsView } from '@/components/Awards'
 import { LeagueHistoryView } from '@/components/LeagueHistory'
 import { LeagueStatsView } from '@/components/LeagueStats'
+import { LeagueAboutView } from '@/components/LeagueAbout'
+import { hasAbout } from '@/content/about'
 import { NotFoundRoute } from './NotFound'
 
 type Tab = 'scores' | 'standings' | 'stats' | 'playoffs' | 'teams' | 'awards'
@@ -191,6 +193,8 @@ export function LeagueRoute() {
   const hasHistory = groupOf(league) !== 'minors'
   // `?tab=history` is the old address of the history view.
   const historyView = hasHistory && (params.get('view') === 'history' || params.get('tab') === 'history')
+  const aboutPage = hasAbout(league.id)
+  const aboutView = aboutPage && !historyView && params.get('view') === 'about'
   const tabs = TABS.filter((x) => (x !== 'stats' || hasPlayerStats(league)) && (x !== 'awards' || hasAwards(league)))
   const tab = (tabs as string[]).includes(params.get('tab') ?? '') ? (params.get('tab') as Tab) : 'scores'
   const kind: StandingsKind = params.get('kind') === 'spring' ? 'spring' : 'regular'
@@ -257,12 +261,23 @@ export function LeagueRoute() {
                   onClick={() => update({ view: historyView ? null : 'history', ...(params.get('tab') === 'history' ? { tab: null } : {}) })}
                 />
               )}
+              {aboutPage && <HistoryToggle label={t('about.button')} on={aboutView} onClick={() => update({ view: aboutView ? null : 'about', ...(params.get('tab') === 'history' ? { tab: null } : {}) })} />}
             </div>
           }
         />
       </div>
 
-      {historyView ? (
+      {aboutView ? (
+        <>
+          <HistoryBar
+            title={t('about.button')}
+            note={t('about.note')}
+            back={t('league.backToSeason', { season: season ? seasonLabel(league, season) : '' })}
+            onBack={() => update({ view: null })}
+          />
+          <LeagueAboutView league={league} clubs={<TeamsTab league={league} />} />
+        </>
+      ) : historyView ? (
         <>
           <HistoryBar
             title={t('league.historyButton')}
