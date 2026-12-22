@@ -18,7 +18,7 @@ export function ParentOrgTag({ parent, season, size = 'sm', className }: { paren
       aria-label={t('team.affiliateOf', { team: parent.name })}
       className={cx(
         'inline-flex shrink-0 items-center gap-1.5 border border-line bg-panel/60 hover:border-acc hover:text-fg',
-        size === 'md' ? 'px-2 py-1 t-cond text-[13px] text-fg' : 'px-1.5 py-[1px] t-mono text-[10.5px] text-fg-2',
+        size === 'md' ? 'px-2 py-1 t-cond text-[13px] text-fg' : 'px-1.5 py-[1px] t-mono text-[11px] text-fg-2',
         className
       )}
     >

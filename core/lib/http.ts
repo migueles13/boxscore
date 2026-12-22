@@ -64,22 +64,28 @@ export class HttpError extends Error {
 }
 
 const MAX_CONCURRENT = 6
-let active = 0
-const queue: Array<() => void> = []
 
-async function acquire(): Promise<void> {
-  if (active < MAX_CONCURRENT) {
-    active++
-    return
+/** At most `max` at a time; a finished request hands its place to the next in line. */
+class Slots {
+  private active = 0
+  private readonly queue: Array<() => void> = []
+  constructor(private readonly max: number) {}
+
+  async acquire(): Promise<void> {
+    if (this.active < this.max) this.active++
+    else await new Promise<void>((resolve) => this.queue.push(resolve))
   }
-  await new Promise<void>((resolve) => queue.push(resolve))
-  active++
+
+  release(): void {
+    const next = this.queue.shift()
+    if (next) next()
+    else this.active--
+  }
 }
 
-function release(): void {
-  active--
-  queue.shift()?.()
-}
+// Apart, so the slower sources behind the Worker never hold up the MLB Stats API.
+const directSlots = new Slots(MAX_CONCURRENT)
+const proxiedSlots = new Slots(MAX_CONCURRENT)
 
 export interface FetchOptions {
   timeoutMs?: number
@@ -96,11 +102,12 @@ export interface FetchOptions {
 type Resolved = Required<Omit<FetchOptions, 'body' | 'edgeTtl'>> & { body?: string; edgeTtl?: number }
 
 async function fetchOnce(url: string, opts: Resolved): Promise<Response> {
-  await acquire()
+  const target = inBrowser ? routedUrl(url, { ...opts.headers, Accept: opts.accept }, opts.edgeTtl) : url
+  const proxied = target !== url
+  const slots = proxied ? proxiedSlots : directSlots
+  await slots.acquire()
   try {
     if (inBrowser) {
-      const target = routedUrl(url, { ...opts.headers, Accept: opts.accept }, opts.edgeTtl)
-      const proxied = target !== url
       // No custom headers on direct requests: they would cost a CORS preflight. Proxied
       // requests carry theirs as a parameter (the Worker sets them).
       return await fetch(target, {
@@ -117,7 +124,7 @@ async function fetchOnce(url: string, opts: Resolved): Promise<Response> {
       signal: AbortSignal.timeout(opts.timeoutMs)
     })
   } finally {
-    release()
+    slots.release()
   }
 }
 

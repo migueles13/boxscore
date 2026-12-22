@@ -39,7 +39,7 @@ function BattingTable({ box, hidden }: { box: TeamBoxscore; hidden: Set<string> 
   return (
     <table className="w-full border-collapse text-[13px]">
       <thead>
-        <tr className="label text-[9.5px]">
+        <tr className="label">
           <th className="py-2 pl-5 text-left font-medium">{t('box.batters')}</th>
           {cols.map((c, i) => (
             <th key={c.key} className={cx(th, i === cols.length - 1 && 'pr-5')}>
@@ -53,7 +53,7 @@ function BattingTable({ box, hidden }: { box: TeamBoxscore; hidden: Set<string> 
           <tr key={b.player.id} className="border-t border-line">
             <td className={cx('py-1.5 pl-5', b.isSubstitute && 'pl-9')}>
               <PlayerName player={b.player} className="text-[13.5px] text-fg" />
-              <span className="ml-2 t-mono text-[10px] text-fg-3">{b.position}</span>
+              <span className="ml-2 t-mono text-[11px] text-fg-3">{b.position}</span>
             </td>
             {cols.map((c, i) => (
               <td key={c.key} className={cx(td, c.className, i === cols.length - 1 && 'pr-5')}>
@@ -80,7 +80,7 @@ function PitchingTable({ box, hidden }: { box: TeamBoxscore; hidden: Set<string>
   return (
     <table className="w-full border-collapse text-[13px]">
       <thead>
-        <tr className="label text-[9.5px]">
+        <tr className="label">
           <th className="py-2 pl-5 text-left font-medium">{t('box.pitchers')}</th>
           {cols.map((c, i) => (
             <th key={c.key} className={cx(th, i === cols.length - 1 && 'pr-5')}>
@@ -94,7 +94,7 @@ function PitchingTable({ box, hidden }: { box: TeamBoxscore; hidden: Set<string>
           <tr key={p.player.id} className="border-t border-line">
             <td className="py-1.5 pl-5">
               <PlayerName player={p.player} className="text-[13.5px] text-fg" />
-              {p.note && <span className="ml-2 t-mono text-[10.5px] text-gold">{p.note}</span>}
+              {p.note && <span className="ml-2 t-mono text-[11px] text-gold">{p.note}</span>}
             </td>
             {cols.map((c, i) => (
               <td key={c.key} className={cx(td, c.className, i === cols.length - 1 && 'pr-5')}>
@@ -122,7 +122,7 @@ function TeamBox({ box, hidden }: { box: TeamBoxscore; hidden: Set<string> }) {
         <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 border-t border-line px-5 py-3 text-[12.5px]">
           {box.notes.map((n, i) => (
             <div key={i} className="contents">
-              <dt className="label pt-0.5 text-[9.5px]">{n.label}</dt>
+              <dt className="label pt-0.5 text-[11px]">{n.label}</dt>
               <dd className="text-fg-2">{n.value}</dd>
             </div>
           ))}
@@ -146,7 +146,7 @@ export function BoxscoreView({ box }: { box: BoxscoreData }) {
           <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-[12.5px]">
             {box.info.map((n, i) => (
               <div key={i} className="contents">
-                <dt className="label pt-0.5 text-[9.5px]">{n.label}</dt>
+                <dt className="label pt-0.5 text-[11px]">{n.label}</dt>
                 <dd className="text-fg-2">{n.value.replace(/\.$/, '')}</dd>
               </div>
             ))}

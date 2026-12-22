@@ -12,7 +12,7 @@ export function RecordBoards({ records, colour, title, note }: { records: TeamRe
   return (
     <section className="mb-6" aria-label={title}>
       <div className="mb-2.5 flex items-center gap-4">
-        <h3 className="label text-[10px] text-fg-2">{title}</h3>
+        <h3 className="label text-fg-2">{title}</h3>
         <div role="tablist" className="flex border border-line">
           {scopes.map((s) => (
             <button
@@ -35,16 +35,16 @@ export function RecordBoards({ records, colour, title, note }: { records: TeamRe
           return (
             <div key={`${b.group}-${b.key}`} className="hud hud-sm border-l-2 px-3.5 py-3" style={{ borderLeftColor: colour }}>
               <div className="flex items-baseline justify-between gap-2">
-                <span className="label text-[9.5px]">{def?.label ?? b.key.toUpperCase()}</span>
-                <span className="truncate t-cond text-[10.5px] text-fg-3">{def?.name}</span>
+                <span className="label">{def?.label ?? b.key.toUpperCase()}</span>
+                <span className="truncate t-cond text-[11px] text-fg-3">{def?.name}</span>
               </div>
               <ol className="mt-2 space-y-1">
                 {b.leaders.map((l, i) => (
                   <li key={`${l.player.name}-${l.season ?? ''}-${i}`} className="flex items-baseline gap-2 text-[12px]">
-                    <span className="t-mono w-3 shrink-0 text-[10.5px] text-fg-3">{l.rank}</span>
+                    <span className="t-mono w-3 shrink-0 text-[11px] text-fg-3">{l.rank}</span>
                     <span className="min-w-0 flex-1 truncate">
                       <PlayerName player={l.player} className={cx('hover:text-acc', i === 0 ? 'text-fg' : 'text-fg-2')} />
-                      {l.season && <span className="t-mono ml-1.5 text-[10.5px] text-fg-3">{l.season}</span>}
+                      {l.season && <span className="t-mono ml-1.5 text-[11px] text-fg-3">{l.season}</span>}
                     </span>
                     <span className={cx('t-mono shrink-0 tabular', i === 0 ? 'font-semibold text-fg' : 'text-fg-2')}>{l.value}</span>
                   </li>
@@ -54,7 +54,7 @@ export function RecordBoards({ records, colour, title, note }: { records: TeamRe
           )
         })}
       </div>
-      <p className="t-mono mt-2 text-[10.5px] text-fg-3">{note}</p>
+      <p className="t-mono mt-2 text-[11px] text-fg-3">{note}</p>
     </section>
   )
 }

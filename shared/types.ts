@@ -157,6 +157,8 @@ export interface ScheduleDay {
   games: Game[]
   /** Leagues requested that failed to load (shown as a soft error). */
   errors: { league: LeagueId; message: string }[]
+  /** Leagues whose source is still answering: ask again soon. */
+  pending?: LeagueId[]
   updatedAt: string
 }
 

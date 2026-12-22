@@ -94,7 +94,7 @@ export function CalendarPicker({
             </div>
             <div className="grid grid-cols-7 gap-1">
               {WEEKDAYS.map((w) => (
-                <div key={w} className="label pb-1 text-center text-[9.5px]">
+                <div key={w} className="label pb-1 text-center text-[11px]">
                   {w}
                 </div>
               ))}
@@ -124,7 +124,7 @@ export function CalendarPicker({
                       {Number(d.slice(8))}
                     </span>
                     {info && (
-                      <span className={cx('t-mono text-[8.5px] leading-none', selected ? 'text-volt-ink' : 'text-fg-3')}>{info.games}</span>
+                      <span className={cx('t-mono text-[11px] leading-none', selected ? 'text-volt-ink' : 'text-fg-3')}>{info.games}</span>
                     )}
                   </button>
                 )
@@ -132,7 +132,7 @@ export function CalendarPicker({
             </div>
             <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-line pt-3">
               {first && last && (
-                <span className="label text-[9.5px]">
+                <span className="label">
                   {t('dates.seasonRange', { from: `${formatMonthDay(first)} ${first.slice(0, 4)}`, to: `${formatMonthDay(last)} ${last.slice(0, 4)}` })}
                 </span>
               )}
@@ -163,7 +163,7 @@ export function CalendarPicker({
 
 function Legend({ colour, label }: { colour: string; label: string }) {
   return (
-    <span className="label flex items-center gap-1.5 text-[9.5px]">
+    <span className="label flex items-center gap-1.5 text-[11px]">
       <span className="h-1.5 w-1.5" style={{ background: colour }} />
       {label}
     </span>

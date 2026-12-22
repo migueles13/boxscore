@@ -43,13 +43,13 @@ function LeagueItem({ league, status, main, muted }: { league: LeagueDef; status
   if (!league.available) {
     return (
       <div className="flex items-center gap-2.5 px-4 py-[5px] text-fg-3 opacity-60" title={t('status.notConnected')}>
-        {minor && <span className="t-mono w-8 text-[10px]">{index}</span>}
+        {minor && <span className="t-mono w-8 text-[11px]">{index}</span>}
         {!minor && <Flag country={league.country} />}
         <span className="min-w-0 flex-1 leading-tight">
           <span className="block truncate t-cond text-[13.5px]">{league.shortName}</span>
-          {minor && league.members && <span className="t-mono block truncate text-[9px] tracking-wider">{league.members}</span>}
+          {minor && league.members && <span className="t-mono block truncate text-[11px] tracking-wider">{league.members}</span>}
         </span>
-        <span className="label text-[9px]">{t('nav.comingSoon')}</span>
+        <span className="label">{t('nav.comingSoon')}</span>
       </div>
     )
   }
@@ -70,14 +70,14 @@ function LeagueItem({ league, status, main, muted }: { league: LeagueDef; status
         <>
           {isActive && <m.span layoutId="nav-bar" className="absolute inset-y-0 left-0 w-[2px]" style={{ background: league.accent }} />}
           {minor && (
-            <span className="t-mono w-8 text-[10px]" style={{ color: isActive ? league.accent : undefined }}>
+            <span className="t-mono w-8 text-[11px]" style={{ color: isActive ? league.accent : undefined }}>
               {index}
             </span>
           )}
           {!minor && <Flag country={league.country} />}
           <span className="min-w-0 flex-1 leading-tight">
             <span className="block truncate t-cond text-[13.5px]">{league.shortName}</span>
-            {minor && league.members && <span className="t-mono block truncate text-[9px] tracking-wider text-fg-3">{league.members}</span>}
+            {minor && league.members && <span className="t-mono block truncate text-[11px] tracking-wider text-fg-3">{league.members}</span>}
           </span>
           <PhaseDot phase={status?.phase} />
         </>
@@ -101,7 +101,7 @@ function minorsByParent(): { parent: LeagueDef; levels: LeagueDef[] }[] {
 
 function GroupLabel({ children }: { children: ReactNode }) {
   return (
-    <div className="label mb-1.5 flex items-center gap-2 px-4 text-[9.5px]">
+    <div className="label mb-1.5 flex items-center gap-2 px-4 text-[11px]">
       {children}
       <span className="h-px flex-1 bg-line" />
     </div>

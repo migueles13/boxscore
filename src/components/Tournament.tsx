@@ -39,7 +39,7 @@ function Countdown({ target, now }: { target: string; now: Date }) {
           <span className="led text-[30px] leading-none" style={{ color: 'var(--t-text)', textShadow: '0 0 14px color-mix(in oklab, var(--t1) 45%, transparent)' }}>
             {String(v).padStart(2, '0')}
           </span>
-          <span className="label mt-1 text-[8.5px]">{label}</span>
+          <span className="label mt-1 text-[11px]">{label}</span>
         </div>
       ))}
     </div>
@@ -127,7 +127,7 @@ function ChampionCard({ team, title, season }: { team: TeamRef; title: string; s
       className="relative flex flex-col items-center gap-3 border-2 px-8 py-6 text-center"
       style={{ borderColor: 'var(--t1)', background: 'linear-gradient(160deg, color-mix(in oklab, var(--t1) 18%, var(--panel)) 0%, var(--panel) 70%)' }}
     >
-      <span className="label text-[10px]" style={{ color: 'var(--t-text)' }}>
+      <span className="label" style={{ color: 'var(--t-text)' }}>
         {t('tournament.championsOf', { title, season })}
       </span>
       <TeamLogo team={team} size={84} />
@@ -162,7 +162,7 @@ function GameChip({ g, n, asOf }: { g: Game; n: number; asOf: Date }) {
       title={`${g.away.team.name} @ ${g.home.team.name}`}
     >
       <span className="flex items-center justify-between gap-2">
-        <span className="label text-[9px]">{t('tournament.game', { n })}</span>
+        <span className="label">{t('tournament.game', { n })}</span>
         {live && <span className="blip h-1.5 w-1.5 bg-live" />}
       </span>
       {isUnderway(g) ? (
@@ -172,7 +172,7 @@ function GameChip({ g, n, asOf }: { g: Game; n: number; asOf: Date }) {
       ) : (
         <span className="t-mono text-[12px] text-fg-2">{g.startTimeTbd ? formatDateLabel(g.officialDate) : `${formatDateLabel(dateKeyInTz(g.startTime))} ${formatTime(g.startTime)}`}</span>
       )}
-      <span className="label text-[8.5px]">{winner ? t('tournament.gameWon', { team: winner.team.abbreviation }) : live ? statusLabel(g) : g.startTime < asOf.toISOString() ? statusLabel(g) : '\u00a0'}</span>
+      <span className="label">{winner ? t('tournament.gameWon', { team: winner.team.abbreviation }) : live ? statusLabel(g) : g.startTime < asOf.toISOString() ? statusLabel(g) : '\u00a0'}</span>
     </Link>
   )
 }
@@ -182,7 +182,7 @@ function NextGame({ game, now, label }: { game: Game; now: Date; label?: string 
   return (
     <div className="flex flex-wrap items-center justify-between gap-6 border-t border-line px-7 py-5 max-md:gap-4 max-md:px-4">
       <div className="min-w-0">
-        <div className="label text-[9.5px]" style={{ color: 'var(--t-text)' }}>
+        <div className="label" style={{ color: 'var(--t-text)' }}>
           {live ? t('tournament.liveNow') : t('tournament.nextGame')}
           {label ? ` · ${label}` : ''}
         </div>
@@ -234,7 +234,7 @@ function FinalHero({ e, compact, now }: { e: TournamentEvent; compact?: boolean;
           <span className="t-mono text-[12px] text-fg-3">{e.season}</span>
         </div>
         <div className="flex items-center gap-3">
-          <span className="px-2 py-0.5 t-mono text-[10px] font-bold tracking-[0.14em]" style={{ background: 'var(--t1)', color: 'var(--t-ink)' }}>
+          <span className="px-2 py-0.5 t-mono text-[11px] font-bold tracking-[0.14em]" style={{ background: 'var(--t1)', color: 'var(--t-ink)' }}>
             {t(`tournament.stage.${e.stage}`).toUpperCase()}
           </span>
           <Link to={`/league/${e.league}?tab=playoffs&season=${e.season}`} className="label hover:text-fg">
@@ -250,10 +250,10 @@ function FinalHero({ e, compact, now }: { e: TournamentEvent; compact?: boolean;
             <span className="mx-2 text-fg-3">–</span>
             {bottom?.wins ?? 0}
           </div>
-          <div className="label max-w-[260px] text-[10px]" style={{ color: 'var(--t-text)' }}>
+          <div className="label max-w-[260px] text-[11px]" style={{ color: 'var(--t-text)' }}>
             {seriesLine(e, s)}
           </div>
-          {s.bestOf && <div className="t-mono text-[10px] text-fg-3">{t('tournament.bestOf', { n: s.bestOf })}</div>}
+          {s.bestOf && <div className="t-mono text-[11px] text-fg-3">{t('tournament.bestOf', { n: s.bestOf })}</div>}
         </div>
         {side(bottom, 'right')}
       </div>
@@ -285,7 +285,7 @@ function WbcHero({ e, now }: { e: TournamentEvent; now: Date }) {
           <span className="t-mono text-[12px] text-fg-3">{e.season}</span>
         </div>
         <div className="flex items-center gap-3">
-          <span className="px-2 py-0.5 t-mono text-[10px] font-bold tracking-[0.14em]" style={{ background: 'var(--t1)', color: 'var(--t-ink)' }}>
+          <span className="px-2 py-0.5 t-mono text-[11px] font-bold tracking-[0.14em]" style={{ background: 'var(--t1)', color: 'var(--t-ink)' }}>
             {(e.stage === 'champion' ? t('tournament.stage.champion') : (e.stageLabel ?? t('tournament.stage.live'))).toUpperCase()}
           </span>
           <Link to="/league/wbc" className="label hover:text-fg">
@@ -326,7 +326,7 @@ export function TournamentHero({ event, compact, asOf }: { event: TournamentEven
 export function ReplayBanner({ asOf }: { asOf: string }) {
   return (
     <div className="mb-6 flex items-center justify-between gap-4 border border-volt/40 bg-panel-2 px-5 py-2.5">
-      <span className="label text-[10px] text-acc">
+      <span className="label text-acc">
         {t('tournament.replay', { date: `${formatDateLabel(dateKeyInTz(asOf))} ${formatTime(asOf)}` })}
       </span>
       <Link to="/" className="label hover:text-fg">

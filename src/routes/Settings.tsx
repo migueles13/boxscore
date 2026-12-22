@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import type { ThemeMode } from '@shared/types'
 import { t } from '@/i18n'
+import { usePageTitle } from '@/lib/usePageTitle'
 import { useAppInfo, usePrefs, useSetPrefs } from '@/lib/queries'
 import { PageHeader, Pane, Segmented, Skeleton } from '@/components/ui'
 
@@ -35,6 +36,7 @@ export function SettingsRoute() {
   const { data: prefs } = usePrefs()
   const setPrefs = useSetPrefs()
   const info = useAppInfo()
+  usePageTitle(t('settings.title'))
 
   if (!prefs) return <Skeleton className="h-96" />
 

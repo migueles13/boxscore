@@ -58,3 +58,11 @@ Tirado do CLAUDE.md em 2026-12-21, sem mudanças, por ordem cronológica. Ler **
   - Jogos adiados ou suspensos aparecem duas vezes no calendário da equipa na MLB Stats API: a página de equipa fica só com a última aparição (`onePerGame`).
 
 - **Repositório continua público** (2026-12-21, decisão do dono): o link para partilhar é o do GitHub Pages. Um link que redirecione não esconde o repositório, e o código do site chega sempre ao browser de quem o visita. Alternativa pensada e posta de lado por agora: Cloudflare Pages com o repositório privado (grátis, mas os minutos das Actions num repositório privado obrigariam a atualizar as notícias de hora a hora, em vez de 30 em 30 min).
+
+- **Robustez e velocidade** (fase 16, 2026-12-22, pedido do dono depois da revisão do site):
+  - **Separador aberto durante uma publicação:** os ficheiros antigos desaparecem do Pages. Se uma página não carregar por isso, o site recarrega sozinho uma vez, no mesmo endereço (`shared/staleChunk.ts`, `src/lib/staleChunk.ts`); se voltar a falhar em menos de 1 min, mostra o ecrã de erro (`RouteError`) com a barra lateral à volta. A hora e o commit do build saíram do JS para um `<meta>`: os ficheiros só mudam de nome quando o código muda.
+  - **Home sem esperar pela fonte mais lenta:** `getScheduleDay` devolve ao fim de 2,5 s as ligas que já responderam; as outras vêm em `pending` ("Still loading: …") e são pedidas de novo 2 s depois. Uma liga que já tinha jogos continua a mostrá-los enquanto atualiza. Os pedidos diretos e os do Worker têm filas separadas (6 cada).
+  - **Ao vivo:** o linescore fica 12 s em cache (antes 5 s), para o ticker, a Home e o Modo Torneio partilharem o mesmo pedido em cada atualização de 15 s. A página do jogo não muda (10 s).
+  - **Logótipos:** uma falha de rede volta a ser tentada ao fim de 2 min, 12 min, 72 min… (máximo 1 dia); só um 404 confirmado espera logo 1 dia (`core/lib/misses.ts`).
+  - **Telemóvel:** na Home, o jogo em destaque vem antes dos números (agora em 3 colunas) e os jogos do dia antes do relógio. O desktop mantém a ordem.
+  - **Texto** com 11 px no mínimo, selecionável (exceto botões, menu e ticker); título do separador por página (nos jogos, com o resultado).

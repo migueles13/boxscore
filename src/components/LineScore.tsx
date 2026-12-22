@@ -41,16 +41,16 @@ export function LineScore({ game, linescore }: { game: Game; linescore: LineScor
   return (
     <div className="matrix hud inline-block min-w-full" role="table" aria-label={t('game.linescore')} style={{ ['--edge' as string]: 'rgb(255 255 255 / 0.1)' }}>
       <div className="flex items-center border-b border-white/[0.08]" role="row">
-        <div className="w-28 px-4 py-2 t-mono text-[9.5px] tracking-[0.14em] text-[#7b818c]" role="columnheader">
+        <div className="w-28 px-4 py-2 t-mono text-[11px] tracking-[0.14em] text-[#7b818c]" role="columnheader">
           {t('game.inn')}
         </div>
         {innings.map((_, i) => (
-          <div key={i} className="w-10 border-l border-white/[0.06] py-2 text-center t-mono text-[10.5px] text-[#7b818c]" role="columnheader">
+          <div key={i} className="w-10 border-l border-white/[0.06] py-2 text-center t-mono text-[11px] text-[#7b818c]" role="columnheader">
             {i + 1}
           </div>
         ))}
         {['R', 'H', 'E'].map((h) => (
-          <div key={h} className={cx('w-12 border-l py-2 text-center t-mono text-[10.5px] font-bold text-[#a3a9b3]', h === 'R' ? 'border-white/20' : 'border-white/[0.06]')} role="columnheader">
+          <div key={h} className={cx('w-12 border-l py-2 text-center t-mono text-[11px] font-bold text-[#a3a9b3]', h === 'R' ? 'border-white/20' : 'border-white/[0.06]')} role="columnheader">
             {h}
           </div>
         ))}

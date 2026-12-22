@@ -27,7 +27,7 @@ function LeaderCard({ cat, rows, index, accent }: { cat: LeaderCategory; rows: S
     >
       <div className="flex items-baseline justify-between gap-2">
         <span className="t-cond text-[15px] text-fg">{def.label}</span>
-        <span className="label truncate text-[9px]">{def.name}</span>
+        <span className="label truncate tracking-[0.08em]">{def.name}</span>
       </div>
       {!first ? (
         <p className="mt-auto pb-6 text-[12.5px] text-fg-3">{t('stats.noLeaders')}</p>
@@ -36,16 +36,16 @@ function LeaderCard({ cat, rows, index, accent }: { cat: LeaderCategory; rows: S
           <div className="mt-2 flex items-end justify-between gap-3 border-b border-line pb-2.5">
             <div className="min-w-0">
               <PlayerName player={first.row.player} className="block truncate t-cond text-[17px] text-fg" />
-              <div className="label mt-0.5 text-[9.5px]">{first.row.team?.abbreviation ?? ''}</div>
+              <div className="label mt-0.5 text-[11px]">{first.row.team?.abbreviation ?? ''}</div>
             </div>
             <Led value={formatStat(cat.group, cat.key, first.value)} className="shrink-0 text-[34px] leading-none" style={{ color: 'var(--acc)' }} />
           </div>
           <ol className="mt-1.5 space-y-[3px]">
             {top.slice(1).map((l) => (
               <li key={`${l.row.player.name}-${l.row.team?.abbreviation}`} className="flex items-baseline gap-2 text-[12.5px]">
-                <span className="t-mono w-4 text-[10.5px] text-fg-3">{l.rank}</span>
+                <span className="t-mono w-4 text-[11px] text-fg-3">{l.rank}</span>
                 <PlayerName player={l.row.player} className="min-w-0 flex-1 truncate text-fg-2" />
-                <span className="t-mono text-[10px] text-fg-3">{l.row.team?.abbreviation}</span>
+                <span className="t-mono text-[11px] text-fg-3">{l.row.team?.abbreviation}</span>
                 <span className="t-mono w-12 text-right text-[12px] text-fg">{formatStat(cat.group, cat.key, l.value)}</span>
               </li>
             ))}
@@ -65,7 +65,7 @@ function Leaders({ hitting, pitching, accent }: { hitting?: LeagueStats; pitchin
     <div className="space-y-5">
       {groups.map(([group, data]) => (
         <div key={group}>
-          <h3 className="label mb-2 text-[9.5px]">{t(`stats.${group}`)}</h3>
+          <h3 className="label mb-2 text-[11px]">{t(`stats.${group}`)}</h3>
           {!data ? (
             <Skeleton className="h-[214px]" />
           ) : (
@@ -175,7 +175,7 @@ function PlayersTable({ data, accent, league }: { data: LeagueStats; accent: str
           onChange={(e) => (setFilter(e.target.value), setShown(PAGE))}
           className="h-[34px] w-[200px] border border-line bg-bg-deep/60 px-3 text-[13px] text-fg outline-none placeholder:text-fg-3 focus:border-acc"
         />
-        <span className="label ml-auto text-[9.5px]">{t('stats.rows', { n: rows.length })}</span>
+        <span className="label ml-auto text-[11px]">{t('stats.rows', { n: rows.length })}</span>
         <button type="button" onClick={exportCsv} className="h-[34px] border border-line px-3 t-cond text-[13px] text-fg-2 transition-colors hover:border-acc hover:text-fg">
           {t('stats.export')}
         </button>
@@ -183,7 +183,7 @@ function PlayersTable({ data, accent, league }: { data: LeagueStats; accent: str
       <div className="hud hud-sm overflow-x-auto">
         <table className="w-full border-collapse text-[12.5px]" aria-label={t(`stats.${group}`)}>
           <thead className="sticky top-0 z-10 bg-panel">
-            <tr className="label text-[9.5px]">
+            <tr className="label">
               <th className="w-9 py-2 pl-4 text-left font-medium">{t('stats.rank')}</th>
               <SortHead label={t('stats.player')} k="name" sort={sort} onSort={sortBy} accent={accent} align="left" />
               <th className="px-2 py-2 text-left font-medium">{t('stats.team')}</th>
@@ -245,7 +245,7 @@ function SortHead({
   const on = sort.key === k
   return (
     <th className={cx('px-2 py-0 font-medium', align === 'left' ? 'text-left' : 'text-right')} aria-sort={on ? (sort.desc ? 'descending' : 'ascending') : 'none'}>
-      <button type="button" title={title} onClick={() => onSort(k)} className={cx('label py-2 text-[9.5px] hover:text-fg', on && 'text-fg')} style={on ? { color: 'var(--acc)' } : undefined}>
+      <button type="button" title={title} onClick={() => onSort(k)} className={cx('label py-2 text-[11px] hover:text-fg', on && 'text-fg')} style={on ? { color: 'var(--acc)' } : undefined}>
         {label}
         {on ? (sort.desc ? ' ↓' : ' ↑') : ''}
       </button>
@@ -269,7 +269,7 @@ export function LeagueStatsView({ league, season }: { league: LeagueDef; season?
       <section aria-label={t('stats.leaders')}>
         <div className="mb-3 flex items-baseline gap-3">
           <h2 className="t-cond text-[18px] text-fg">{t('stats.leaders')}</h2>
-          {hitting.data && <span className="label text-[9.5px]">{seasonLabel(league, hitting.data.season)}</span>}
+          {hitting.data && <span className="label">{seasonLabel(league, hitting.data.season)}</span>}
         </div>
         <Leaders hitting={hitting.data} pitching={pitching.data} accent={league.accent} />
       </section>

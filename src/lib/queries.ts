@@ -49,8 +49,8 @@ export function useScheduleDay(date: string, leagues?: LeagueId[]) {
     queryKey: ['schedule', date, leagues?.join(',') ?? 'prefs'],
     queryFn: () => call('schedule:day', { date, ...(leagues ? { leagues } : {}) }),
     placeholderData: keepPreviousData,
-    // Live games refresh every 15 s; otherwise once a minute.
-    refetchInterval: (q) => (q.state.data?.games.some((g) => g.status === 'live') ? 15_000 : 60_000)
+    // Leagues still loading: 2 s. Live games refresh every 15 s; otherwise once a minute.
+    refetchInterval: (q) => (q.state.data?.pending ? 2_000 : q.state.data?.games.some((g) => g.status === 'live') ? 15_000 : 60_000)
   })
 }
 

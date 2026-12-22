@@ -5,6 +5,7 @@ import type { Bases, GameDetail, GameTeam, LiveState } from '@shared/types'
 import { getLeague } from '@shared/leagues'
 import { formatLongDate, formatTime } from '@shared/time'
 import { t } from '@/i18n'
+import { usePageTitle } from '@/lib/usePageTitle'
 import { useGameDetail, useGameMedia, useGameReplay } from '@/lib/queries'
 import { dayOffsetLabel, inningLabel, isUnderway, localTimeTooltip, statusLabel } from '@/lib/gameFormat'
 import { TeamLogo } from '@/components/TeamLogo'
@@ -35,7 +36,7 @@ function TeamBlock({ side, align, dim, accent }: { side: GameTeam; align: 'left'
         <TeamLogo team={side.team} size={88} className="relative max-md:h-12! max-md:w-12!" />
       </div>
       <div className="min-w-0">
-        <div className="label text-[9.5px]">{side.team.locationName ?? ''}</div>
+        <div className="label">{side.team.locationName ?? ''}</div>
         <Link to={teamPath(side.team)} className={cx(
             't-cond block truncate leading-none hover:underline decoration-2 underline-offset-[6px]',
             // Long club names (Swallows, Golden Eagles) step down instead of being cut.
@@ -67,11 +68,11 @@ function Scoreboard({ d }: { d: GameDetail }) {
     <Pane size="lg" className={cx('relative overflow-hidden', live && 'hud-live')}>
       <div className="pointer-events-none absolute inset-0 opacity-[0.18]" style={{ background: `linear-gradient(90deg, ${awayColour}, transparent 38%, transparent 62%, ${homeColour})` }} />
       <div className="relative flex items-center justify-between border-b border-line px-8 py-2.5 max-md:flex-wrap max-md:gap-x-3 max-md:gap-y-1 max-md:px-3">
-        <AccentText colour={accent} className="t-mono text-[10px] tracking-[0.14em]">
+        <AccentText colour={accent} className="t-mono text-[11px] tracking-[0.14em]">
           {league?.name.toUpperCase()}
         </AccentText>
         <GameTypeTag game={g} />
-        <span className="label text-[9.5px]">
+        <span className="label">
           {formatLongDate(g.officialDate)}
           {isUnderway(g) ? ` · ${formatTime(g.startTime)}` : ''}
         </span>
@@ -81,7 +82,7 @@ function Scoreboard({ d }: { d: GameDetail }) {
         <div className={cx('w-28 text-right t-mono text-[88px] font-bold leading-none max-md:w-auto max-md:text-[40px]', awayDim ? 'text-fg-3' : 'text-fg')}>{isUnderway(g) ? g.away.score : ''}</div>
         <div className="flex flex-col items-center gap-2 text-center">
           {live && (
-            <span className="flex items-center gap-1.5 bg-live px-2 py-0.5 t-mono text-[10.5px] font-bold tracking-[0.14em] text-white">
+            <span className="flex items-center gap-1.5 bg-live px-2 py-0.5 t-mono text-[11px] font-bold tracking-[0.14em] text-white">
               <span className="blip h-1.5 w-1.5 bg-white" />
               {t('game.live').toUpperCase()}
             </span>
@@ -90,14 +91,14 @@ function Scoreboard({ d }: { d: GameDetail }) {
             {live ? inningLabel(g.inning) || g.statusDetail : statusLabel(g)}
             {offset && !isUnderway(g) && <sup className="ml-0.5 text-[11px] text-acc">{offset}</sup>}
           </span>
-          {!isUnderway(g) && <span className="label text-[9.5px]">{t('game.lisbonTime')}</span>}
+          {!isUnderway(g) && <span className="label">{t('game.lisbonTime')}</span>}
           {g.seriesGameNumber && g.gameType === 'postseason' && <span className="label text-gold">{t('game.gameN', { n: g.seriesGameNumber })}</span>}
         </div>
         <div className={cx('w-28 t-mono text-[88px] font-bold leading-none max-md:w-auto max-md:text-[40px]', homeDim ? 'text-fg-3' : 'text-fg')}>{isUnderway(g) ? g.home.score : ''}</div>
         <TeamBlock side={g.home} align="right" dim={homeDim} accent={accent} />
       </div>
       {g.venue && (
-        <div className="relative border-t border-line px-8 py-2 text-center label text-[9.5px] max-md:px-3">
+        <div className="relative border-t border-line px-8 py-2 text-center label max-md:px-3">
           {g.venue.name}
           {g.venue.city ? ` · ${g.venue.city}` : ''}
         </div>
@@ -116,21 +117,21 @@ function LiveStrip({ live }: { live: LiveState | null }) {
       <div className="flex min-w-[280px] flex-1 flex-col gap-3 max-md:min-w-0">
         {live.pitcher && (
           <div className="flex items-baseline gap-3">
-            <span className="w-20 t-mono text-[9.5px] tracking-[0.14em] text-[#7b818c]">{t('game.pitching').toUpperCase()}</span>
+            <span className="w-20 t-mono text-[11px] tracking-[0.14em] text-[#7b818c]">{t('game.pitching').toUpperCase()}</span>
             <span className="t-cond text-[19px] text-white">{live.pitcher.name}</span>
-            <span className="t-mono text-[10.5px] text-[#7b818c]">{live.pitcher.pitchHand ? `${live.pitcher.pitchHand}HP` : ''}</span>
+            <span className="t-mono text-[11px] text-[#7b818c]">{live.pitcher.pitchHand ? `${live.pitcher.pitchHand}HP` : ''}</span>
           </div>
         )}
         {live.batter && (
           <div className="flex items-baseline gap-3">
-            <span className="w-20 t-mono text-[9.5px] tracking-[0.14em] text-[#d4ff3a]">{t('game.atBat').toUpperCase()}</span>
+            <span className="w-20 t-mono text-[11px] tracking-[0.14em] text-[#d4ff3a]">{t('game.atBat').toUpperCase()}</span>
             <span className="t-cond text-[19px] text-white">{live.batter.name}</span>
-            <span className="t-mono text-[10.5px] text-[#7b818c]">{live.batter.batSide ? `${t('game.bats')} ${live.batter.batSide}` : ''}</span>
+            <span className="t-mono text-[11px] text-[#7b818c]">{live.batter.batSide ? `${t('game.bats')} ${live.batter.batSide}` : ''}</span>
           </div>
         )}
         {live.onDeck && (
           <div className="flex items-baseline gap-3">
-            <span className="w-20 t-mono text-[9.5px] tracking-[0.14em] text-[#7b818c]">{t('game.onDeck').toUpperCase()}</span>
+            <span className="w-20 t-mono text-[11px] tracking-[0.14em] text-[#7b818c]">{t('game.onDeck').toUpperCase()}</span>
             <span className="t-cond text-[15px] text-[#a3a9b3]">{live.onDeck.name}</span>
           </div>
         )}
@@ -188,12 +189,18 @@ function GameInfo({ d }: { d: GameDetail }) {
     <div className="flex flex-wrap border-y border-line">
       {items.map(([k, v]) => (
         <div key={k} className="border-r border-line px-5 py-3 last:border-r-0">
-          <div className="label text-[9.5px]">{k}</div>
+          <div className="label">{k}</div>
           <div className="mt-0.5 t-cond text-[14.5px] text-fg">{v}</div>
         </div>
       ))}
     </div>
   )
+}
+
+/** The browser tab: "CAR 0-5 ARA" once the game is on, "CAR @ ARA" before. */
+function gameTitle(g: GameDetail['game']): string {
+  const [a, h] = [g.away.team.abbreviation, g.home.team.abbreviation]
+  return isUnderway(g) ? `${a} ${g.away.score ?? 0}-${g.home.score ?? 0} ${h}` : `${a} @ ${h}`
 }
 
 export function GameRoute() {
@@ -204,6 +211,7 @@ export function GameRoute() {
   const [tab, setTab] = useState<Tab>('box')
   const [replayOn, setReplayOn] = useState(false)
   const replay = useGameReplay(gameId, replayOn)
+  usePageTitle(q.data && gameTitle(q.data.game))
 
   if (q.error) return <ErrorBox error={q.error} onRetry={() => q.refetch()} />
   if (!q.data)

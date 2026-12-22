@@ -50,7 +50,7 @@ export function WbcCountdown({ now }: { now: Date }) {
       <div className="flex items-center gap-3">
         <span className="transition-transform duration-700 group-hover:rotate-[135deg]"><Pinwheel size={36} /></span>
         <div className="min-w-0 flex-1">
-          <div className="label text-[9.5px]" style={{ color: '#9fd8bd' }}>
+          <div className="label" style={{ color: '#9fd8bd' }}>
             {t('wbc.short', { year })}
           </div>
           <div className="t-cond text-[13px] leading-tight text-white">{t('wbc.title')}</div>
@@ -61,7 +61,7 @@ export function WbcCountdown({ now }: { now: Date }) {
               {wbc.stage === 'live' && <span className="blip inline-block h-1.5 w-1.5" style={{ background: PETALS[2] }} />}
               {wbc.stage === 'champion' ? t('tournament.stage.champion').toUpperCase() : t('wbc.onNow')}
             </div>
-            <div className="label max-w-[92px] truncate text-[9px]" style={{ color: '#9fd8bd' }}>
+            <div className="label max-w-[92px] truncate text-[11px]" style={{ color: '#9fd8bd' }}>
               {wbc.stage === 'champion' ? wbc.champion?.name : wbc.stageLabel}
             </div>
           </div>
@@ -70,7 +70,7 @@ export function WbcCountdown({ now }: { now: Date }) {
             <div className="led text-[20px] leading-none" style={{ color: PETALS[0], textShadow: '0 0 12px rgb(255 194 14 / 0.45)' }}>
               {days.toLocaleString('en-US')}
             </div>
-            <div className="label text-[9px]" style={{ color: '#9fd8bd' }}>
+            <div className="label" style={{ color: '#9fd8bd' }}>
               {t('wbc.days')}
             </div>
           </div>

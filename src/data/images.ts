@@ -2,17 +2,20 @@
  * Team logos and player photos in the browser (the desktop app's `logo://` protocol):
  * fetched once from their public source (directly when it allows it, else through the
  * Worker), cleaned (traced SVGs lose their white canvas), kept in Cache Storage and
- * handed to <img> as object URLs. Misses are remembered for a day. The store also
+ * handed to <img> as object URLs. A logo that does not
+ * exist is asked again after a day, a failed download after minutes (`core/lib/misses.ts`). The store also
  * knows each logo's main colours (for tinted score tiles).
  */
 import type { PlayerPhotoCredit } from '@shared/types'
 import { routedUrl } from '@core/lib/http'
+import { canRetry, missed, type Miss } from '@core/lib/misses'
 import { bitmapColours, optimizeSvg, svgColours } from '@core/lib/svg'
 import { PhotoStore, memoryPhotoStorage, type PhotoState, type PhotoStorage } from '@core/players/photos'
 import { logoSources } from '@core/services/logoSources'
 
 const DAY = 24 * 60 * 60 * 1000
 const CACHE = 'boxscore-images-v3'
+const MISSES = 'boxscore.logoMisses.v2'
 const KEY = (path: string) => `https://cache.boxscore.invalid/${path}`
 const TEAM_ID = /^[a-z]+-[a-z0-9][\w-]{0,23}$/
 
@@ -105,12 +108,18 @@ function cachePhotoStorage(): PhotoStorage {
 
 export class ImageStore {
   private readonly urls = new Map<string, Promise<string | null>>()
-  private readonly misses = readLocal<Record<string, number>>('boxscore.logoMisses')
+  private readonly misses = readLocal<Record<string, Miss>>(MISSES)
   private readonly colours = readLocal<Record<string, string[]>>('boxscore.logoColours')
   private readonly limit = limiter(6)
   readonly photos: PhotoStore
 
   constructor() {
+    try {
+      // Old format: every failure lasted a day.
+      localStorage.removeItem('boxscore.logoMisses')
+    } catch {
+      // private window
+    }
     this.photos = new PhotoStore(cachePhotoStorage(), (url) => fetch(routedUrl(url, {}, DAY / 1000), { signal: AbortSignal.timeout(20_000) }))
   }
 
@@ -123,6 +132,10 @@ export class ImageStore {
     if (!p) {
       p = (m[1] === 'team' ? this.teamLogo(m[2]!) : this.photos.blob(m[2]!)).then((b) => (b ? URL.createObjectURL(b) : null)).catch(() => null)
       this.urls.set(key, p)
+      // No picture now: the next time it is shown asks again (when its wait is over).
+      void p.then((src) => {
+        if (src === null) this.urls.delete(key)
+      })
     }
     return p
   }
@@ -140,10 +153,16 @@ export class ImageStore {
     const cache = await openCache()
     const hit = await cache?.match(KEY(`logos/${teamId}`))
     if (hit) return hit.blob()
-    if (this.misses[teamId] && Date.now() - this.misses[teamId] < DAY) return null
+    if (!canRetry(this.misses[teamId], Date.now())) return null
     const src = logoSources.get(teamId)
     if (!src) return null
     return this.limit(() => this.download(teamId, src, cache))
+  }
+
+  /** `gone`: the source says there is no such logo. */
+  private miss(teamId: string, gone: boolean): void {
+    this.misses[teamId] = missed(this.misses[teamId], Date.now(), gone)
+    writeLocal(MISSES, this.misses)
   }
 
   private async download(teamId: string, src: string, cache: Cache | null): Promise<Blob | null> {
@@ -152,8 +171,7 @@ export class ImageStore {
       const type = (res.headers.get('content-type') ?? '').toLowerCase()
       const kind = type.includes('svg') ? 'image/svg+xml' : type.includes('png') ? 'image/png' : type.includes('jpeg') || type.includes('jpg') ? 'image/jpeg' : type.includes('webp') ? 'image/webp' : null
       if (!res.ok || !kind) {
-        this.misses[teamId] = Date.now()
-        writeLocal('boxscore.logoMisses', this.misses)
+        this.miss(teamId, res.status === 404 || res.status === 410 || res.ok)
         return null
       }
       let blob: Blob
@@ -166,12 +184,16 @@ export class ImageStore {
         this.colours[teamId] = await rasterColours(blob)
       }
       writeLocal('boxscore.logoColours', this.colours)
+      if (this.misses[teamId]) {
+        delete this.misses[teamId]
+        writeLocal(MISSES, this.misses)
+      }
       await cache?.put(KEY(`logos/${teamId}`), new Response(blob, { headers: { 'content-type': kind } }))
       return blob
     } catch {
-      // Network or CORS failure (a missing mlbstatic logo answers 404 without CORS): a miss for a day.
-      this.misses[teamId] = Date.now()
-      writeLocal('boxscore.logoMisses', this.misses)
+      // A network failure, or a missing mlbstatic logo (its 404 comes without CORS, so the browser
+      // cannot tell them apart): ask again soon, then less and less often.
+      this.miss(teamId, false)
       return null
     }
   }

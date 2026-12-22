@@ -42,6 +42,18 @@ function cspPlugin(proxy: string): Plugin {
   }
 }
 
+/**
+ * When and from which commit the site was built, as a <meta> in index.html. Inside the JS it
+ * changed the file names on every scheduled build (news, every 30 min): visitors downloaded the
+ * same code again and tabs left open asked for files that no longer existed.
+ */
+function buildInfoPlugin(): Plugin {
+  return {
+    name: 'boxscore-build-info',
+    transformIndexHtml: () => [{ tag: 'meta', attrs: { name: 'boxscore-build', content: new Date().toISOString(), 'data-commit': commit() }, injectTo: 'head' }]
+  }
+}
+
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, root, 'VITE_')
   return {
@@ -58,11 +70,9 @@ export default defineConfig(({ mode }) => {
       }
     },
     define: {
-      __APP_VERSION__: JSON.stringify(pkg.version),
-      __BUILT_AT__: JSON.stringify(new Date().toISOString()),
-      __COMMIT__: JSON.stringify(commit())
+      __APP_VERSION__: JSON.stringify(pkg.version)
     },
-    plugins: [react(), tailwindcss(), cspPlugin(env.VITE_PROXY_URL ?? '')],
+    plugins: [react(), tailwindcss(), buildInfoPlugin(), cspPlugin(env.VITE_PROXY_URL ?? '')],
     build: {
       outDir: resolve(root, 'dist'),
       emptyOutDir: true,

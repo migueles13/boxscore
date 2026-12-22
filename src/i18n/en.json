@@ -17,7 +17,8 @@
     "preseason": "Pre-season",
     "regular": "In season",
     "postseason": "Playoffs",
-    "offseason": "Off-season"
+    "offseason": "Off-season",
+    "unknown": "Season status unknown"
   },
   "status": {
     "regularEnds": "Regular season ends {date}",
@@ -84,7 +85,11 @@
     "offline": "Can't reach the data source. Showing what we have.",
     "retry": "Try again",
     "notFound": "Nothing at this address",
-    "backHome": "Back to Home"
+    "backHome": "Back to Home",
+    "pageFailed": "This page could not be opened",
+    "pageFailedHint": "Reloading usually fixes it.",
+    "reload": "Reload",
+    "notFoundTitle": "Not found"
   },
   "dates": {
     "today": "Today",
@@ -104,6 +109,7 @@
   "scores": {
     "noGamesLed": "NO GAMES",
     "noGames": "No {league} games on {date}.",
+    "stillLoading": "Still loading: {leagues}",
     "todaysGames": "Today's games",
     "todaysGamesHint": "Times in Lisbon · hover a time for the ballpark's local time",
     "nothingToday": "No games today in your leagues.",

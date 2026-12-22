@@ -9,6 +9,7 @@ import { LEAGUES, getLeague, seasonLabel } from '@shared/leagues'
 import { formatStat, statDefs } from '@shared/stats'
 import type { GameLogQuery, PlayerCareer, PlayerPage, PlayerSeasonRow, StatGroup } from '@shared/types'
 import { t } from '@/i18n'
+import { usePageTitle } from '@/lib/usePageTitle'
 import { useGameLog, usePlayer } from '@/lib/queries'
 import { openExternal } from '@/lib/api'
 import { BaseballCard } from '@/components/BaseballCard'
@@ -42,7 +43,7 @@ function age(birth?: string): string {
 function Fact({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="min-w-0">
-      <dt className="label text-[9px]">{label}</dt>
+      <dt className="label">{label}</dt>
       <dd className="mt-0.5 truncate text-[13.5px] text-fg">{children}</dd>
     </div>
   )
@@ -58,7 +59,7 @@ function CareerTable({ career, group, onRow, selected }: { career: PlayerCareer;
     <div className="hud hud-sm overflow-x-auto">
       <table className="w-full border-collapse text-[12.5px]" aria-label={t(group === 'hitting' ? 'player.batting' : 'player.pitching')}>
         <thead>
-          <tr className="label text-[9.5px]">
+          <tr className="label">
             <th className="py-2 pl-4 text-left font-medium">{t('player.season')}</th>
             <th className="px-2 py-2 text-left font-medium">{t('player.level')}</th>
             <th className="px-2 py-2 text-left font-medium">{t('player.team')}</th>
@@ -118,7 +119,7 @@ function CareerTable({ career, group, onRow, selected }: { career: PlayerCareer;
               <td colSpan={2} className="py-2 pl-4 t-cond text-[13px] text-fg">
                 {tot.label}
               </td>
-              <td className="px-2 py-2 label text-[9px]">{t('player.seasons', { n: tot.seasons })}</td>
+              <td className="px-2 py-2 label">{t('player.seasons', { n: tot.seasons })}</td>
               {ordered.map((d) => (
                 <td key={d.key} className="t-mono px-2 py-2 text-right text-[12px] text-fg">
                   {formatStat(group, d.key, tot.stats[d.key])}
@@ -155,11 +156,11 @@ function GameLog({ query }: { query: GameLogQuery | null }) {
   const defs = statDefs(group).filter((d) => LOG_KEYS[group].includes(d.key))
   return (
     <div>
-      <div className="label mb-2 text-[9.5px]">{t('player.gameLogFor', { season: logSeasonLabel(q.data.season, q.data.level), level: q.data.level })}</div>
+      <div className="label mb-2 text-[11px]">{t('player.gameLogFor', { season: logSeasonLabel(q.data.season, q.data.level), level: q.data.level })}</div>
       <div className="hud hud-sm overflow-x-auto">
         <table className="w-full border-collapse text-[12.5px]" aria-label={t('player.gameLog')}>
           <thead>
-            <tr className="label text-[9.5px]">
+            <tr className="label">
               <th className="py-2 pl-4 text-left font-medium">{t('player.date')}</th>
               <th className="px-2 py-2 text-left font-medium">{t('player.opp')}</th>
               <th className="px-2 py-2 text-left font-medium">{t('player.result')}</th>
@@ -214,7 +215,7 @@ function Awards({ awards }: { awards: PlayerPage['awards'] }) {
   const shown = all ? ranked : ranked.slice(0, 14)
   return (
     <section className="mt-10" aria-label={t('player.awards')}>
-      <h2 className="label mb-2 text-[9.5px]">{t('player.awards')}</h2>
+      <h2 className="label mb-2 text-[11px]">{t('player.awards')}</h2>
       <div className="flex flex-wrap gap-2">
         {shown.map((a) => (
           <span key={`${a.season}-${a.name}`} className={cx('inline-flex items-center gap-2 border px-2.5 py-1 text-[12px]', MAJOR.test(a.name) ? 'border-gold/40 bg-gold/5 text-fg' : 'border-line bg-panel/60 text-fg-2')}>
@@ -249,7 +250,7 @@ function HallOfFame({ year }: { year: number }) {
       </span>
       <span className="flex items-center gap-3 px-3 py-1.5">
         <span className="t-cond text-[15px] tracking-[0.08em] text-gold">{t('player.hallOfFame').toUpperCase()}</span>
-        <span className="label text-[9.5px]">{t('player.inducted', { year })}</span>
+        <span className="label">{t('player.inducted', { year })}</span>
       </span>
     </div>
   )
@@ -259,7 +260,7 @@ function HallOfFame({ year }: { year: number }) {
 function CareerTeams({ teams }: { teams: CareerTeam[] }) {
   return (
     <div className="mt-3" aria-label={t('player.teams')}>
-      <div className="label text-[9px]">{t('player.teams')}</div>
+      <div className="label">{t('player.teams')}</div>
       <ul className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1.5">
         {teams.map((tm, i) => {
           const years = tm.from === tm.to ? String(tm.from) : `${tm.from}–${tm.to}`
@@ -315,7 +316,7 @@ function PlayerView({ player }: { player: PlayerPage }) {
       <div className="grid grid-cols-[300px_minmax(0,1fr)] gap-10 max-[1180px]:gap-7 max-md:grid-cols-1 max-md:justify-items-center">
         <BaseballCard player={player} colour={colour} mainTeam={main} />
         <div className="min-w-0 pt-2 max-md:w-full">
-          <div className="label flex flex-wrap items-center gap-2 text-[10px]">
+          <div className="label flex flex-wrap items-center gap-2 text-[11px]">
             {league && <AccentText colour={league.accent}>{league.shortName}</AccentText>}
             <span>{player.positionName ?? player.position}</span>
             {player.number && <span>#{player.number}</span>}
@@ -342,7 +343,7 @@ function PlayerView({ player }: { player: PlayerPage }) {
             <div className="mt-6 flex flex-wrap gap-3" aria-label={t('player.careerLine')}>
               {SUMMARY[summaryGroup].map((k) => (
                 <div key={k} className="hud hud-sm min-w-[112px] px-4 py-2.5 max-md:min-w-0 max-md:flex-[1_1_40%] max-md:px-3">
-                  <div className="label text-[9px]">
+                  <div className="label">
                     {statDefs(summaryGroup).find((d) => d.key === k)?.label} · {mlb.label}
                   </div>
                   <Led value={formatStat(summaryGroup, k, mlb.stats[k])} className="mt-1 block text-[30px] leading-none" style={{ color: textColour }} />
@@ -354,7 +355,7 @@ function PlayerView({ player }: { player: PlayerPage }) {
           <dl className="mt-6 grid grid-cols-4 gap-x-6 gap-y-3 max-[1300px]:grid-cols-3 max-md:grid-cols-2">
             {player.birthDate && (
               <div className="col-span-2 min-w-0">
-                <dt className="label text-[9px]">{t('player.born')}</dt>
+                <dt className="label">{t('player.born')}</dt>
                 <dd className="mt-0.5 truncate text-[13.5px] text-fg" title={player.birthPlace}>
                   {player.birthDate}
                   {player.active ? ` (${age(player.birthDate)})` : ''}
@@ -368,7 +369,7 @@ function PlayerView({ player }: { player: PlayerPage }) {
             {!player.active && player.lastPlayed && <Fact label={t('player.lastGame')}>{player.lastPlayed}</Fact>}
             {player.draft && (
               <div className="col-span-2 min-w-0">
-                <dt className="label text-[9px]">{t('player.draft')}</dt>
+                <dt className="label">{t('player.draft')}</dt>
                 <dd className="mt-0.5 truncate text-[13.5px] text-fg" title={player.draft}>
                   {player.draft}
                 </dd>
@@ -438,6 +439,7 @@ function defaultLog(player: PlayerPage, group: StatGroup): GameLogQuery | null {
 export function PlayerRoute() {
   const { playerId = '' } = useParams()
   const q = usePlayer(playerId)
+  usePageTitle(q.data?.name)
   if (q.error) {
     return (
       <div className="mx-auto max-w-[900px] pt-8">

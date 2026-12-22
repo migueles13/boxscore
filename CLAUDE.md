@@ -10,7 +10,7 @@ Agregador pessoal de beisebol mundial, **site estático no GitHub Pages** (desde
 - Este ficheiro: só as regras que valem sempre.
 
 ## Estado atual (2026-12-21)
-- **Fases 1–15 feitas** (a 11, notificações, foi retirada). Não há fase em curso: o próximo trabalho sai da lista "Fica para depois" do plano ou de um pedido do dono.
+- **Fases 1–16 feitas** (a 11, notificações, foi retirada). Não há fase em curso: o próximo trabalho sai da lista "Fica para depois" do plano ou de um pedido do dono.
 - `main` limpo e publicado; a Action corre de 30 em 30 min e publica o site.
 
 ## Como trabalhar
@@ -36,7 +36,7 @@ Agregador pessoal de beisebol mundial, **site estático no GitHub Pages** (desde
 - Stack: **Vite 8 + React 19 + TypeScript + Tailwind 4**, React Router (hash), TanStack Query, Framer Motion, Vitest, Playwright; **Cloudflare Worker** (`worker/`, wrangler 4); **GitHub Actions + GitHub Pages**. Sem Electron, sem SQLite, sem servidor.
 - **O código dos dados (`core/`) corre no browser do visitante.** A UI chama-o por [src/lib/api.ts](src/lib/api.ts) → [core/api/handlers.ts](core/api/handlers.ts), com o contrato tipado de [shared/ipc.ts](shared/ipc.ts) (canais fora da lista são recusados; entradas validadas). A ligação ao browser está em [src/data/runtime.ts](src/data/runtime.ts).
 - **Pedidos HTTP:** fontes com CORS diretamente do browser (lista `DIRECT_HOSTS` em `src/data/runtime.ts`); as outras pelo Worker (`routedUrl` em [core/lib/http.ts](core/lib/http.ts); o Worker só aceita os hosts da sua lista e só pedidos com `Origin` do site). User-Agent identificável sem dados pessoais (`Boxscore/x.y (personal baseball site)`) no Worker e na Action; o browser usa o seu.
-- **Cache:** memória + IndexedDB no browser (`TtlCache` com `src/data/cacheStore.ts`), mesmas durações de antes (ao vivo 5–10 s, calendário 60 s, classificações 10 min, épocas horas); Worker guarda cada resposta na cache da Cloudflare pelo `edgeTtl` (30 s por defeito). Logótipos e fotos em Cache Storage (`src/data/images.ts`).
+- **Cache:** memória + IndexedDB no browser (`TtlCache` com `src/data/cacheStore.ts`), mesmas durações de antes (ao vivo 8–12 s, calendário 60 s, classificações 10 min, épocas horas); Worker guarda cada resposta na cache da Cloudflare pelo `edgeTtl` (30 s por defeito). Logótipos e fotos em Cache Storage (`src/data/images.ts`).
 - Arquitetura por **adaptadores** (`LeagueProvider` em [core/providers/types.ts](core/providers/types.ts)). A UI degrada segundo as `capabilities` de cada liga.
 - IDs normalizados com prefixo da fonte: `ms-851496` (jogo MLB Stats), `ms-133` (equipa), `ms-660271` (jogador), `npb-…`, `cuba-…`, `cze-…`.
 - Tipos de domínio em [shared/](shared/). Mapeamento API → domínio em funções puras testadas com fixtures. `core/` não usa APIs só de Node, exceto `core/news/{normalize,translate,offline,service}.ts`, que só a Action corre (excluídos do `tsconfig.web.json`).
@@ -51,6 +51,9 @@ Agregador pessoal de beisebol mundial, **site estático no GitHub Pages** (desde
 - **Cores de liga/equipa como texto:** sempre por `AccentText` / `useReadableColour` (contraste AA nos dois temas). As páginas de liga e de equipa vêm dentro de `LeagueBrand` (acento do site = cor da liga; `LeagueDef.brand` para a faixa).
 - **Sem números de secção** ("00", "01 —"): os títulos bastam (pedido do dono, "isto é muito AI").
 - **Efeitos:** brilhos com gradiente radial, sem `filter: blur` grande nem `mix-blend-mode` por cima do conteúdo.
+- **Texto:** mínimo 11 px (exceto a carta de beisebol e os expoentes "+1"). Título do separador com `usePageTitle` em cada página.
+- **Nada que mude a cada build dentro do JS** (hora, commit): vai para o `<meta name="boxscore-build">`, senão os ficheiros mudam de nome a cada publicação.
+- **Estado desconhecido não é "Off-season":** enquanto os dados não chegam, dizer que não se sabe ou mostrar que está a carregar.
 - **Dados no browser:** a cache (IndexedDB) lê-se por chave quando é precisa; nada de ler ou gravar tudo no arranque.
 
 ## Comandos

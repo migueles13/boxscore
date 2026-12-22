@@ -31,7 +31,7 @@ function TeamTag({ winner, season }: { winner: AwardWinner; season: number }) {
   return (
     <Link to={teamPath(winner.team, season)} className="flex shrink-0 items-center gap-1.5 text-fg-3 hover:text-fg" title={winner.team.name}>
       <TeamLogo team={winner.team} size={18} />
-      <span className="t-mono text-[10.5px]">{winner.team.abbreviation}</span>
+      <span className="t-mono text-[11px]">{winner.team.abbreviation}</span>
     </Link>
   )
 }
@@ -46,11 +46,11 @@ function WinnerLine({ winner, side, season, big }: { winner: AwardWinner; side?:
   const colour = useReadableColour(useTeamColour(winner.team?.id ?? '', 'var(--fg-3)'))
   return (
     <div className="flex items-center gap-2.5">
-      {side && <span className="label w-6 shrink-0 text-[9.5px] text-fg-3">{side}</span>}
+      {side && <span className="label w-6 shrink-0 text-[11px] text-fg-3">{side}</span>}
       <span className="h-3.5 w-[3px] shrink-0" style={{ background: colour }} aria-hidden />
       <span className={cx('min-w-0 flex-1 truncate', big ? 't-cond text-[16px] text-fg' : 'text-[13px] text-fg')}>
         <WinnerName winner={winner} />
-        {winner.position && <span className="t-mono ml-2 text-[10.5px] text-fg-3">{winner.position}</span>}
+        {winner.position && <span className="t-mono ml-2 text-[11px] text-fg-3">{winner.position}</span>}
       </span>
       <TeamTag winner={winner} season={season} />
     </div>
@@ -62,7 +62,7 @@ function AwardCards({ section, season, accent, big }: { section: AwardSection; s
     <div className={cx('grid gap-3', big ? 'grid-cols-2 xl:grid-cols-3' : 'grid-cols-2 xl:grid-cols-4')}>
       {byName(section.awards).map((g) => (
         <div key={g.name} className="hud hud-sm border-l-2 px-4 py-3" style={{ borderLeftColor: accent }}>
-          <div className="label mb-2.5 text-[9.5px] text-fg-2">{g.name}</div>
+          <div className="label mb-2.5 text-[11px] text-fg-2">{g.name}</div>
           <div className="space-y-2">
             {g.awards.flatMap((a) => a.winners.map((w, i) => <WinnerLine key={`${a.id}-${i}`} winner={w} side={sideCode(a.side)} season={season} big={big} />))}
           </div>
@@ -88,9 +88,9 @@ function PositionTable({ section, season }: { section: AwardSection; season: num
       <table className="w-full text-[13px]">
         <thead>
           <tr className="border-b border-line">
-            <th className="label w-14 px-4 py-2 text-left text-[9.5px] text-fg-3">{t('awards.pos')}</th>
+            <th className="label w-14 px-4 py-2 text-left text-[11px] text-fg-3">{t('awards.pos')}</th>
             {sides.map((a) => (
-              <th key={a.id} className="label px-4 py-2 text-left text-[9.5px] text-fg-3">
+              <th key={a.id} className="label px-4 py-2 text-left text-[11px] text-fg-3">
                 {a.side ?? a.name}
               </th>
             ))}
@@ -128,13 +128,13 @@ function Roster({ award, season }: { award: SeasonAward; season: number }) {
   return (
     <div className="hud hud-sm px-4 py-3">
       <div className="mb-2 flex items-baseline justify-between gap-3">
-        <span className="label text-[9.5px] text-fg-2">{award.side && award.name !== award.side ? `${award.name} · ${award.side}` : (award.side ?? award.name)}</span>
-        <span className="t-mono text-[10.5px] text-fg-3">{award.winners.length}</span>
+        <span className="label text-fg-2">{award.side && award.name !== award.side ? `${award.name} · ${award.side}` : (award.side ?? award.name)}</span>
+        <span className="t-mono text-[11px] text-fg-3">{award.winners.length}</span>
       </div>
       <ul className="grid grid-cols-2 gap-x-5 gap-y-1">
         {list.map((w, i) => (
           <li key={`${w.player?.id ?? ''}-${i}`} className="flex items-center gap-2 text-[12.5px]">
-            <span className="t-mono w-7 shrink-0 text-[10px] text-fg-3">{w.position}</span>
+            <span className="t-mono w-7 shrink-0 text-[11px] text-fg-3">{w.position}</span>
             <span className="min-w-0 flex-1 truncate">
               <WinnerName winner={w} className="text-fg" />
             </span>
@@ -181,7 +181,7 @@ export function LeagueAwardsView({ league, season }: { league: LeagueDef; season
           )}
         </section>
       ))}
-      <p className="t-mono mt-6 text-[10.5px] text-fg-3">
+      <p className="t-mono mt-6 text-[11px] text-fg-3">
         {t('awards.source', { season: seasonLabel(league, data.season) })}{' '}
         <button type="button" onClick={() => void openExternal(data.source.url)} className="underline decoration-fg-3/50 underline-offset-2 hover:text-acc">
           {data.source.label}

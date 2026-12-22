@@ -59,7 +59,7 @@ function Facts({ h, league }: { h: LeagueHistory; league: LeagueDef }) {
         >
           {f.team && <TeamLogo team={f.team} size={36} />}
           <div className="min-w-0">
-            <div className="label text-[9.5px]">{f.label}</div>
+            <div className="label">{f.label}</div>
             <div className="t-mono mt-1.5 truncate text-[22px] leading-none text-fg tabular">{f.value}</div>
             {f.sub && <div className="t-mono mt-1 truncate text-[11px] text-fg-3">{f.sub}</div>}
           </div>
@@ -88,7 +88,7 @@ function TitleRow({ row, rank, max, league }: { row: LeagueHistory['titles'][num
             transition={{ duration: 0.6, delay: rank * 0.03, ease: EASE }}
           />
         </div>
-        <p className="t-mono mt-1 truncate text-[10px] text-fg-3" title={row.years.map((y) => seasonLabel(league, y)).join(', ')}>
+        <p className="t-mono mt-1 truncate text-[11px] text-fg-3" title={row.years.map((y) => seasonLabel(league, y)).join(', ')}>
           {row.years.map((y) => seasonLabel(league, y)).join(' · ')}
         </p>
       </div>
@@ -104,7 +104,7 @@ function TitlesBoard({ h, league }: { h: LeagueHistory; league: LeagueDef }) {
     <section className="mb-8" aria-label={t('history.mostTitlesBoard')}>
       <div className="mb-2 flex items-baseline justify-between">
         <h3 className="t-cond text-[18px] uppercase text-fg">{t('history.mostTitlesBoard')}</h3>
-        <span className="label text-[9.5px]">{t('history.titlesOf', { what: h.championLabel })}</span>
+        <span className="label">{t('history.titlesOf', { what: h.championLabel })}</span>
       </div>
       <ol className="hud hud-sm">
         {rows.map((r, i) => (
@@ -145,7 +145,7 @@ function SeasonsTable({ h, league }: { h: LeagueHistory; league: LeagueDef }) {
       <h3 className="t-cond mb-2 text-[18px] uppercase text-fg">{t('history.bySeason')}</h3>
       <table className="hud hud-sm w-full table-fixed text-left" aria-label={t('history.bySeason')}>
         <thead>
-          <tr className="label text-[9.5px]">
+          <tr className="label">
             <th className="w-[92px] px-4 py-2.5 font-normal">{t('team.season')}</th>
             <th className="py-2.5 font-normal">{t('history.champion', { what: h.championLabel })}</th>
             {hasFinal && <th className="py-2.5 font-normal">{t('history.final')}</th>}
@@ -172,7 +172,7 @@ function SeasonsTable({ h, league }: { h: LeagueHistory; league: LeagueDef }) {
                     {s.runnerUp ? (
                       <span className="flex min-w-0 items-center gap-2">
                         {s.result && <span className="t-mono shrink-0 text-[12px] text-acc">{s.result}</span>}
-                        <span className="label shrink-0 text-[9px]">{t('history.vs')}</span>
+                        <span className="label shrink-0 text-[11px]">{t('history.vs')}</span>
                         <TeamChip team={s.runnerUp} season={s.season} dim />
                       </span>
                     ) : (

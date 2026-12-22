@@ -32,7 +32,7 @@ function LinkButton({ link }: { link: GameMediaLink }) {
     >
       {icon}
       {link.label}
-      <span className="t-mono text-[10px] text-fg-3">↗</span>
+      <span className="t-mono text-[11px] text-fg-3">↗</span>
     </button>
   )
 }
@@ -73,14 +73,14 @@ export function GameMediaSection({ media }: { media: GameMediaData | undefined }
               aria-label={current.title}
             />
             <div className="pointer-events-none absolute left-0 top-0 flex items-center gap-2 bg-black/70 px-3 py-1.5">
-              <span className="t-mono text-[9.5px] tracking-[0.14em] text-[#d4ff3a]">{t(KIND_LABEL[current.kind]).toUpperCase()}</span>
-              {current.durationSec && <span className="t-mono text-[9.5px] text-white/70">{duration(current.durationSec)}</span>}
+              <span className="t-mono text-[11px] tracking-[0.14em] text-[#d4ff3a]">{t(KIND_LABEL[current.kind]).toUpperCase()}</span>
+              {current.durationSec && <span className="t-mono text-[11px] text-white/70">{duration(current.durationSec)}</span>}
             </div>
           </div>
           <div className="flex max-h-[420px] flex-col border-l border-line">
             <div className="flex items-center justify-between border-b border-line px-4 py-2.5">
               <span className="t-cond text-[14px] text-fg">{t('media.highlights')}</span>
-              <span className="label text-[9.5px]">{t('media.count', { count: videos.length })}</span>
+              <span className="label">{t('media.count', { count: videos.length })}</span>
             </div>
             <ol className="flex-1 overflow-y-auto">
               {videos.map((v) => {
@@ -96,10 +96,10 @@ export function GameMediaSection({ media }: { media: GameMediaData | undefined }
                       <div className="relative h-[50px] w-[88px] shrink-0 overflow-hidden bg-black">
                         {v.poster && <img src={v.poster} alt="" className="h-full w-full object-cover" loading="lazy" />}
                         {on && <span className="absolute inset-0 border-2 border-volt" />}
-                        {v.durationSec && <span className="absolute bottom-0 right-0 bg-black/80 px-1 t-mono text-[9px] text-white">{duration(v.durationSec)}</span>}
+                        {v.durationSec && <span className="absolute bottom-0 right-0 bg-black/80 px-1 t-mono text-[11px] text-white">{duration(v.durationSec)}</span>}
                       </div>
                       <div className="min-w-0">
-                        <div className={cx('t-mono text-[9px] tracking-[0.12em]', v.kind === 'clip' ? 'text-fg-3' : 'text-acc')}>{t(KIND_LABEL[v.kind]).toUpperCase()}</div>
+                        <div className={cx('t-mono text-[11px] tracking-[0.12em]', v.kind === 'clip' ? 'text-fg-3' : 'text-acc')}>{t(KIND_LABEL[v.kind]).toUpperCase()}</div>
                         <div className={cx('line-clamp-2 text-[12.5px] leading-snug', on ? 'text-fg' : 'text-fg-2')}>{v.title}</div>
                       </div>
                     </button>

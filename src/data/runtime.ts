@@ -57,6 +57,12 @@ const themeStorage = {
 export const sitePrefs = new SitePrefs(themeStorage)
 export const images = new ImageStore()
 
+/** Written into index.html by the build (`buildInfoPlugin` in vite.config.ts). */
+function buildInfo(): { builtAt: string; commit: string | null } {
+  const meta = document.querySelector<HTMLMetaElement>('meta[name="boxscore-build"]')
+  return { builtAt: meta?.content || new Date().toISOString(), commit: meta?.dataset.commit || null }
+}
+
 async function start(): Promise<IpcHandlers> {
   setRouting({ direct: (host) => DIRECT_HOSTS.has(host), proxy: PROXY_URL })
   logoSources.persistWith({
@@ -84,7 +90,7 @@ async function start(): Promise<IpcHandlers> {
   const players = new PlayerService(client, registry, index, undefined, images.photos, { ...register.store, ready: register.loaded }, new LeagueAverages(client))
   const news = staticNews(`${BASE}data/news.json`, () => sitePrefs.get().leagues)
   return buildHandlers({
-    info: () => ({ name: 'Boxscore', version: __APP_VERSION__, builtAt: __BUILT_AT__, commit: __COMMIT__ || null, proxy: PROXY_URL }),
+    info: () => ({ name: 'Boxscore', version: __APP_VERSION__, ...buildInfo(), proxy: PROXY_URL }),
     prefs: sitePrefs,
     client,
     registry,

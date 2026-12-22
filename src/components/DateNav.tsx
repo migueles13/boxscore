@@ -43,7 +43,7 @@ export function DateNav({
                 selected ? 'bg-volt text-volt-ink' : info || !days ? 'text-fg hover:bg-panel-2' : 'text-fg-3 hover:bg-panel-2'
               )}
             >
-              <span className={cx('t-mono text-[9.5px] tracking-[0.14em]', !selected && d === today && 'text-acc')}>
+              <span className={cx('t-mono text-[11px] tracking-[0.14em]', !selected && d === today && 'text-acc')}>
                 {(d === today ? t('dates.today') : wd!).toUpperCase()}
               </span>
               <span className="t-cond text-[14px]">{md}</span>

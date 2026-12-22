@@ -20,7 +20,7 @@ function TeamRow({ side, game, isWinner, accent }: { side: GameTeam; game: Game;
           {side.team.shortName}
         </div>
       </div>
-      {side.record && <span className="t-mono shrink-0 text-[10.5px] text-fg-3">{`${side.record.wins}-${side.record.losses}`}</span>}
+      {side.record && <span className="t-mono shrink-0 text-[11px] text-fg-3">{`${side.record.wins}-${side.record.losses}`}</span>}
       {isUnderway(game) && (
         <m.span
           key={side.score}
@@ -39,16 +39,16 @@ function TeamRow({ side, game, isWinner, accent }: { side: GameTeam; game: Game;
 
 /** Small tag for game types that are not regular season. */
 export function GameTypeTag({ game }: { game: Game }) {
-  if (game.gameType === 'spring') return <span className="t-mono text-[10px] tracking-[0.12em] text-acc">{t('game.springTraining').toUpperCase()}</span>
+  if (game.gameType === 'spring') return <span className="t-mono text-[11px] tracking-[0.12em] text-acc">{t('game.springTraining').toUpperCase()}</span>
   if (game.gameType === 'postseason' && game.seriesDescription)
     return (
-      <span className="truncate t-mono text-[10px] tracking-[0.1em] text-gold">
+      <span className="truncate t-mono text-[11px] tracking-[0.1em] text-gold">
         {game.seriesDescription.toUpperCase()}
         {game.seriesGameNumber && game.gamesInSeries !== 1 ? ` · G${game.seriesGameNumber}` : ''}
       </span>
     )
-  if (game.gameType === 'exhibition') return <span className="t-mono text-[10px] tracking-[0.12em] text-fg-3">{t('game.exhibition').toUpperCase()}</span>
-  if (game.gameType === 'allstar') return <span className="t-mono text-[10px] tracking-[0.12em] text-gold">{t('game.allStar').toUpperCase()}</span>
+  if (game.gameType === 'exhibition') return <span className="t-mono text-[11px] tracking-[0.12em] text-fg-3">{t('game.exhibition').toUpperCase()}</span>
+  if (game.gameType === 'allstar') return <span className="t-mono text-[11px] tracking-[0.12em] text-gold">{t('game.allStar').toUpperCase()}</span>
   return null
 }
 
@@ -78,7 +78,7 @@ export function ScoreTile({ game, showLeague }: { game: Game; showLeague?: boole
       <div className="flex items-center justify-between gap-3 px-4 pb-1 pt-3">
         <div className="flex items-center gap-2">
           {live && (
-            <span className="flex items-center gap-1.5 bg-live px-1.5 py-[1px] t-mono text-[10px] font-bold tracking-[0.12em] text-white">
+            <span className="flex items-center gap-1.5 bg-live px-1.5 py-[1px] t-mono text-[11px] font-bold tracking-[0.12em] text-white">
               <span className="blip h-1.5 w-1.5 bg-white" />
               {t('game.live').toUpperCase()}
             </span>
@@ -91,7 +91,7 @@ export function ScoreTile({ game, showLeague }: { game: Game; showLeague?: boole
         <div className="min-w-0 flex items-center gap-2">
           <GameTypeTag game={game} />
           {showLeague && league && (
-            <AccentText colour={accent} className="t-mono text-[10px] tracking-[0.12em]">
+            <AccentText colour={accent} className="t-mono text-[11px] tracking-[0.12em]">
               {league.shortName.toUpperCase()}
             </AccentText>
           )}
@@ -113,7 +113,7 @@ export function ScoreTile({ game, showLeague }: { game: Game; showLeague?: boole
         )}
       </div>
 
-      {footer && <div className="mt-auto truncate border-t border-line px-4 py-2 t-mono text-[10.5px] text-fg-3">{footer}</div>}
+      {footer && <div className="mt-auto truncate border-t border-line px-4 py-2 t-mono text-[11px] text-fg-3">{footer}</div>}
     </Link>
   )
 }

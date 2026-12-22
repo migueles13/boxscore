@@ -46,7 +46,7 @@ export function SeasonPicker({
         className={cx('group flex items-stretch border transition-colors', open ? 'border-fg-3' : 'border-line-strong hover:border-fg-3')}
       >
         <span className="flex flex-col justify-center border-r border-line px-3 py-1.5 text-left">
-          <span className="label text-[9px]">{t('season.label')}</span>
+          <span className="label">{t('season.label')}</span>
           <span className="t-display text-[20px] text-fg">{current?.label ?? '····'}</span>
         </span>
         <span className="flex w-9 items-center justify-center text-fg-2" style={open ? { background: accent, color: '#000' } : undefined}>
@@ -67,13 +67,13 @@ export function SeasonPicker({
             className="hud absolute right-0 top-[calc(100%+8px)] z-40 max-h-[440px] w-[380px] overflow-y-auto p-3 shadow-[0_24px_60px_-20px_rgb(0_0_0/0.8)]"
             style={{ ['--edge' as string]: 'var(--line-strong)', background: 'var(--panel-2)' }}
           >
-            <div className="label mb-2 flex justify-between px-1 text-[9.5px]">
+            <div className="label mb-2 flex justify-between px-1 text-[11px]">
               <span>{t('season.count', { count: list.length })}</span>
               {list.length > 0 && <span>{`${list.at(-1)!.label} – ${list[0]!.label}`}</span>}
             </div>
             {[...decades.entries()].map(([decade, items]) => (
               <div key={decade} className="flex items-start gap-3 border-t border-line py-2">
-                <span className="t-mono w-12 pt-1.5 text-[10.5px] text-fg-3">{decade}s</span>
+                <span className="t-mono w-12 pt-1.5 text-[11px] text-fg-3">{decade}s</span>
                 <div className="grid flex-1 grid-cols-5 gap-1">
                   {items.map((s) => {
                     const on = s.season === current?.season

@@ -383,6 +383,7 @@ Princípios:
 13. ✅ (feito em 2026-12-21) **Páginas "About the league"** (conteúdo em inglês: história, formato, playoffs, estádios, regras próprias, lendas)
 14. ✅ (feito em 2026-12-21) **Adaptar para telemóvel**: barra lateral em gaveta abaixo de 1024 px, páginas sem scroll lateral a 375 px (tabelas largas e bracket com scroll próprio), o desktop fica igual
 15. ✅ (feito em 2026-12-21) **Polimento** visual, incluindo o **look de cada liga mais próximo da sua imagem e branding atuais** (cores da marca nas páginas de liga e de equipa, faixa da marca, dentro do visual "Night broadcast"; pedido do dono, 2026-12-21), sem números de secção, e **revisão de performance** (páginas e bibliotecas em ficheiros à parte, animações carregadas depois, grão e brilhos mais leves, cache e pesquisa do browser sem leituras/escritas em massa)
+16. ✅ (feito em 2026-12-22) **Robustez e velocidade**: separadores abertos sobrevivem a uma publicação, uma fonte lenta não segura a Home, menos pedidos ao vivo, logótipos que voltam a ser pedidos, títulos por página, texto ≥ 11 px e selecionável
 
 **Versão web** (feita em 2026-12-21, antes da fase 12): o site Boxscore no GitHub Pages substitui a app de PC, que ficou guardada na tag `v1.0-desktop` / ramo `desktop` (ver CLAUDE.md, "Versão web: Boxscore").
 

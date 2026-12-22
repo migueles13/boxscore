@@ -3,6 +3,7 @@ import { getLeague, groupOf, hasAwards, hasPlayerStats, seasonLabel, type League
 import type { StandingsKind } from '@shared/types'
 import { dateKeyInTz, formatLongDate, isValidDateKey, todayGameDate } from '@shared/time'
 import { t } from '@/i18n'
+import { usePageTitle } from '@/lib/usePageTitle'
 import { useCalendar, useLeagueRecords, useLeagueStatuses, usePlayoffs, usePrefs, useScheduleDay, useSeasons, useStandings, useTeams } from '@/lib/queries'
 import { describeStatus, isActivePhase } from '@/lib/leagueStatus'
 import { Flag } from '@/components/Flag'
@@ -135,13 +136,13 @@ function TeamCard({ team, season }: { team: import('@shared/types').TeamRef; sea
       <TeamLogo team={team} size={48} className="relative" />
       <div className="relative min-w-0">
         <div className="truncate t-cond text-[17px] text-fg">{team.name}</div>
-        <div className="label mt-0.5 text-[9.5px]">
+        <div className="label mt-0.5 text-[11px]">
           {team.abbreviation}
           {team.subLeague ? ` · ${team.subLeague}` : ''}
         </div>
       </div>
       {team.parent && (
-        <span className="relative ml-auto inline-flex shrink-0 items-center gap-1.5 border border-line bg-panel/60 px-1.5 py-[1px] t-mono text-[10.5px] text-fg-2" title={t('team.affiliateOf', { team: team.parent.name })}>
+        <span className="relative ml-auto inline-flex shrink-0 items-center gap-1.5 border border-line bg-panel/60 px-1.5 py-[1px] t-mono text-[11px] text-fg-2" title={t('team.affiliateOf', { team: team.parent.name })}>
           <TeamLogo team={{ id: team.parent.id, league: 'mlb', name: team.parent.name, abbreviation: team.parent.abbreviation ?? '', logoUrl: 'source' }} size={14} />
           {team.parent.abbreviation ?? team.parent.name}
         </span>
@@ -187,6 +188,7 @@ export function LeagueRoute() {
   const seasonParam = Number(params.get('season')) || undefined
   const season = seasonParam ?? seasons.data?.current
   const teams = useTeams((league?.id ?? 'mlb') as LeagueDef['id'], seasonParam)
+  usePageTitle(league?.available ? league.shortName : t('errors.notFoundTitle'))
 
   if (!league || !league.available) return <NotFoundRoute />
 
@@ -240,7 +242,7 @@ export function LeagueRoute() {
             sub={
               !isCurrent && season ? (
                 <span className="flex items-center gap-4">
-                  <span className="label inline-flex items-center gap-2 text-[10px] text-fg-2">
+                  <span className="label inline-flex items-center gap-2 text-[11px] text-fg-2">
                     <span className="h-1.5 w-1.5 bg-fg-3" />
                     {t('season.past')}
                   </span>

@@ -21,16 +21,16 @@ function TickerItem({ g }: { g: Game }) {
   return (
     <Link
       to={`/game/${g.id}`}
-      className="no-drag flex shrink-0 items-center gap-2.5 border-r border-line px-4 text-[12px] transition-colors hover:bg-panel-2"
+      className="flex shrink-0 items-center gap-2.5 border-r border-line px-4 text-[12px] transition-colors hover:bg-panel-2"
     >
-      <span className="t-mono text-[10px] tracking-[0.1em]" style={{ color: league?.accent }}>
+      <span className="t-mono text-[11px] tracking-[0.1em]" style={{ color: league?.accent }}>
         {league?.shortName.toUpperCase()}
       </span>
       <span className="t-cond text-[13px] text-fg">{g.away.team.abbreviation}</span>
       {score && <span className="t-mono text-fg">{g.away.score}</span>}
       <span className="t-cond text-[13px] text-fg">{g.home.team.abbreviation}</span>
       {score && <span className="t-mono text-fg">{g.home.score}</span>}
-      <span className={cx('t-mono text-[10.5px]', live ? 'text-live' : 'text-fg-3')}>
+      <span className={cx('t-mono text-[11px]', live ? 'text-live' : 'text-fg-3')}>
         {live && <span className="blip mr-1 inline-block h-1.5 w-1.5 bg-live align-middle" />}
         {statusLabel(g)}
       </span>
@@ -91,14 +91,14 @@ export function TitleBar() {
   const now = useNow(1000)
   const time = formatTime(now)
   return (
-    <div className="drag relative z-20 flex h-11 shrink-0 items-stretch border-b border-line bg-bg-deep">
+    <div className="relative z-20 flex h-11 shrink-0 items-stretch border-b border-line bg-bg-deep">
       <MenuButton />
       <div className="flex w-[232px] shrink-0 items-center gap-2.5 border-r border-line pl-4 text-fg max-lg:w-auto max-lg:pr-4 max-md:flex-1 max-md:border-r-0 max-md:pl-3">
         <Mark size={18} />
         <span className="t-display text-[15px] tracking-[0.08em]">{t('app.name')}</span>
       </div>
       <div className="flex shrink-0 items-center gap-2 border-r border-line bg-volt px-3 text-volt-ink max-md:hidden">
-        <span className="t-mono text-[10px] font-bold tracking-[0.16em]">{t('ticker.label')}</span>
+        <span className="t-mono text-[11px] font-bold tracking-[0.16em]">{t('ticker.label')}</span>
       </div>
       <div className="min-w-0 flex-1 max-md:hidden">
         <Ticker />

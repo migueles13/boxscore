@@ -34,7 +34,8 @@ const HOUR = 60 * MIN
 
 export const TTL = {
   live: 8 * SEC,
-  linescore: 5 * SEC,
+  /** Just under the page's 15 s refresh: the ticker, the Home and Tournament Mode share one request per game. */
+  linescore: 12 * SEC,
   schedule: 60 * SEC,
   schedulePast: 6 * HOUR,
   boxscoreLive: 10 * SEC,

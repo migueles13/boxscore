@@ -112,7 +112,7 @@ export class MlbStatsProvider implements LeagueProvider {
       .map((g) => mapScheduleGame(g, this.league.id))
       .filter((g): g is Game => g !== null && g.officialDate === date)
 
-    // The schedule is cached for 60 s; refresh live games from the light linescore (5 s).
+    // The schedule is cached for 60 s; refresh live games from the light linescore (12 s).
     await Promise.all(
       games
         .filter((g) => g.status === 'live')

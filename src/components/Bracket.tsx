@@ -57,8 +57,8 @@ function SingleGameCard({ s }: { s: PlayoffSeries }) {
   return (
     <Link to={`/game/${g.id}`} className={cx('hud hud-sm hud-hover block w-full text-left', live && 'hud-live')}>
       <div className="flex items-center justify-between gap-2 border-b border-line px-3.5 py-1.5">
-        <span className="truncate t-mono text-[9.5px] tracking-[0.12em] text-fg-3">{s.name.toUpperCase()}</span>
-        <span className={cx('shrink-0 t-mono text-[9.5px] tracking-[0.1em]', live ? 'text-live' : final ? 'text-fg-2' : 'text-acc')}>
+        <span className="truncate t-mono text-[11px] text-fg-3">{s.name.toUpperCase()}</span>
+        <span className={cx('shrink-0 t-mono text-[11px]', live ? 'text-live' : final ? 'text-fg-2' : 'text-acc')}>
           {live && <span className="blip mr-1 inline-block h-1.5 w-1.5 bg-live align-middle" />}
           {state.toUpperCase()}
         </span>
@@ -93,8 +93,8 @@ function SeriesCard({ s, selected, onSelect }: { s: PlayoffSeries; selected: boo
       style={selected ? { ['--edge' as string]: 'var(--acc)', background: 'var(--panel-2)' } : undefined}
     >
       <div className="flex items-center justify-between gap-2 border-b border-line px-3.5 py-1.5">
-        <span className="truncate t-mono text-[9.5px] tracking-[0.12em] text-fg-3">{s.name.toUpperCase()}</span>
-        <span className={cx('shrink-0 t-mono text-[9.5px] tracking-[0.1em]', live ? 'text-live' : s.status === 'complete' ? 'text-fg-2' : 'text-acc')}>
+        <span className="truncate t-mono text-[11px] text-fg-3">{s.name.toUpperCase()}</span>
+        <span className={cx('shrink-0 t-mono text-[11px]', live ? 'text-live' : s.status === 'complete' ? 'text-fg-2' : 'text-acc')}>
           {live && <span className="blip mr-1 inline-block h-1.5 w-1.5 bg-live align-middle" />}
           {state.toUpperCase()}
           {s.bestOf ? ` · BO${s.bestOf}` : ''}
@@ -111,7 +111,7 @@ function RoundRobinTable({ rows }: { rows: RoundRobinRow[] }) {
     <div className="hud hud-sm overflow-hidden">
       <table className="w-full border-collapse">
         <thead>
-          <tr className="label text-[9.5px]">
+          <tr className="label">
             <th className="py-2 pl-4 text-left font-medium">{t('standings.team')}</th>
             {['W', 'L', 'PCT', 'GB'].map((c) => (
               <th key={c} className="px-3 py-2 text-right font-medium last:pr-4">
@@ -125,7 +125,7 @@ function RoundRobinTable({ rows }: { rows: RoundRobinRow[] }) {
             <tr key={r.team.id} className="border-t border-line">
               <td className="py-2 pl-4">
                 <div className="flex items-center gap-2.5">
-                  <span className="t-mono w-4 text-[10.5px] text-fg-3">{i + 1}</span>
+                  <span className="t-mono w-4 text-[11px] text-fg-3">{i + 1}</span>
                   <TeamLogo team={r.team} size={20} />
                   <span className="t-cond text-[14px] text-fg">{r.team.shortName}</span>
                 </div>
@@ -167,7 +167,7 @@ function GamesList({ title, games, onClose }: { title: string; games: Game[]; on
           <Stagger className="grid grid-cols-[repeat(auto-fill,minmax(290px,1fr))] gap-3">
             {games.map((g, i) => (
               <StaggerItem key={g.id}>
-                <div className="label mb-1.5 text-[9.5px]">{t('game.gameN', { n: g.seriesGameNumber ?? i + 1 })}</div>
+                <div className="label mb-1.5 text-[11px]">{t('game.gameN', { n: g.seriesGameNumber ?? i + 1 })}</div>
                 <ScoreTile game={g} />
               </StaggerItem>
             ))}
@@ -207,7 +207,7 @@ export function Bracket({ playoffs, accent }: { playoffs: Playoffs; accent: stri
               <div key={round.id} className={cx('flex items-stretch', ri < seriesRounds.length - 1 ? 'max-w-[388px] flex-[1.12]' : 'max-w-[360px] flex-1')}>
                 <div className="flex min-w-[220px] max-w-[360px] flex-1 flex-col">
                   <div className="mb-3 flex items-baseline gap-2.5">
-                    <span className="t-mono text-[10.5px] text-acc">R{ri + 1}</span>
+                    <span className="t-mono text-[11px] text-acc">R{ri + 1}</span>
                     <span className="t-cond text-[15px] text-fg">{round.name}</span>
                   </div>
                   <Stagger className="flex flex-1 flex-col justify-around gap-3">
@@ -266,7 +266,7 @@ function RobinStage({ round, open, onToggle }: { round: PlayoffRound; open: bool
   return (
     <div className="mb-8">
       <div className="mb-3 flex items-baseline gap-3">
-        <span className="t-mono text-[10.5px] text-acc">RR</span>
+        <span className="t-mono text-[11px] text-acc">RR</span>
         <span className="t-cond text-[15px] text-fg">{round.name}</span>
         {!/round.?robin/i.test(round.name) && <span className="label">{t('playoffs.roundRobin')}</span>}
         <span className="h-px flex-1 self-center bg-line" />

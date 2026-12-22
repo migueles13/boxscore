@@ -4,6 +4,7 @@ import { t } from '@/i18n'
 import { Link } from 'react-router'
 import { readableOn } from '@shared/colour'
 import { usePrefs } from '@/lib/queries'
+import { useStaleChunkReload } from '@/lib/staleChunk'
 
 export function cx(...parts: Array<string | false | null | undefined>): string {
   return parts.filter(Boolean).join(' ')
@@ -285,6 +286,7 @@ export function Skeleton({ className }: { className?: string }) {
 
 export function ErrorBox({ error, onRetry }: { error: unknown; onRetry?: () => void }) {
   const message = error instanceof Error ? error.message : String(error)
+  useStaleChunkReload(error)
   return (
     <div className="hud hud-sm flex items-center justify-between gap-4 px-5 py-4" style={{ ['--edge' as string]: 'color-mix(in srgb, var(--live) 55%, transparent)' }}>
       <div className="flex items-center gap-4">
@@ -391,7 +393,7 @@ export function HistoryToggle({ label, on, onClick }: { label: string; on: boole
       )}
     >
       <span>{label}</span>
-      <span className="t-mono text-[10.5px] text-fg-3">{on ? '✕' : '↗'}</span>
+      <span className="t-mono text-[11px] text-fg-3">{on ? '✕' : '↗'}</span>
     </button>
   )
 }
@@ -401,7 +403,7 @@ export function HistoryBar({ title, note, back, onBack }: { title: string; note:
   return (
     <div className="mb-6 flex items-center gap-4 border-b border-line pb-3">
       <h2 className="t-cond text-[20px] text-fg">{title}</h2>
-      <span className="label text-[9.5px]">{note}</span>
+      <span className="label">{note}</span>
       <span className="flex-1" />
       <button type="button" onClick={onBack} className="label text-acc hover:text-fg">
         ‹ {back}

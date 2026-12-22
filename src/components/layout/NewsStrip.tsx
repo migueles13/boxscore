@@ -44,7 +44,7 @@ function LangBadge({ item }: { item: NewsItem }) {
   if (!item.original) return null
   return (
     <span
-      className="t-mono shrink-0 border border-line px-1 text-[9px] uppercase tracking-[0.08em] text-fg-3"
+      className="t-mono shrink-0 border border-line px-1 text-[11px] uppercase tracking-[0.08em] text-fg-3"
       title={`Translated from ${LANG_NAME[item.lang]}`}
     >
       {item.lang}→en
@@ -60,12 +60,12 @@ function StripItem({ item, onOpen }: { item: NewsItem; onOpen: () => void }) {
       onClick={onOpen}
       className="flex h-full shrink-0 items-center gap-2.5 border-r border-line px-4 text-left transition-colors hover:bg-panel-2"
     >
-      <AccentText colour={accent} className="t-mono text-[10px] uppercase tracking-[0.1em]">
+      <AccentText colour={accent} className="t-mono text-[11px] uppercase tracking-[0.1em]">
         {item.source.name}
       </AccentText>
       <span className="max-w-[520px] truncate text-[13px] text-fg">{item.title}</span>
       <LangBadge item={item} />
-      <span className="t-mono text-[10.5px] text-fg-3">{ago(item.publishedAt)}</span>
+      <span className="t-mono text-[11px] text-fg-3">{ago(item.publishedAt)}</span>
     </button>
   )
 }
@@ -97,8 +97,8 @@ export function NewsStrip() {
           className="flex shrink-0 items-center gap-2 border-r border-line px-3 text-fg transition-colors hover:bg-panel-2"
         >
           <span className="h-1.5 w-1.5 bg-acc" />
-          <span className="t-mono text-[10px] font-bold tracking-[0.16em]">{t('news.label')}</span>
-          {scope && <span className="t-mono text-[10px] tracking-[0.1em] text-fg-3">· {scope.toUpperCase()}</span>}
+          <span className="t-mono text-[11px] font-bold tracking-[0.16em]">{t('news.label')}</span>
+          {scope && <span className="t-mono text-[11px] tracking-[0.1em] text-fg-3">· {scope.toUpperCase()}</span>}
         </button>
         <div className="relative min-w-0 flex-1 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_40px,#000_calc(100%-40px),transparent)]">
           {items.length === 0 ? (
@@ -135,7 +135,7 @@ function TranslationNote({ status }: { status?: TranslationStatus }) {
   return (
     <div className="flex shrink-0 items-center gap-2 border-l border-line px-4">
       <span className="blip inline-block h-1.5 w-1.5 bg-acc" />
-      <span className="t-mono text-[10.5px] text-fg-3">{text}</span>
+      <span className="t-mono text-[11px] text-fg-3">{text}</span>
     </div>
   )
 }
@@ -177,14 +177,14 @@ function NewsPanel({ league, focus, onClose }: { league?: LeagueId; focus?: stri
       >
         <header className="flex shrink-0 items-end justify-between gap-6 border-b border-line px-8 pb-3 pt-5 max-md:gap-3 max-md:px-4 max-md:pt-4">
           <div>
-            <div className="label text-[9.5px]">{scope}</div>
+            <div className="label">{scope}</div>
             <h2 className="t-display mt-1 text-[30px] leading-none text-fg">{t('news.title')}</h2>
           </div>
           <div className="flex items-center gap-5">
-            <p className="t-mono max-w-[520px] text-right text-[10.5px] leading-relaxed text-fg-3 max-md:hidden">
+            <p className="t-mono max-w-[520px] text-right text-[11px] leading-relaxed text-fg-3 max-md:hidden">
               {status?.engine === 'deepl' ? t('news.engineDeepl') : t('news.engineOffline')}
             </p>
-            <button type="button" onClick={onClose} className="label border border-line px-3 py-2 text-[10px] hover:border-line-strong hover:text-fg">
+            <button type="button" onClick={onClose} className="label border border-line px-3 py-2 text-[11px] hover:border-line-strong hover:text-fg">
               {t('news.close')} · Esc
             </button>
           </div>
@@ -268,11 +268,11 @@ export function NewsCard({ item, lead, index = 0 }: { item: NewsItem; lead?: boo
       </button>
       <div className={cx('flex flex-1 flex-col gap-2', lead ? 'px-7 pb-6 pt-6 max-md:px-4 max-md:pb-4 max-md:pt-3' : 'px-4 pb-4 pt-3')}>
         <div className="flex items-center gap-2">
-          <span className="t-mono text-[10px] uppercase tracking-[0.1em]" style={{ color: league?.accent }}>
+          <span className="t-mono text-[11px] uppercase tracking-[0.1em]" style={{ color: league?.accent }}>
             {item.source.name}
           </span>
-          <span className="t-mono text-[10px] text-fg-3">· {ago(item.publishedAt)}</span>
-          <span className="t-mono ml-auto text-[9.5px] uppercase tracking-[0.1em] text-fg-3">
+          <span className="t-mono text-[11px] text-fg-3">· {ago(item.publishedAt)}</span>
+          <span className="t-mono ml-auto text-[11px] uppercase tracking-[0.1em] text-fg-3">
             {item.leagues.map((l) => getLeague(l)?.shortName ?? l).join(' · ')}
           </span>
         </div>
@@ -292,13 +292,13 @@ export function NewsCard({ item, lead, index = 0 }: { item: NewsItem; lead?: boo
         <div className="mt-auto flex items-center gap-3 pt-2">
           {item.original && (
             <>
-              <span className="t-mono text-[10px] text-fg-3">{t('news.translatedFrom', { lang: LANG_NAME[item.lang] })}</span>
-              <button type="button" onClick={() => setOriginal(!original)} className="t-mono text-[10px] text-acc hover:underline">
+              <span className="t-mono text-[11px] text-fg-3">{t('news.translatedFrom', { lang: LANG_NAME[item.lang] })}</span>
+              <button type="button" onClick={() => setOriginal(!original)} className="t-mono text-[11px] text-acc hover:underline">
                 {original ? t('news.showTranslation') : t('news.showOriginal')}
               </button>
             </>
           )}
-          <button type="button" onClick={() => openSource(item.url)} className="label ml-auto text-[9.5px] hover:text-fg">
+          <button type="button" onClick={() => openSource(item.url)} className="label ml-auto text-[11px] hover:text-fg">
             {t('news.readAtSource')} ↗
           </button>
         </div>

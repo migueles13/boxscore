@@ -34,7 +34,7 @@ export function LeagueAboutView({ league, clubs }: { league: LeagueDef; clubs?: 
       <dl className="hud hud-sm mb-10 grid grid-cols-[repeat(auto-fit,minmax(180px,1fr))]">
         {a.facts.map((f) => (
           <div key={f.label} className="border-l-2 px-4 py-3 first:border-l-2" style={{ borderColor: 'var(--lg)' }}>
-            <dt className="label text-[9.5px]">{f.label}</dt>
+            <dt className="label">{f.label}</dt>
             <dd className="mt-1 t-cond text-[15px] leading-snug text-fg">{f.value}</dd>
           </div>
         ))}
@@ -91,7 +91,7 @@ export function LeagueAboutView({ league, clubs }: { league: LeagueDef; clubs?: 
                   <h3 className="t-cond text-[16px] leading-tight text-fg">{v.name}</h3>
                   {v.opened && <span className="t-mono text-[11px] text-fg-3">{v.opened}</span>}
                 </div>
-                <div className="label text-[9.5px]">
+                <div className="label">
                   {v.city}
                   {v.home ? ` · ${v.home}` : ''}
                 </div>
@@ -112,7 +112,7 @@ export function LeagueAboutView({ league, clubs }: { league: LeagueDef; clubs?: 
       )}
 
       <footer className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-4">
-        <span className="label text-[9.5px]">{t('about.credit')}</span>
+        <span className="label">{t('about.credit')}</span>
         <span className="flex gap-4">
           {a.links.map((l) => (
             <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="label text-acc hover:text-fg">

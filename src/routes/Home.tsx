@@ -8,6 +8,7 @@ import { useLeagueStatuses, usePrefs, useScheduleDay } from '@/lib/queries'
 import { describeStatus, isActivePhase } from '@/lib/leagueStatus'
 import { isUnderway, statusLabel } from '@/lib/gameFormat'
 import { useNow } from '@/lib/useNow'
+import { usePageTitle } from '@/lib/usePageTitle'
 import { Flag } from '@/components/Flag'
 import { PhaseChip } from '@/components/PhaseChip'
 import { ScoreTile, GameTypeTag } from '@/components/ScoreTile'
@@ -56,7 +57,7 @@ function FeaturedGame({ game }: { game: Game }) {
         <span className="label text-acc">{t('home.featured')}</span>
         <span className="flex items-center gap-3">
           <GameTypeTag game={game} />
-          <AccentText colour={accent} className="t-mono text-[10px] tracking-[0.12em]">
+          <AccentText colour={accent} className="t-mono text-[11px] tracking-[0.12em]">
             {league?.shortName.toUpperCase()}
           </AccentText>
         </span>
@@ -120,13 +121,13 @@ function Timeline({ games, gameDate, now }: { games: Game[]; gameDate: string; n
           return (
             <div key={i} className="absolute bottom-0 top-0" style={{ left: `${((i * 2) / SPAN) * 100}%` }}>
               <div className="absolute bottom-0 top-0 w-px bg-line" />
-              <span className="absolute -top-7 -translate-x-1/2 t-mono text-[10px] text-fg-3">{String(h).padStart(2, '0')}</span>
+              <span className="absolute -top-7 -translate-x-1/2 t-mono text-[11px] text-fg-3">{String(h).padStart(2, '0')}</span>
             </div>
           )
         })}
         {nowPos !== null && (
           <div className="absolute bottom-0 top-[-14px] z-10 w-px bg-volt" style={{ left: `${nowPos * 100}%` }}>
-            <span className="absolute -top-[14px] -translate-x-1/2 bg-volt px-1 t-mono text-[9px] font-bold text-volt-ink">{t('home.now')}</span>
+            <span className="absolute -top-[14px] -translate-x-1/2 bg-volt px-1 t-mono text-[11px] font-bold text-volt-ink">{t('home.now')}</span>
           </div>
         )}
         {placed.map(({ g, x, lane }) => {
@@ -144,12 +145,12 @@ function Timeline({ games, gameDate, now }: { games: Game[]; gameDate: string; n
                 <span className="text-fg-3">·</span>
                 {g.home.team.abbreviation}
               </span>
-              {isUnderway(g) && <span className={cx('t-mono text-[10px]', g.status === 'live' ? 'text-live' : 'text-fg-3')}>{`${g.away.score}-${g.home.score}`}</span>}
+              {isUnderway(g) && <span className={cx('t-mono text-[11px]', g.status === 'live' ? 'text-live' : 'text-fg-3')}>{`${g.away.score}-${g.home.score}`}</span>}
             </Link>
           )
         })}
       </div>
-      <div className="mt-3 flex justify-between label text-[9px]">
+      <div className="mt-3 flex justify-between label">
         <span>{formatDateLabel(gameDate)}</span>
         <span>{t('home.timelineHint')}</span>
       </div>
@@ -216,6 +217,7 @@ function ExclusiveHome({ events, asOf, replay, viewKey }: { events: TournamentEv
 }
 
 export function HomeRoute() {
+  usePageTitle()
   const [params] = useSearchParams()
   const asOf = params.get('asOf') ?? undefined
   const tour = useTournamentView(asOf)
@@ -246,6 +248,9 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
   const mlb = byLeague.get('mlb')
   const schedule = useScheduleDay(gameDate)
   const games = schedule.data?.games ?? []
+  const pending = schedule.data?.pending
+  // No games yet is not "no games" while some leagues are still answering.
+  const ready = !!schedule.data && !(games.length === 0 && pending)
   const liveCount = games.filter((g) => g.status === 'live').length
   const featured = pickFeatured(games)
   // The WBC goes ahead of every league while it is being played.
@@ -254,8 +259,8 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
 
   const stats: [string, string | number, boolean?][] = [
     [t('home.statLeagues'), statuses.data ? inSeason.length : '··'],
-    [t('home.statGames'), schedule.data ? games.length : '··'],
-    [t('home.statLive'), schedule.data ? liveCount : '··', liveCount > 0]
+    [t('home.statGames'), ready ? games.length : '··'],
+    [t('home.statLive'), ready ? liveCount : '··', liveCount > 0]
   ]
 
   return (
@@ -285,38 +290,41 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
           {weekday} <span className="text-transparent [-webkit-text-stroke:1.5px_var(--fg)]">{monthDay}</span>
         </m.h1>
         <div className="mt-8 grid grid-cols-1 items-stretch gap-6 xl:grid-cols-[300px_minmax(0,1fr)]">
-          <div className="flex flex-col justify-between border-y border-line">
+          <div className="flex flex-col justify-between border-y border-line max-md:order-last max-md:grid max-md:grid-cols-3 max-md:gap-x-4">
             {stats.map(([label, value, hot]) => (
-              <div key={label} className="flex items-baseline justify-between gap-4 border-b border-line py-3 last:border-b-0">
-                <div className="label text-[9.5px]">{label}</div>
+              <div key={label} className="flex items-baseline justify-between gap-4 border-b border-line py-3 last:border-b-0 max-md:flex-col-reverse max-md:justify-end max-md:gap-1.5 max-md:border-b-0">
+                <div className="label">{label}</div>
                 <div className={cx('t-mono text-[30px] font-bold leading-none', hot ? 'text-live' : 'text-fg')}>{value}</div>
               </div>
             ))}
             {mlb?.phase === 'offseason' && mlb.nextSeasonStart && (
-              <div className="label border-t border-line py-2.5 text-acc">{t('home.nextMlb', { date: formatMonthDay(mlb.nextSeasonStart) })}</div>
+              <div className="label border-t border-line py-2.5 text-acc max-md:col-span-3">{t('home.nextMlb', { date: formatMonthDay(mlb.nextSeasonStart) })}</div>
             )}
           </div>
           <div>
-            {schedule.data ? featured ? <FeaturedGame game={featured} /> : <Empty word={t('home.restDay')}>{t('scores.nothingToday')}</Empty> : <Skeleton className="h-[200px]" />}
+            {ready ? featured ? <FeaturedGame game={featured} /> : <Empty word={t('home.restDay')}>{t('scores.nothingToday')}</Empty> : <Skeleton className="h-[200px]" />}
           </div>
         </div>
       </section>
 
+      {/* On a phone the games come before the clock. */}
+      <div className="max-md:flex max-md:flex-col">
       {games.length > 0 && (
-        <>
-          <SectionTitle className="mt-14">
+        <div className="max-md:order-last">
+          <SectionTitle className="mt-14 first:mt-14 max-md:mt-10 max-md:first:mt-10">
             {t('home.timeline')}
           </SectionTitle>
           <Timeline games={games} gameDate={gameDate} now={now} />
-        </>
+        </div>
       )}
 
-      <SectionTitle className="mt-12" right={<span className="label">{t('scores.todaysGamesHint')}</span>}>
+      <div>
+      <SectionTitle className="mt-12 first:mt-12 max-md:mt-8 max-md:first:mt-8" right={<span className="label max-md:hidden">{t('scores.todaysGamesHint')}</span>}>
         {t('scores.todaysGames')}
       </SectionTitle>
       {schedule.error ? (
         <ErrorBox error={schedule.error} onRetry={() => schedule.refetch()} />
-      ) : !schedule.data ? (
+      ) : !ready ? (
         <div className="grid grid-cols-[repeat(auto-fill,minmax(290px,1fr))] gap-3">
           {[0, 1, 2, 3].map((i) => (
             <Skeleton key={i} className="h-[124px]" />
@@ -332,7 +340,7 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
                 <span className="h-4 w-[3px]" style={{ background: league.accent }} />
                 <Flag country={league.country} />
                 <span className="t-cond text-[18px] text-fg">{league.shortName}</span>
-                <span className="label text-[9.5px]">{league.name}</span>
+                <span className="label">{league.name}</span>
                 <span className="label text-acc opacity-0 transition-opacity group-hover:opacity-100">→</span>
               </Link>
               <Stagger className="grid grid-cols-[repeat(auto-fill,minmax(290px,1fr))] gap-3">
@@ -344,11 +352,14 @@ function TodayHome({ events, othersShown, viewKey }: { events: TournamentEvent[]
               </Stagger>
             </section>
           ))}
-          {schedule.data.errors.length > 0 && (
-            <p className="label">{t('scores.partial', { leagues: schedule.data.errors.map((e) => e.league.toUpperCase()).join(', ') })}</p>
+          {pending && <p className="label" role="status">{t('scores.stillLoading', { leagues: pending.map((l) => getLeague(l)?.shortName ?? l).join(', ') })}</p>}
+          {schedule.data!.errors.length > 0 && (
+            <p className="label">{t('scores.partial', { leagues: schedule.data!.errors.map((e) => e.league.toUpperCase()).join(', ') })}</p>
           )}
         </div>
       )}
+      </div>
+      </div>
 
       <SectionTitle className="mt-14" right={<span className="label">{t('home.aroundTheLeaguesHint')}</span>}>
         {t('home.aroundTheLeagues')}

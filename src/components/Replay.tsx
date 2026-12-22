@@ -135,7 +135,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
     >
       {/* Header: replay badge, inning, running score. */}
       <div className="flex flex-wrap items-center gap-4 border-b border-white/10 px-6 py-3">
-        <span className="t-mono bg-volt px-2 py-0.5 text-[10px] tracking-[0.18em] text-volt-ink">{t('replay.badge')}</span>
+        <span className="t-mono bg-volt px-2 py-0.5 text-[11px] tracking-[0.18em] text-volt-ink">{t('replay.badge')}</span>
         <span className="t-cond text-[18px] text-white">
           {top ? '▲' : '▼'} {ordinal(step.inning)}
         </span>
@@ -143,10 +143,10 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
           <ScoreChip team={game.away.team} runs={step.away} batting={top} />
           <ScoreChip team={game.home.team} runs={step.home} batting={!top} />
         </div>
-        <span className="t-mono ml-auto text-[10.5px] text-[#7b818c]">
+        <span className="t-mono ml-auto text-[11px] text-[#7b818c]">
           {replay.detail === 'pitch' ? t('replay.pitchByPitch') : t('replay.playByPlay')} · {index + 1}/{steps.length}
         </span>
-        <button type="button" onClick={onClose} className="t-mono text-[10.5px] tracking-[0.14em] text-[#a3a9b3] hover:text-white" aria-label={t('replay.close')}>
+        <button type="button" onClick={onClose} className="t-mono text-[11px] tracking-[0.14em] text-[#a3a9b3] hover:text-white" aria-label={t('replay.close')}>
           ✕ {t('replay.close').toUpperCase()}
         </button>
       </div>
@@ -158,13 +158,13 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
         <div className="flex min-w-[300px] flex-1 flex-col gap-2.5">
           {step.pitcher && (
             <div className="flex items-baseline gap-3">
-              <span className="w-20 t-mono text-[9.5px] tracking-[0.14em] text-[#7b818c]">{t('game.pitching').toUpperCase()}</span>
+              <span className="w-20 t-mono text-[11px] tracking-[0.14em] text-[#7b818c]">{t('game.pitching').toUpperCase()}</span>
               <span className="t-cond text-[18px] text-white">{step.pitcher.name}</span>
             </div>
           )}
           {step.batter && (
             <div className="flex items-baseline gap-3">
-              <span className="w-20 t-mono text-[9.5px] tracking-[0.14em] text-[#d4ff3a]">{t('game.atBat').toUpperCase()}</span>
+              <span className="w-20 t-mono text-[11px] tracking-[0.14em] text-[#d4ff3a]">{t('game.atBat').toUpperCase()}</span>
               <span className="t-cond text-[18px] text-white">{step.batter.name}</span>
             </div>
           )}
@@ -172,7 +172,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
             <AnimatePresence mode="wait">
               <m.div key={index} initial={{ opacity: 0, x: 8 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.18 }}>
                 {step.kind === 'play' && step.event && (
-                  <span className={cx('t-mono mr-2 px-1.5 py-0.5 text-[10px] tracking-[0.12em]', step.isScoring ? 'bg-volt text-volt-ink' : 'bg-white/10 text-white')}>{step.event.toUpperCase()}</span>
+                  <span className={cx('t-mono mr-2 px-1.5 py-0.5 text-[11px] tracking-[0.12em]', step.isScoring ? 'bg-volt text-volt-ink' : 'bg-white/10 text-white')}>{step.event.toUpperCase()}</span>
                 )}
                 {step.pitch && (
                   <span className="t-mono mr-2 text-[11px] text-[#a3a9b3]">
@@ -189,7 +189,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
         <ol className="hidden w-[300px] flex-col gap-1.5 self-stretch border-l border-white/10 pl-5 xl:flex" aria-label={t('replay.recent')}>
           {recent.map((s) => (
             <li key={s.playIndex} className="text-[12px] leading-snug text-[#a3a9b3]">
-              <span className={cx('t-mono mr-1.5 text-[10px]', s.isScoring ? 'text-[#d4ff3a]' : 'text-[#7b818c]')}>
+              <span className={cx('t-mono mr-1.5 text-[11px]', s.isScoring ? 'text-[#d4ff3a]' : 'text-[#7b818c]')}>
                 {s.half === 'top' ? '▲' : '▼'}
                 {s.inning}
               </span>
@@ -206,7 +206,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
           <m.div className="absolute left-0 top-3 h-[3px] bg-volt" animate={{ width: `${pct}%` }} transition={{ duration: 0.2 }} />
           {starts.map((s) => (
             <span key={s.index} className="absolute top-1 h-[11px] w-px bg-white/25" style={{ left: `${(s.index / Math.max(1, steps.length - 1)) * 100}%` }}>
-              {s.half === 'top' && <span className="t-mono absolute left-1 top-[13px] text-[9px] text-[#7b818c]">{s.inning}</span>}
+              {s.half === 'top' && <span className="t-mono absolute left-1 top-[13px] text-[11px] text-[#7b818c]">{s.inning}</span>}
             </span>
           ))}
           {steps.map((s, i) =>
@@ -242,7 +242,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
             <Segmented<Speed> id="replay-speed" label={t('replay.speed')} value={speed} onChange={setSpeed} options={[{ value: '1', label: '1×' }, { value: '2', label: '2×' }, { value: '4', label: '4×' }]} />
           </div>
           <div className="ml-auto flex flex-wrap items-center gap-1" role="group" aria-label={t('replay.jump')}>
-            <span className="label mr-1 text-[9px]">{t('replay.inning')}</span>
+            <span className="label mr-1 text-[11px]">{t('replay.inning')}</span>
             {starts
               .filter((s) => s.half === 'top')
               .map((s) => (
@@ -258,7 +258,7 @@ export function ReplayPanel({ game, replay, onClose }: { game: Game; replay: Gam
               ))}
           </div>
         </div>
-        <p className="t-mono mt-2 text-[9.5px] text-[#5a606a]">{t('replay.keys')}</p>
+        <p className="t-mono mt-2 text-[11px] text-[#5a606a]">{t('replay.keys')}</p>
       </div>
     </m.section>
   )

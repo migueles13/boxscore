@@ -41,7 +41,7 @@ export function PlayList({ plays, game, scoringOnly }: { plays: PlaySummary[]; g
               >
                 <span
                   className={cx(
-                    'mt-0.5 w-[104px] shrink-0 t-mono text-[10px] uppercase tracking-[0.1em]',
+                    'mt-0.5 w-[104px] shrink-0 t-mono text-[11px] uppercase tracking-[0.1em]',
                     p.isScoringPlay ? 'text-acc' : p.isOut ? 'text-fg-3' : 'text-fg-2'
                   )}
                 >

@@ -1,7 +1,9 @@
 import { Link } from 'react-router'
 import { t } from '@/i18n'
+import { usePageTitle } from '@/lib/usePageTitle'
 
 export function NotFoundRoute() {
+  usePageTitle(t('errors.notFoundTitle'))
   return (
     <div className="flex flex-col items-center py-24 text-center">
       <div className="t-display text-[120px] text-transparent [-webkit-text-stroke:1.5px_var(--line-strong)]">404</div>

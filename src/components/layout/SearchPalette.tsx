@@ -71,7 +71,7 @@ function Palette() {
   }
 
   const section = (kind: Hit['kind']) => hits.findIndex((h) => h.kind === kind)
-  const heading = (i: number, h: Hit) => (section(h.kind) === i ? <div className="label px-4 pb-1 pt-3 text-[9px]">{t(`search.${h.kind}s`)}</div> : null)
+  const heading = (i: number, h: Hit) => (section(h.kind) === i ? <div className="label px-4 pb-1 pt-3 text-[11px]">{t(`search.${h.kind}s`)}</div> : null)
 
   return (
     <div className="fixed inset-0 z-[60] flex items-start justify-center pt-[12vh] max-md:pt-14" role="dialog" aria-modal="true" aria-label={t('search.button')} onKeyDown={(e) => e.key === 'Escape' && setSearchOpen(false)}>
@@ -101,8 +101,8 @@ function Palette() {
             aria-activedescendant={hits[active] ? `hit-${active}` : undefined}
             className="h-14 min-w-0 flex-1 bg-transparent text-[17px] text-fg outline-none placeholder:text-fg-3"
           />
-          {q.isFetching && text.trim().length >= 2 && <span className="label text-[9px]">{t('search.searching')}</span>}
-          <kbd className="label border border-line px-1.5 py-0.5 text-[9px]">Esc</kbd>
+          {q.isFetching && text.trim().length >= 2 && <span className="label">{t('search.searching')}</span>}
+          <kbd className="label border border-line px-1.5 py-0.5 text-[11px]">Esc</kbd>
         </div>
         <div ref={list} id="search-results" role="listbox" className="max-h-[56vh] overflow-y-auto pb-2">
           {text.trim().length < 2 ? (
@@ -141,13 +141,13 @@ function PlayerHit({ p }: { p: SearchPlayer }) {
   const league = p.league ? getLeague(p.league) : undefined
   return (
     <>
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center border border-line t-mono text-[10.5px] text-fg-2">{p.position ?? '?'}</span>
+      <span className="flex h-8 w-8 shrink-0 items-center justify-center border border-line t-mono text-[11px] text-fg-2">{p.position ?? '?'}</span>
       <span className="min-w-0 flex-1">
         <span className="block truncate t-cond text-[15px] text-fg">{p.name}</span>
         <span className="block truncate text-[11.5px] text-fg-3">{[p.team, p.active === false ? `${t('search.retired')}${p.years ? ` · ${p.years}` : ''}` : null].filter(Boolean).join(' · ')}</span>
       </span>
       {league && (
-        <AccentText colour={league.accent} className="label shrink-0 text-[9px]">
+        <AccentText colour={league.accent} className="label shrink-0 text-[11px]">
           {league.shortName}
         </AccentText>
       )}
@@ -161,7 +161,7 @@ function TeamHit({ team }: { team: TeamRef }) {
     <>
       <TeamLogo team={team} size={30} />
       <span className="min-w-0 flex-1 truncate t-cond text-[15px] text-fg">{team.name}</span>
-      <span className="label shrink-0 text-[9px]" style={{ color: league?.accent }}>
+      <span className="label shrink-0 text-[11px]" style={{ color: league?.accent }}>
         {league?.shortName}
       </span>
     </>
@@ -177,7 +177,7 @@ function LeagueHit({ id }: { id: string }) {
         <Flag country={league.country} />
       </span>
       <span className="min-w-0 flex-1 truncate t-cond text-[15px] text-fg">{league.name}</span>
-      <AccentText colour={league.accent} className="label shrink-0 text-[9px]">
+      <AccentText colour={league.accent} className="label shrink-0 text-[11px]">
         {league.shortName}
       </AccentText>
     </>
@@ -206,7 +206,7 @@ export function SearchButton() {
     <button
       type="button"
       onClick={() => setSearchOpen(true)}
-      className="no-drag flex shrink-0 items-center gap-2.5 border-l border-line px-4 text-fg-2 transition-colors hover:bg-panel-2 hover:text-fg max-md:px-3.5"
+      className="flex shrink-0 items-center gap-2.5 border-l border-line px-4 text-fg-2 transition-colors hover:bg-panel-2 hover:text-fg max-md:px-3.5"
       aria-label={`${t('search.button')} (${t('search.shortcut')})`}
     >
       <svg viewBox="0 0 20 20" className="h-[15px] w-[15px]" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
@@ -214,7 +214,7 @@ export function SearchButton() {
         <path d="m13 13 5 5" />
       </svg>
       <span className="t-cond text-[13px] max-md:hidden">{t('search.button')}</span>
-      <kbd className="label border border-line px-1.5 py-[1px] text-[9px] max-md:hidden">{t('search.shortcut')}</kbd>
+      <kbd className="label border border-line px-1.5 py-[1px] text-[11px] max-md:hidden">{t('search.shortcut')}</kbd>
     </button>
   )
 }

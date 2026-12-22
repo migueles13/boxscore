@@ -126,6 +126,7 @@
   }
 }
 .ticker-track {
+  user-select: none;
   animation: ticker var(--ticker-duration, 60s) linear infinite;
 }
 .ticker-track:hover {

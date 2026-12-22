@@ -28,7 +28,7 @@ function TeamCell({ r, fav, compact }: { r: StandingsRow; fav: boolean; compact?
       </Link>
       {!compact && r.team.parent && <ParentOrgTag parent={r.team.parent} />}
       {r.clinch && (
-        <span className="t-mono text-[10.5px] text-gold" title={t(CLINCH_TITLE[r.clinch] ?? '')}>
+        <span className="t-mono text-[11px] text-gold" title={t(CLINCH_TITLE[r.clinch] ?? '')}>
           {r.clinch}
         </span>
       )}
@@ -61,12 +61,12 @@ export function StandingsTable({ group, favorites = [], compact }: { group: Stan
     <div className="hud overflow-hidden">
       <div className="flex items-center justify-between border-b border-line px-5 py-3">
         <h3 className="t-cond text-[16px] text-fg">{group.name}</h3>
-        {group.playoffSpots && <span className="label text-[9.5px]">{t('standings.topAdvance', { n: group.playoffSpots })}</span>}
+        {group.playoffSpots && <span className="label">{t('standings.topAdvance', { n: group.playoffSpots })}</span>}
       </div>
       <div className="no-scrollbar overflow-x-auto">
       <table className="w-full border-collapse text-[13.5px]">
         <thead>
-          <tr className="label text-[9.5px]">
+          <tr className="label">
             <th className="w-10 py-2.5 pl-5 text-left font-medium max-md:w-7 max-md:pl-3">#</th>
             <th className="py-2.5 pl-3 text-left font-medium">{t('standings.team')}</th>
             {cols.map((c) => (

@@ -5,6 +5,7 @@ import { getLeague, seasonLabel, type LeagueDef } from '@shared/leagues'
 import type { Game, RosterGroup, RosterPlayer, TeamPage, TeamSeasonRecord, TeamTitle } from '@shared/types'
 import { formatDateLabel, formatTime } from '@shared/time'
 import { t } from '@/i18n'
+import { usePageTitle } from '@/lib/usePageTitle'
 import { usePrefs, useSeasons, useTeamPage, useTeamHistory, useTeamRecords, useTeamTitles } from '@/lib/queries'
 import { isUnderway, statusLabel } from '@/lib/gameFormat'
 import { Flag } from '@/components/Flag'
@@ -57,7 +58,7 @@ function Hero({ page, league, seasonPicker, historyButton }: { page: TeamPage; l
       <div className="relative flex items-center gap-8 px-9 pb-7 pt-8 max-md:flex-wrap max-md:gap-4 max-md:px-4 max-md:pb-5 max-md:pt-5">
         <TeamLogo team={page.team} size={128} className="max-md:h-16! max-md:w-16!" />
         <div className="min-w-0 flex-1">
-          <div className="label flex flex-wrap items-center gap-2.5 text-[10px]">
+          <div className="label flex flex-wrap items-center gap-2.5 text-[11px]">
             <Flag country={league.country} />
             <Link to={`/league/${league.id}`} className="hover:text-fg">
               {league.name}
@@ -67,7 +68,7 @@ function Hero({ page, league, seasonPicker, historyButton }: { page: TeamPage; l
           <h1 className="t-display mt-2 truncate text-[clamp(36px,3.6vw,56px)] leading-[0.95] text-fg max-md:text-[30px]">{page.team.shortName.toUpperCase()}</h1>
           {page.team.parent && (
             <div className="mt-3 flex items-center gap-2.5">
-              <span className="label text-[9.5px]">{t('team.affiliate')}</span>
+              <span className="label">{t('team.affiliate')}</span>
               <ParentOrgTag parent={page.team.parent} season={page.season} size="md" />
             </div>
           )}
@@ -85,18 +86,18 @@ function Hero({ page, league, seasonPicker, historyButton }: { page: TeamPage; l
       <div className="relative flex flex-wrap items-stretch border-t border-line">
         {stats.map(([label, value]) => (
           <div key={label} className="border-r border-line px-6 py-3.5 max-md:w-1/3 max-md:border-b max-md:px-3 max-md:py-2.5">
-            <div className="label text-[9.5px]">{label}</div>
+            <div className="label">{label}</div>
             <div className="t-mono mt-1 text-[22px] leading-none text-fg tabular max-md:text-[18px]">{value}</div>
           </div>
         ))}
         {form.length > 0 && (
           <div className="flex items-center gap-3 px-6 py-3.5 max-md:w-full max-md:px-3" aria-label={t('team.form')}>
-            <div className="label text-[9.5px]">{t('team.form')}</div>
+            <div className="label">{t('team.form')}</div>
             <div className="flex gap-1">
               {form.map((m, i) => (
                 <span
                   key={i}
-                  className={cx('t-mono flex h-6 w-6 items-center justify-center text-[11px] max-md:h-5 max-md:w-5 max-md:text-[10px]', m === 'W' ? 'bg-volt text-volt-ink' : 'bg-panel-3 text-fg-2')}
+                  className={cx('t-mono flex h-6 w-6 items-center justify-center text-[11px] max-md:h-5 max-md:w-5 max-md:text-[11px]', m === 'W' ? 'bg-volt text-volt-ink' : 'bg-panel-3 text-fg-2')}
                   title={m === 'W' ? t('team.win') : t('team.loss')}
                 >
                   {m}
@@ -134,7 +135,7 @@ function GameRow({ g, teamId }: { g: Game; teamId: string }) {
       <span className="flex items-center justify-end gap-2.5">
         {r.mark ? (
           <>
-            <span className={cx('t-mono flex h-5 w-5 items-center justify-center text-[10.5px]', r.mark === 'W' ? 'bg-volt text-volt-ink' : 'bg-panel-3 text-fg-2')}>{r.mark}</span>
+            <span className={cx('t-mono flex h-5 w-5 items-center justify-center text-[11px]', r.mark === 'W' ? 'bg-volt text-volt-ink' : 'bg-panel-3 text-fg-2')}>{r.mark}</span>
             <span className="t-mono text-[14px] text-fg tabular">
               {r.own}-{r.theirs}
             </span>
@@ -216,7 +217,7 @@ function RosterTab({ page }: { page: TeamPage }) {
           <div className="no-scrollbar max-md:overflow-x-auto">
           <table className="hud hud-sm w-full text-left max-md:min-w-[520px]" aria-label={t(GROUP_LABEL[group])}>
             <thead>
-              <tr className="label text-[9.5px]">
+              <tr className="label">
                 <th className="w-12 px-4 py-2 font-normal">#</th>
                 <th className="py-2 font-normal">{t('team.player')}</th>
                 <th className="w-14 py-2 font-normal">{t('team.pos')}</th>
@@ -231,7 +232,7 @@ function RosterTab({ page }: { page: TeamPage }) {
                   <td className="t-mono px-4 py-1.5 text-[13px] text-fg-2 tabular">{p.number ?? ''}</td>
                   <td className="py-1.5">
                     <PlayerName player={p.player} className="t-cond text-[14.5px] text-fg" />
-                    {p.status && <span className="label ml-2 text-[9px] text-live">{p.status}</span>}
+                    {p.status && <span className="label ml-2 text-[11px] text-live">{p.status}</span>}
                   </td>
                   <td className="t-mono py-1.5 text-[12px] text-fg-2">{p.position}</td>
                   <td className="t-mono py-1.5 text-[12px] text-fg-2">{p.bats || p.throws ? `${p.bats ?? '-'}/${p.throws ?? '-'}` : ''}</td>
@@ -255,7 +256,7 @@ function RosterTab({ page }: { page: TeamPage }) {
 function TitleCards({ titles, colour }: { titles: TeamTitle[]; colour: string }) {
   return (
     <section className="mb-6" aria-label={t('team.titles')}>
-      <h3 className="label mb-2 text-[9.5px]">{t('team.titles')}</h3>
+      <h3 className="label mb-2 text-[11px]">{t('team.titles')}</h3>
       <div className="grid gap-3" style={{ gridTemplateColumns: `repeat(${Math.min(titles.length, 3)}, minmax(0, 1fr))` }}>
         {titles.map((tt, i) => (
           <m.div
@@ -270,7 +271,7 @@ function TitleCards({ titles, colour }: { titles: TeamTitle[]; colour: string })
               <span className="t-display text-[34px] leading-none text-fg tabular">{tt.count}</span>
               <span className="t-cond text-[14px] uppercase tracking-[0.04em] text-fg-2">{tt.label}</span>
             </div>
-            <p className="t-mono mt-2 text-[10.5px] leading-relaxed text-fg-3">{tt.years}</p>
+            <p className="t-mono mt-2 text-[11px] leading-relaxed text-fg-3">{tt.years}</p>
           </m.div>
         ))}
       </div>
@@ -297,7 +298,7 @@ function HistoryTab({ page, league, onSeason }: { page: TeamPage; league: League
           ))}
         </div>
         <Skeleton className="h-[360px]" />
-        <p className="t-mono mt-3 text-[10.5px] text-fg-3">{t('team.loadingHistoryNote')}</p>
+        <p className="t-mono mt-3 text-[11px] text-fg-3">{t('team.loadingHistoryNote')}</p>
       </div>
     )
   if (!history?.length) return <Empty word={t('team.noHistoryWord')}>{t('team.noHistory')}</Empty>
@@ -320,7 +321,7 @@ function HistoryTab({ page, league, onSeason }: { page: TeamPage; league: League
       <div className="mb-6 grid grid-cols-5 gap-3">
         {facts.map(([label, value, sub]) => (
           <div key={label} className="hud hud-sm px-4 py-3">
-            <div className="label text-[9.5px]">{label}</div>
+            <div className="label">{label}</div>
             <div className="t-mono mt-1.5 text-[22px] leading-none text-fg tabular">{value}</div>
             {sub && <div className="t-mono mt-1 text-[11px] text-fg-3">{sub}</div>}
           </div>
@@ -339,7 +340,7 @@ function HistoryTab({ page, league, onSeason }: { page: TeamPage; league: League
 
       {page.names && (
         <div className="mb-6 flex flex-wrap items-center gap-x-3 gap-y-1">
-          <span className="label text-[9.5px]">{t('team.names')}</span>
+          <span className="label">{t('team.names')}</span>
           {page.names.map((n, i) => (
             <span key={n.since} className="t-mono text-[11.5px] text-fg-2">
               {i > 0 && <span className="mr-3 text-fg-3">←</span>}
@@ -354,7 +355,7 @@ function HistoryTab({ page, league, onSeason }: { page: TeamPage; league: League
       <div className="no-scrollbar max-md:overflow-x-auto">
       <table className="hud hud-sm w-full text-left max-md:min-w-[520px]" aria-label={t('team.history')}>
         <thead>
-          <tr className="label text-[9.5px]">
+          <tr className="label">
             <th className="w-64 px-4 py-2 font-normal">{t('team.season')}</th>
             <th className="w-14 py-2 text-right font-normal">W</th>
             <th className="w-14 py-2 text-right font-normal">L</th>
@@ -373,7 +374,7 @@ function HistoryTab({ page, league, onSeason }: { page: TeamPage; league: League
               <tr key={r.season} className={cx('group cursor-pointer border-t border-line hover:bg-panel-2', r.season === page.season && 'bg-panel-2')} onClick={() => onSeason(r.season)}>
                 <td className="t-mono whitespace-nowrap px-4 py-1.5 text-[12.5px] text-fg">
                   {seasonLabel(league, r.season)}
-                  {r.name && <span className="ml-2 text-[10.5px] text-fg-3">{r.name}</span>}
+                  {r.name && <span className="ml-2 text-[11px] text-fg-3">{r.name}</span>}
                 </td>
                 <td className="t-mono py-1.5 text-right text-[12.5px] text-fg tabular">{r.wins}</td>
                 <td className="t-mono py-1.5 text-right text-[12.5px] text-fg-2 tabular">{r.losses}</td>
@@ -410,7 +411,7 @@ function HistoryTab({ page, league, onSeason }: { page: TeamPage; league: League
         </tbody>
       </table>
       </div>
-      <p className="t-mono mt-3 text-[10.5px] text-fg-3">{t('team.historyNote')}</p>
+      <p className="t-mono mt-3 text-[11px] text-fg-3">{t('team.historyNote')}</p>
     </div>
   )
 }
@@ -424,6 +425,7 @@ export function TeamRoute() {
   const seasonParam = Number(params.get('season')) || undefined
   const seasons = useSeasons((league?.id ?? 'mlb') as LeagueDef['id'])
   const q = useTeamPage((league?.id ?? 'mlb') as LeagueDef['id'], teamId, seasonParam)
+  usePageTitle(league?.available ? q.data?.team.name : t('errors.notFoundTitle'))
   if (!league || !league.available) return <NotFoundRoute />
 
   const tab = (TABS as readonly string[]).includes(params.get('tab') ?? '') ? (params.get('tab') as Tab) : 'schedule'
@@ -456,7 +458,7 @@ export function TeamRoute() {
   return (
     <WithTeamColours ids={[page.team.id, ...opponents]}>
       <LeagueBrand league={league} className={cx(q.isPlaceholderData && 'opacity-60 transition-opacity')}>
-        <Link to={`/league/${league.id}?tab=teams`} className="label mb-4 inline-flex items-center gap-2 text-[10px] hover:text-fg">
+        <Link to={`/league/${league.id}?tab=teams`} className="label mb-4 inline-flex items-center gap-2 text-[11px] hover:text-fg">
           ‹ {league.shortName} {t('league.tab.teams')}
         </Link>
         <Hero
