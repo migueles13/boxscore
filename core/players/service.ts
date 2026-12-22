@@ -13,7 +13,7 @@ import type { NpbPlayerPage } from '../providers/npb/parse'
 import { npbCareer, npbName } from '../providers/npb/stats'
 import { npbTeam, franchiseByName } from '../providers/npb/teams'
 import { registerName, type PlayerRegister, type RegisterEntry } from './register'
-import { withPlus, type LeagueAverages } from './leagueAverages'
+import { withPlus, type LeagueAverages, type SeasonAverages } from './leagueAverages'
 import { fillParents } from '../providers/mlbStats/mappers'
 import type { RawPersonFull } from '../providers/mlbStats/raw'
 import type { ProviderRegistry } from '../providers/registry'
@@ -151,6 +151,9 @@ export function rankPlayers(query: string, players: SearchPlayer[]): SearchPlaye
     .map((x) => x.p)
 }
 
+/** How long a player page waits for the NPB seasons, the league averages and the photo. */
+const EXTRAS_MS = 700
+
 export class PlayerService {
   private teamsCache: { at: number; teams: TeamRef[] } | null = null
 
@@ -162,7 +165,8 @@ export class PlayerService {
     private readonly photos?: Pick<PhotoStore, 'ensure'>,
     /** `ready` (in the browser): the register is still downloading; lookups wait for it, at most 5 s. */
     private readonly register?: Pick<PlayerRegister, 'byNpb' | 'byMlbam'> & { ready?: Promise<void> },
-    private readonly averages?: Pick<LeagueAverages, 'seasons'>
+    private readonly averages?: Pick<LeagueAverages, 'seasons'>,
+    private readonly extrasMs = EXTRAS_MS
   ) {}
 
   private async registerReady(): Promise<void> {
@@ -170,13 +174,11 @@ export class PlayerService {
     if (ready) await Promise.race([ready, new Promise<void>((r) => setTimeout(r, 5000))])
   }
 
-  /** OPS+ / ERA+ for the MLB rows; a first view waits at most 5 s (the averages are cached for the next one). */
-  private async plus(hitting: PlayerCareer, pitching: PlayerCareer): Promise<[PlayerCareer, PlayerCareer]> {
-    if (!this.averages) return [hitting, pitching]
+  /** AL/NL averages of the MLB seasons of a career, for OPS+ / ERA+ (null: none to add). */
+  private async averagesFor(hitting: PlayerCareer, pitching: PlayerCareer): Promise<Map<number, SeasonAverages> | null> {
     const years = [...hitting.rows, ...pitching.rows].filter((r) => r.level === 'MLB').map((r) => r.season)
-    if (!years.length) return [hitting, pitching]
-    const avg = await Promise.race([this.averages.seasons(years), new Promise<null>((r) => setTimeout(() => r(null), 5000))]).catch(() => null)
-    return avg ? [withPlus('hitting', hitting, avg), withPlus('pitching', pitching, avg)] : [hitting, pitching]
+    if (!this.averages || !years.length) return null
+    return this.averages.seasons(years).catch(() => null)
   }
 
   private npb(): NpbProvider | null {
@@ -207,15 +209,12 @@ export class PlayerService {
     return page
   }
 
-  /** The photo, if it arrives within a few seconds (else the card loads it on its own). */
+  /** The photo's address and credit; null when no source has one. */
   private async photo(pid: number): Promise<{ url: string | null; credit?: PlayerPhotoCredit }> {
     const url = `logo://player/${pid}`
     if (!this.photos) return { url }
-    const timeout = new Promise<'late'>((r) => setTimeout(() => r('late'), 6000))
-    const found = await Promise.race([this.photos.ensure(String(pid)).catch(() => null), timeout])
-    if (found === 'late') return { url }
-    if (!found) return { url: null }
-    return { url, ...(found.credit ? { credit: found.credit } : {}) }
+    const found = await this.photos.ensure(String(pid)).catch(() => null)
+    return found ? { url, ...(found.credit ? { credit: found.credit } : {}) } : { url: null }
   }
 
   /**
@@ -261,27 +260,33 @@ export class PlayerService {
     if (npbId) return this.npbPage(npbId)
     const pid = parsePlayerId(id)
     if (pid === null) throw new NotFoundError(`No page for player ${id}`)
-    await this.registerReady()
-    const entry = this.register?.byMlbam(pid) ?? null
-    const [people, hit, pitch, photo, npbData] = await Promise.all([
-      this.client.person(pid),
-      this.client.personYearByYear(pid, 'hitting'),
-      this.client.personYearByYear(pid, 'pitching'),
-      this.photo(pid),
-      // npb.jp is read one page at a time: when the queue is long the page comes without the
-      // NPB seasons (they are cached by then for the next visit).
-      entry ? Promise.race([this.npbData(entry.npb), new Promise<null>((r) => setTimeout(() => r(null), 10_000))]) : Promise.resolve(null)
-    ])
+    // Everything starts at once. The page waits for the player's own data; the slower extras get
+    // `EXTRAS_MS` more, and those still on their way are named in `pending` (the page asks again).
+    const entryLoad = this.registerReady().then(() => this.register?.byMlbam(pid) ?? null)
+    const npbLoad = entryLoad.then(async (entry) => (entry ? { entry, data: await this.npbData(entry.npb) } : null))
+    const photoLoad = this.photo(pid)
+    const [people, hit, pitch] = await Promise.all([this.client.person(pid), this.client.personYearByYear(pid, 'hitting'), this.client.personYearByYear(pid, 'pitching')])
     const person = people.people?.[0]
     if (!person) throw new NotFoundError(`Player ${id} not found`)
     let hitting = mapCareer('hitting', hit)
     let pitching = mapCareer('pitching', pitch)
+    const tooLate = new Promise<null>((r) => setTimeout(() => r(null), this.extrasMs))
+    const soon = <T>(p: Promise<T>): Promise<{ value: T } | null> => Promise.race([p.then((value) => ({ value })), tooLate])
+    const [npb, averages, foundPhoto] = await Promise.all([soon(npbLoad), soon(this.averagesFor(hitting, pitching)), soon(photoLoad)])
+    const pending: NonNullable<PlayerPage['pending']> = [...(npb ? [] : ['npb' as const]), ...(averages ? [] : ['plus' as const])]
+    // A late photo: the card loads it (and its credit) on its own.
+    const photo = foundPhoto?.value ?? { url: `logo://player/${pid}` }
+    const entry = npb?.value?.entry
+    const npbData = npb?.value?.data
     if (npbData) {
       // NPB seasons from npb.jp, in the same career tables (Ohtani: Fighters, then the Angels).
       hitting = mergeCareers('hitting', hitting, npbCareer('hitting', npbData.batting))
       pitching = mergeCareers('pitching', pitching, npbCareer('pitching', npbData.pitching))
     }
-    ;[hitting, pitching] = await this.plus(hitting, pitching)
+    if (averages?.value) {
+      hitting = withPlus('hitting', hitting, averages.value)
+      pitching = withPlus('pitching', pitching, averages.value)
+    }
     const minors = [...hitting.rows, ...pitching.rows].filter((r) => r.parent)
     if (minors.length) fillParents(minors, await this.mlbClubs())
     // The current team's league: the newest season row with that team.
@@ -289,6 +294,7 @@ export class PlayerService {
     const teamLeague = [...hitting.rows, ...pitching.rows].filter((r) => r.team?.id === teamId).sort((a, b) => b.season - a.season)[0]?.league
     const page = mapPlayerPage(person, hitting, pitching, photo.url, teamLeague)
     if (photo.credit) page.photoCredit = photo.credit
+    if (pending.length) page.pending = pending
     if (entry && npbData) page.links.splice(1, 0, { label: 'NPB.jp', url: npbUrl(entry.npb, npbData.lang) })
     this.remember([{ ...searchEntry(person), ...(page.currentTeam ? { team: page.currentTeam.name } : {}), ...(teamLeague ? { league: teamLeague } : {}) }])
     return page

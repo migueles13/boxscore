@@ -301,7 +301,8 @@ function PlayerView({ player }: { player: PlayerPage }) {
   const textColour = useReadableColour(colour, 7)
   const groups = (['hitting', 'pitching'] as StatGroup[]).filter((g) => player[g].rows.length > 0)
   const ordered = groups.sort((a, b) => (a === player.primary ? -1 : b === player.primary ? 1 : 0))
-  const [tab, setTab] = useState<Tab>(ordered[0] ?? 'hitting')
+  const [picked, setTab] = useState<Tab | null>(null)
+  const tab: Tab = picked ?? ordered[0] ?? 'hitting'
   const [log, setLog] = useState<GameLogQuery | null>(null)
   const summaryGroup = player.primary
   const mlb = player[summaryGroup].totals.find((x) => x.label === 'MLB') ?? player[summaryGroup].totals[0]
@@ -394,7 +395,13 @@ function PlayerView({ player }: { player: PlayerPage }) {
 
       {player.awards.length > 0 && <Awards awards={player.awards} />}
 
-      <section className="mt-10">
+      <section className="relative mt-10">
+        {player.pending && (
+          <p role="status" className="label flex items-center gap-2 max-md:mb-3 md:absolute md:right-0 md:top-3">
+            <span className="blip h-1.5 w-1.5 bg-acc" aria-hidden />
+            {t('player.stillLoading', { parts: player.pending.map((p) => t(`player.part.${p}`)).join(', ') })}
+          </p>
+        )}
         {ordered.length === 0 ? (
           <Empty word={t('player.noStatsWord')}>{t('player.noStats')}</Empty>
         ) : (

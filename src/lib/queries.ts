@@ -216,7 +216,13 @@ export function useLeagueStats(league: LeagueId, group: StatGroup, season?: numb
 }
 
 export function usePlayer(playerId: string) {
-  return useQuery({ queryKey: ['player', playerId], queryFn: () => call('player:page', playerId), staleTime: 30 * 60_000 })
+  return useQuery({
+    queryKey: ['player', playerId],
+    queryFn: () => call('player:page', playerId),
+    staleTime: 30 * 60_000,
+    // The page opens with the player's own data; the slower parts are asked for until they arrive (about 45 s at most).
+    refetchInterval: (q) => (q.state.data?.pending && q.state.dataUpdateCount < 20 ? 1_500 : false)
+  })
 }
 
 export function useGameLog(q: GameLogQuery | null) {

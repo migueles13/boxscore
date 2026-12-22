@@ -101,3 +101,21 @@ test('one slow source does not hold the Home', async () => {
     await app.close()
   }
 })
+
+test('a player page opens before npb.jp answers, then gets the NPB seasons', async () => {
+  const { app, page } = await launchApp()
+  try {
+    await page.route(/npb\.jp.*players/, async (r) => {
+      await new Promise((ok) => setTimeout(ok, 5_000))
+      await r.continue().catch(() => undefined)
+    })
+    await page.evaluate(() => (location.hash = '#/player/ms-660271'))
+    const main = page.locator('main')
+    await expect(main.getByRole('heading', { name: /Ohtani/i, level: 1 })).toBeVisible({ timeout: 8_000 })
+    await expect(main.getByRole('status')).toContainText('NPB seasons')
+    await expect(main.getByText('Hokkaido Nippon-Ham Fighters').first()).toBeVisible({ timeout: 40_000 })
+    await expect(main.getByRole('status')).toBeHidden()
+  } finally {
+    await app.close()
+  }
+})

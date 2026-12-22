@@ -417,6 +417,8 @@
     "noPage": "No player page from this source yet"
   },
   "player": {
+    "stillLoading": "Still loading: {parts}",
+    "part": { "npb": "NPB seasons", "plus": "OPS+ and ERA+" },
     "card": "Baseball card",
     "flip": "Flip card",
     "front": "Front",

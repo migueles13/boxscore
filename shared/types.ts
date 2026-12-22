@@ -868,6 +868,8 @@ export interface PlayerPage {
   /** Year of induction into the Hall of Fame (Cooperstown). */
   hallOfFame?: number
   links: { label: string; url: string }[]
+  /** Parts still on their way (NPB seasons; OPS+ and ERA+): ask again soon. */
+  pending?: ('npb' | 'plus')[]
 }
 
 export interface PlayerPhotoCredit {

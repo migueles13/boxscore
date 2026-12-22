@@ -99,20 +99,35 @@ const TTL = {
 
 type Fetcher = (url: string) => Promise<{ status: number; text: string }>
 
-/** One npb.jp request at a time, at most two a second (both NPB providers share it). */
-let queue: Promise<unknown> = Promise.resolve()
+/**
+ * One npb.jp request at a time, at most two a second (both NPB providers share it). A player's
+ * page is what the visitor is looking at: it goes ahead of the calendars waiting in line.
+ */
+const waiting: (() => Promise<void>)[] = []
+let running = false
 const GAP_MS = 500
+
+async function drain(): Promise<void> {
+  if (running) return
+  running = true
+  for (let next = waiting.shift(); next; next = waiting.shift()) {
+    await next()
+    await new Promise((r) => setTimeout(r, GAP_MS))
+  }
+  running = false
+}
+
 function politeFetch(url: string): Promise<{ status: number; text: string }> {
-  const run = queue.then(async () => {
-    try {
-      const res = await fetchText(url, { accept: 'text/html', timeoutMs: 20_000 })
-      return { status: res.status, text: res.text }
-    } finally {
-      await new Promise((r) => setTimeout(r, GAP_MS))
-    }
+  return new Promise((resolve, reject) => {
+    const run = () =>
+      fetchText(url, { accept: 'text/html', timeoutMs: 20_000 }).then(
+        (res) => resolve({ status: res.status, text: res.text }),
+        reject
+      )
+    if (url.includes('/players/')) waiting.unshift(run)
+    else waiting.push(run)
+    void drain()
   })
-  queue = run.catch(() => undefined)
-  return run
 }
 
 /** Stage labels on the calendar -> the names shown in the app. */
